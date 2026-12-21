@@ -64,14 +64,11 @@ h1, h2 { font-family: var(--sans); font-weight: 500; letter-spacing: -.03em; tex
 .line text { font-size: 15px; fill: var(--ink); }
 .line .narrow { display: none; }
 .intro { margin: 32px var(--m) 0 var(--axis); max-width: 640px; }
-.works { display: grid; grid-template-columns: var(--axis) minmax(0, 1fr); margin-top: 128px; }
-.works .plate { width: calc(.56 * var(--axis)); margin: 0 40px 0 auto; align-self: start; }
-.works ul { padding-right: var(--m); font: 400 1.1875rem/1.4 var(--sans); }
+.works { margin: 96px var(--m) 0 var(--axis); }
+.works ul { font: 400 1.1875rem/1.4 var(--sans); }
 .works li { display: flex; gap: 16px; align-items: baseline; }
 .works li a { padding: 9px 0; text-decoration: none; }
 .works a:hover { text-decoration: underline; }
-.works .cover { margin-bottom: 20px; }
-.works .cover a { padding: 0; font: 500 clamp(2.25rem, 3.4vw, 3.75rem)/1.1 var(--sans); letter-spacing: -.03em; }
 .works .in { font-size: .875rem; color: var(--soft); white-space: nowrap; }
 .works .y { margin-left: auto; color: var(--soft); font-variant-numeric: tabular-nums; white-space: nowrap; }
 .tongues { margin-top: 128px; }
@@ -141,13 +138,10 @@ footer p { margin: 14px var(--m) 0 var(--axis); max-width: 34em; font: 400 1rem/
   .line .wide { display: none; }
   .line .narrow { display: block; }
   .line text { font-size: 8px; }
-  .works, .hero, .body { display: block; }
+  .hero, .body { display: block; }
   .intro { margin: 26px var(--m) 0; max-width: none; }
-  .works { margin-top: 64px; }
-  .works .plate { display: block; width: auto; margin: 0; }
-  .works ul { padding: 24px var(--m) 0; }
+  .works { margin: 56px var(--m) 0; }
   .works li a { padding: 11px 0; }
-  .works .cover { margin-bottom: 12px; }
   .tongues { margin-top: 84px; }
   .tongues h2 { margin-left: var(--m); }
   .tongues ul { margin: 16px var(--m) 0; }
@@ -166,7 +160,7 @@ footer p { margin: 14px var(--m) 0 var(--axis); max-width: 34em; font: 400 1rem/
   .notes { padding: 0 0 28px; justify-content: start; }
 }
 @media (min-width: 600px) and (max-width: 899px) {
-  .works .plate svg, .hero .plate svg { width: auto; height: 88vw; }
+  .hero .plate svg { width: auto; height: 88vw; }
 }
 @media (max-width: 599px) {
   :root { --big: 16.6vw; }
