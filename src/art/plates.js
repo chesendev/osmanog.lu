@@ -63,10 +63,10 @@ export const hawar = () => {
   }).join(''));
 };
 
-/** Bîra Qederê: a life as a full arc, as on the home page, from the well at one end to the well at the other. bîr is a well, and memory. */
+/** Bîra Qederê: the î of bîr is the well. Its stem is the shaft, its hat the roof, and the dot it lost lies at the bottom. */
 export const bir = () => {
-  const well = (x, year) => `<ellipse cx="${x}" cy="350" rx="140" ry="50" fill="${L}"/><text x="${x}" y="235" text-anchor="middle" fill="${L}" font-size="72" font-weight="500">${year}</text>`;
-  return plate('1893, 1951', `<path fill="none" stroke="${D}" stroke-width="44" d="M230 350A270 720 0 0 0 770 350"/>${well(230, 1893)}${well(770, 1951)}`);
+  const k = 470 / 661;
+  return plate('bîr', `<path fill="${L}" d="M0 470H390V1090H610V470H1000V1250H0Z"/><path fill="${D}" transform="translate(${f(500 - 259.5 * k)} ${f(400 + 1225 * k)}) scale(${k.toFixed(5)} ${(-k).toFixed(5)})" d="${parts('î')[1]}"/><circle cx="500" cy="1010" r="58" fill="${D}"/>`);
 };
 
 /** Mehmed Uzun: his seven novels, each spine as long as its title. The coloured one leads to its own entry. */
