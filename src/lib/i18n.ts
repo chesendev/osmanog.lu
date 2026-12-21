@@ -17,7 +17,7 @@ export const t = {
     mark: 'Tîpa ğ ya di paşnavê min de bêdeng e; ew dengê o yê berî xwe dirêj dike. Di kurdî de kumik vî karî dike: ê, î, û.',
     inLang: { ku: 'bi kurdî', tr: 'bi tirkî', en: 'bi îngilîzî' }, read: 'Bi kurdî bixwîne',
     description: 'Mehdi Osmanoğlu li Îzmîrê zanista kombersê dixwîne.', lost: 'Ev rûpel tune.', back: 'Vegere destpêkê',
-    dil: { alt: 'Peyva dil du caran û dîl carekê', rows: [['tirkî', 'ziman'], ['kurdî', 'qelb'], ['kurdî', 'girtî']] }, sir: ['şîr', 'şêr', 'şûr'], welat: 'Bê … ez kî me? Cihê peyva welat vala ye.',
+    dil: { alt: 'Peyva dil du caran û dîl carekê', rows: [['tirkî', 'ziman'], ['kurdî', 'qelb'], ['kurdî', 'girtî']] }, sir: ['şîr', 'şêr', 'şûr'],
   },
   tr: {
     bio: [
@@ -30,7 +30,7 @@ export const t = {
     mark: 'Soyadımdaki ğ okunmaz; kendinden önceki o’yu uzatır. Kürtçede bu işi şapka yapar: ê, î, û.',
     inLang: { ku: 'Kürtçe', tr: 'Türkçe', en: 'İngilizce' }, read: 'Türkçe oku',
     description: 'Mehdi Osmanoğlu İzmir’de bilgisayar bilimleri okuyor.', lost: 'Bu sayfa yok.', back: 'Ana sayfaya dön',
-    dil: { alt: 'İki kez dil, bir kez dîl kelimesi', rows: [['Türkçe', 'lisan'], ['Kürtçe', 'yürek'], ['Kürtçe', 'tutsak']] }, sir: ['şîr, süt', 'şêr, aslan', 'şûr, kılıç'], welat: 'Bê … ez kî me? welat kelimesinin yeri boş.',
+    dil: { alt: 'İki kez dil, bir kez dîl kelimesi', rows: [['Türkçe', 'lisan'], ['Kürtçe', 'yürek'], ['Kürtçe', 'tutsak']] }, sir: ['şîr, süt', 'şêr, aslan', 'şûr, kılıç'],
   },
   en: {
     bio: [
@@ -43,7 +43,7 @@ export const t = {
     mark: 'The ğ in my surname is silent; it makes the o before it longer. In Kurdish a hat does that work: ê, î, û.',
     inLang: { ku: 'in Kurdish', tr: 'in Turkish', en: 'in English' }, read: 'Read this in English',
     description: 'Mehdi Osmanoğlu studies computer science in İzmir.', lost: 'There is no page here.', back: 'Back to the start',
-    dil: { alt: 'The word dil twice and dîl once', rows: [['Turkish', 'tongue'], ['Kurdish', 'heart'], ['Kurdish', 'captive']] }, sir: ['şîr, milk', 'şêr, lion', 'şûr, sword'], welat: 'Bê … ez kî me? The place of the word welat is empty.',
+    dil: { alt: 'The word dil twice and dîl once', rows: [['Turkish', 'tongue'], ['Kurdish', 'heart'], ['Kurdish', 'captive']] }, sir: ['şîr, milk', 'şêr, lion', 'şûr, sword'],
   },
 } satisfies Record<Lang, unknown>;
 

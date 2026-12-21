@@ -29,10 +29,13 @@ export const sir = () => {
   ];
 };
 
-/** Bê … ez kî me?: the word welat is missing. Its place stays open, exactly as wide as the word, over half an arc: open, as on the home page. */
-export const welat = (alt) => {
+/**
+ * Bê … … kî me?: the word welat is missing. Its place stays open, exactly as wide as the word, over half an arc: open, as on the home page.
+ * ez, I, went with it: its place is empty too, and only the verb, me, still says who is asking.
+ */
+export const welat = () => {
   const s = 330, t = -0.03 * s, x0 = 70, line = (y) => 300 + y * 285;
-  const set = (word, y) => { let x = x0, o = ''; for (const c of word) { if (c === ' ') { x += 0.2 * s; continue; } o += glyph(G[c].d, x, y, s, L); x += W(c, s) + t; } return o; };
+  const set = (word, y, gone = 0) => { let x = x0, o = ''; for (const [i, c] of [...word].entries()) { if (c === ' ') { x += 0.2 * s; continue; } if (i >= gone) o += glyph(G[c].d, x, y, s, L); x += W(c, s) + t; } return o; };
   const w = [...'welat'].reduce((n, c) => n + W(c, s) + t, -t), y = line(1) - 0.62 * s;
-  return plate(alt, set('Bê', line(0)) + `<path fill="none" stroke="${D}" stroke-width="30" d="M${x0 + 15} ${f(y)}A${f(w - 30)} 150 0 0 0 ${f(x0 + w - 15)} ${f(y + 150)}"/>` + set('ez kî', line(2)) + set('me?', line(3)));
+  return plate('Bê … … kî me?', set('Bê', line(0)) + `<path fill="none" stroke="${D}" stroke-width="30" d="M${x0 + 15} ${f(y)}A${f(w - 30)} 150 0 0 0 ${f(x0 + w - 15)} ${f(y + 150)}"/>` + set('ez kî', line(2), 2) + set('me?', line(3)));
 };

@@ -4,15 +4,15 @@ import Page from '../layouts/Page.astro';
 import Mark from './Mark.astro';
 import Address from './Address.astro';
 import { dil, sir, welat } from '../art/plates.js';
-import { hasText, href, months, type Entry } from '../lib/entries';
+import { hasPage, href, months, type Entry } from '../lib/entries';
 import { hats, home, langs, t, type Lang } from '../lib/i18n';
 interface Props { entry: Entry; lang: Lang }
 const { entry, lang } = Astro.props;
 const v = entry.versions[lang]!, d = v.data, s = t[lang];
 const { Content } = await render(v);
-const written = langs.filter((l) => hasText(entry.versions[l]));
+const written = langs.filter((l) => hasPage(entry.versions[l]));
 const titleLang = d.titleLang ?? lang, title = titleLang === 'ku' ? hats(d.title) : d.title;
-const hero = d.art === 'dil' ? { ground: 'blue', svg: dil(s.dil) } : d.art === 'welat' ? { ground: 'green', svg: welat(s.welat) } : undefined;
+const hero = d.art === 'dil' ? { ground: 'blue', svg: dil(s.dil), lang: undefined } : d.art === 'welat' ? { ground: 'green', svg: welat(), lang: 'ku' } : undefined;
 const label = d.closed ? s.done : s.open;
 ---
 <Page lang={lang} title={`${d.title} · Mehdi Osmanoğlu`} description={d.summary ?? d.title} versions={Object.fromEntries(written.map((l) => [l, href(entry.slug, l)]))}>
@@ -20,7 +20,7 @@ const label = d.closed ? s.done : s.open;
     <article>
       {hero ? (
         <header class={`hero on-${hero.ground}`}>
-          <div class={`plate ${hero.ground}`} set:html={hero.svg} />
+          <div class={`plate ${hero.ground}`} lang={hero.lang} set:html={hero.svg} />
           <div class="side">
             <Address href={home(lang)} />
             <div class="words"><div class="when"><Mark closed={d.closed} label={label} />{months(entry)}</div><h1 class="title" lang={titleLang} set:html={title} /></div>
@@ -36,7 +36,7 @@ const label = d.closed ? s.done : s.open;
       {d.art === 'sir' && <div class="three">{sir().map((svg, i) => <figure class={['blue', 'paper', 'green'][i]}><Fragment set:html={svg} /><figcaption>{s.sir[i]}</figcaption></figure>)}</div>}
       <div class="body" style={d.art === 'sir' ? 'padding-top:72px' : undefined}>
         {d.notes.length > 0 && <dl class="notes">{d.notes.map((n) => <Fragment><dt lang={n.lang}>{n.term}</dt><dd>{n.text}</dd></Fragment>)}</dl>}
-        <div class="prose"><Content /></div>
+        {v.body?.trim() && <div class="prose"><Content /></div>}
         {written.length > 1 && <p class="others">{written.filter((l) => l !== lang).map((l) => <a lang={l} hreflang={l} href={href(entry.slug, l)}>{t[l].read}</a>)}</p>}
       </div>
     </article>
