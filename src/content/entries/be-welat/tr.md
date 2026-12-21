@@ -1,9 +1,9 @@
 ---
 title: Bê welat ez kî me?
 titleLang: ku
-summary: Vatansız ben kimim?
+summary: Vatanım yokken ben kimim?
 opened: 2026-12-22
 art: welat
 ---
 
-Vatansız ben kimim?
+Vatanım yokken ben kimim?
