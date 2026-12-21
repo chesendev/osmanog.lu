@@ -121,6 +121,10 @@ footer p { margin: 14px var(--m) 0 var(--axis); max-width: 34em; font: 400 1rem/
 .others a { display: inline-block; padding: 8px 0; margin-right: 24px; }
 
 /* Thanks */
+@media (min-width: 900px) {
+  .middle { padding-left: var(--m); text-align: center; }
+  .middle .when { justify-content: center; }
+}
 .signs { display: inline-flex; gap: .16em; margin-left: .1em; vertical-align: -.1em; }
 .signs svg { width: .8em; height: .8em; }
 .groups { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; padding: 48px var(--m) 0; font: 400 1.1875rem/1.4 var(--sans); }
