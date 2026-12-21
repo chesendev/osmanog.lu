@@ -12,7 +12,7 @@ const v = entry.versions[lang]!, d = v.data, s = t[lang];
 const { Content } = await render(v);
 const written = langs.filter((l) => hasPage(entry.versions[l]));
 const titleLang = d.titleLang ?? lang, title = titleLang === 'ku' ? hats(d.title) : d.title;
-const hero = d.art === 'dil' ? { ground: 'blue', svg: dil(s.dil) } : d.art === 'welat' ? { ground: 'green', svg: welat(s.welat) } : undefined;
+const hero = d.art === 'dil' ? { ground: 'blue', svg: dil(s.dil), lang: undefined } : d.art === 'welat' ? { ground: 'green', svg: welat(), lang: 'ku' } : undefined;
 const label = d.closed ? s.done : s.open;
 ---
 <Page lang={lang} title={`${d.title} · Mehdi Osmanoğlu`} description={d.summary ?? d.title} versions={Object.fromEntries(written.map((l) => [l, href(entry.slug, l)]))}>
@@ -20,7 +20,7 @@ const label = d.closed ? s.done : s.open;
     <article>
       {hero ? (
         <header class={`hero on-${hero.ground}`}>
-          <div class={`plate ${hero.ground}`} set:html={hero.svg} />
+          <div class={`plate ${hero.ground}`} lang={hero.lang} set:html={hero.svg} />
           <div class="side">
             <Address href={home(lang)} />
             <div class="words"><div class="when"><Mark closed={d.closed} label={label} />{months(entry)}</div><h1 class="title" lang={titleLang} set:html={title} /></div>
