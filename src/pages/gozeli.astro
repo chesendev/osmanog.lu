@@ -1,0 +1,17 @@
+---
+import Page from '../layouts/Page.astro';
+import Address from '../components/Address.astro';
+import { gozeli } from '../art/plates.js';
+import { hats } from '../lib/i18n';
+---
+<Page lang="ku" title="Gozelî" description="Gozelî" hidden>
+  <main>
+    <header class="hero on-green">
+      <div class="plate green" set:html={gozeli()} />
+      <div class="side">
+        <Address href="/" />
+        <div class="words"><h1 class="title" set:html={hats('Gozelî')} /></div>
+      </div>
+    </header>
+  </main>
+</Page>

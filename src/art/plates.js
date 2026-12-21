@@ -32,13 +32,22 @@ export const sir = () => {
 /**
  * Bê … … kî me?: the word welat is missing. Its place stays open, exactly as wide as the word, over half an arc: open, as on the home page.
  * ez, I, went with it: its place is empty too, and only the verb, me, still says who is asking.
+ * The empty place of ez is a link. See gozeli.
  */
 export const welat = () => {
   const s = 330, t = -0.03 * s, x0 = 70, line = (y) => 300 + y * 285;
   const set = (word, y, gone = 0) => { let x = x0, o = ''; for (const [i, c] of [...word].entries()) { if (c === ' ') { x += 0.2 * s; continue; } if (i >= gone) o += glyph(G[c].d, x, y, s, L); x += W(c, s) + t; } return o; };
   const w = [...'welat'].reduce((n, c) => n + W(c, s) + t, -t), y = line(1) - 0.62 * s;
-  return plate('Bê … … kî me?', set('Bê', line(0)) + `<path fill="none" stroke="${D}" stroke-width="30" d="M${x0 + 15} ${f(y)}A${f(w - 30)} 150 0 0 0 ${f(x0 + w - 15)} ${f(y + 150)}"/>` + set('ez kî', line(2), 2) + set('me?', line(3)));
+  return plate('Bê … … kî me?', set('Bê', line(0)) + `<path fill="none" stroke="${D}" stroke-width="30" d="M${x0 + 15} ${f(y)}A${f(w - 30)} 150 0 0 0 ${f(x0 + w - 15)} ${f(y + 150)}"/>` + set('ez kî', line(2), 2) + set('me?', line(3)) + '<a href="/gozeli/" aria-label="Gozelî"><rect x="70" y="680" width="350" height="200" fill="transparent"/></a>').replace('role="img"', 'role="group"');
 };
 
 /** xal, kevan: the two marks of the site. The arc is a drawn bow, the dot is the head of its arrow. */
 export const kevan = () => plate('Xal û kevan', `<g transform="translate(430 750) rotate(35)" fill="none" stroke="${L}"><path stroke-width="66" d="M-330 0A330 250 0 0 1 330 0"/><path stroke-width="13" stroke-linejoin="round" d="M-330 0L0 260L330 0M0 260V-520"/><circle cy="-570" r="86" fill="${D}" stroke="none"/></g>`);
+
+/** Gozelî, the owner's village, found only through the empty place in welat. Hats are roofs. ez stands exactly where it was missing, under the one in colour. */
+export const gozeli = () => {
+  const s = 330, x = 70, y = 870, hat = parts('î')[1];
+  const roof = ([cx, base, w], c) => `<path fill="${c}" transform="translate(${f(cx - 259.5 * w / 661)} ${f(base + 1225 * w / 661)}) scale(${(w / 661).toFixed(5)} ${(-w / 661).toFixed(5)})" d="${hat}"/>`;
+  const village = [[395, 215, 96], [560, 190, 96], [735, 235, 110], [545, 345, 140], [790, 390, 160], [640, 545, 200], [860, 640, 220], [660, 800, 230], [830, 1000, 250], [430, 1090, 270]];
+  return plate('Gozelî', village.map((r) => roof(r, L)).join('') + roof([247, 655, 440], D) + glyph(G.e.d, x, y, s, L) + glyph(G.z.d, x + W('e', s) - 0.03 * s, y, s, L));
+};
