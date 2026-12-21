@@ -62,3 +62,19 @@ export const hawar = () => {
     return glyph(mark, x, y, s, D) + glyph(p.join(''), x, y, s, L);
   }).join(''));
 };
+
+/** Bîra Qederê: a life as a full arc, as on the home page, from the well at one end to the well at the other. bîr is a well, and memory. */
+export const bir = () => {
+  const well = (x, year) => `<ellipse cx="${x}" cy="350" rx="140" ry="50" fill="${L}"/><text x="${x}" y="235" text-anchor="middle" fill="${L}" font-size="72" font-weight="500">${year}</text>`;
+  return plate('1893, 1951', `<path fill="none" stroke="${D}" stroke-width="44" d="M230 350A270 720 0 0 0 770 350"/>${well(230, 1893)}${well(770, 1951)}`);
+};
+
+/** Mehmed Uzun: his seven novels, each spine as long as its title. The coloured one leads to its own entry. */
+export const uzun = (href) => {
+  const books = [['Tu', 130], ['Mirina Kalekî Rind', 530], ['Siya Evînê', 340], ['Rojek ji Rojên Evdalê Zeynikê', 800], ['Bîra Qederê', 385], ['Ronî Mîna Evînê, Tarî Mîna Mirinê', 910], ['Hawara Dîcleyê', 465]];
+  return plate(books.map(([b]) => b).join(', '), books.map(([title, h], i) => {
+    const x = 60 + i * 128, own = title === 'Bîra Qederê';
+    const spine = `<rect x="${x}" y="${1190 - h}" width="112" height="${h}" fill="${own ? D : L}"/><text transform="translate(${x + 73} 1155) rotate(-90)" fill="var(--g)" font-size="50" font-weight="500">${title}</text>`;
+    return own ? `<a href="${href}" aria-label="${title}">${spine}</a>` : spine;
+  }).join('')).replace('role="img"', 'role="group"');
+};
