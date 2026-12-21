@@ -16,6 +16,6 @@ notes:
 
 [Mehmed Uzun](/tr/mehmed-uzun/) 1995’te onun hayatını roman yaptı ve aynı adı koydu. Roman, doğduğunda ölü sanılıp bahçedeki bir kuyunun kenarına bırakılan bebekle başlar, kendi kazdırdığı kuyuda biter.
 
-Kürtlere dilini, alfabesini ve kimliğini vermeye çalışan o [çığlık](/tr/hawar/), geçim sıkıntısı içinde, ülkesinden uzakta sustu.
+Kürtlere dilini, alfabesini ve kimliğini vermeye çalışan o [**Çığlık**](/tr/hawar/), geçim sıkıntısı içinde, ülkesinden uzakta sustu.
 
 Anısına.
