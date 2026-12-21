@@ -6,6 +6,7 @@
 - **Checked live in Edge:** all pages load over HTTPS, internal links work, no external requests, no horizontal overflow at 390, 768 and 1440 px.
 - **Home page drawing:** both ends of the axis are named, the first month and "îro / bugün / today" (merged in #3).
 - **References:** the owner wants references left unexplained. An entry with a drawing gets its page even without text (`hasPage`).
+- **Home page order:** drawing, text, then one list of everything that can be read, headed by the dil drawing. No open and finished lists. A small link leads to the thanks page (`/spas/`, names in `src/lib/thanks.ts`).
 - **Not checked:** Safari, Firefox, a screen reader, a real phone.
 - **How to work:** branch from `main`, run `npm run check` and `npm run build`, open a PR. Anything merged into `main` goes live.
 - **Next:** see `ROADMAP.md`. Remove `previews/` when the owner agrees.
