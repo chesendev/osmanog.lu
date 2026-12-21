@@ -19,3 +19,5 @@ Di 2030an de min ê zanîngeh qedandibe. Gelo hîn hewcedarî bi nivîskarên ne
 Ji tirsên me yên îro kîjan rast derketin, em bi kîjanan dikenin?
 
 Îzmîr, 22.12.2026
+
+Me ev nivîs bi Claude Opus 5.6 û GPT-6.3 Astra re nivîsand.
