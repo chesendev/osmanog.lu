@@ -1,9 +1,9 @@
 ---
 title: Bê welat ez kî me?
 titleLang: ku
-summary: Without a homeland, who am I?
+summary: Without my homeland, who am I?
 opened: 2026-12-22
 art: welat
 ---
 
-Without a homeland, who am I?
+Without my homeland, who am I?
