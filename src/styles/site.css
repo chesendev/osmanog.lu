@@ -41,7 +41,7 @@ h1, h2 { font-family: var(--sans); font-weight: 500; letter-spacing: -.03em; tex
 
 .mark { width: 18px; height: 9px; color: var(--pen); flex: none; }
 .when { display: flex; gap: 10px; align-items: center; font: 400 .9375rem/1.45 var(--sans); color: var(--soft); }
-:is(.on-blue, .on-green) .when { color: inherit; }
+:is(.on-blue, .on-green, .on-pink) .when { color: inherit; }
 
 /* Colour grounds for drawings */
 .pink { --g: var(--pink); --l: var(--ink); --d: var(--pen); }
@@ -95,7 +95,8 @@ footer p { margin: 14px var(--m) 0 var(--axis); max-width: 34em; font: 400 1rem/
 .title { font-size: clamp(2.625rem, 4.9vw, 5.375rem); line-height: 1.04; }
 .hero { display: grid; grid-template-columns: var(--axis) minmax(0, 1fr); background: var(--pen); color: var(--paper); }
 .hero.on-green { background: var(--green); }
-.hero :focus-visible { outline-color: var(--paper); }
+.hero.on-pink { background: var(--pink); color: var(--ink); }
+:is(.on-blue, .on-green).hero :focus-visible { outline-color: var(--paper); }
 .hero .plate svg { height: 100%; }
 .hero .side { display: flex; flex-direction: column; justify-content: space-between; align-items: flex-start; padding: 28px var(--m) 40px 0; }
 .hero .when { margin-bottom: 14px; }

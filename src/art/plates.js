@@ -39,3 +39,6 @@ export const welat = () => {
   const w = [...'welat'].reduce((n, c) => n + W(c, s) + t, -t), y = line(1) - 0.62 * s;
   return plate('Bê … … kî me?', set('Bê', line(0)) + `<path fill="none" stroke="${D}" stroke-width="30" d="M${x0 + 15} ${f(y)}A${f(w - 30)} 150 0 0 0 ${f(x0 + w - 15)} ${f(y + 150)}"/>` + set('ez kî', line(2), 2) + set('me?', line(3)));
 };
+
+/** xal, kevan: the two marks of the site. The arc is a drawn bow, the dot is the head of its arrow. */
+export const kevan = () => plate('Xal û kevan', `<g transform="translate(430 750) rotate(35)" fill="none" stroke="${L}"><path stroke-width="66" d="M-330 0A330 250 0 0 1 330 0"/><path stroke-width="13" stroke-linejoin="round" d="M-330 0L0 260L330 0M0 260V-520"/><circle cy="-570" r="86" fill="${D}" stroke="none"/></g>`);
