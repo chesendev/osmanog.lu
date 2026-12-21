@@ -3,7 +3,7 @@ import { render } from 'astro:content';
 import Page from '../layouts/Page.astro';
 import Mark from './Mark.astro';
 import Address from './Address.astro';
-import { dil, kevan, sir, welat } from '../art/plates.js';
+import { dil, hawar, kevan, sir, welat } from '../art/plates.js';
 import { hasPage, href, months, type Entry } from '../lib/entries';
 import { hats, home, langs, t, type Lang } from '../lib/i18n';
 interface Props { entry: Entry; lang: Lang }
@@ -12,7 +12,7 @@ const v = entry.versions[lang]!, d = v.data, s = t[lang];
 const { Content } = await render(v);
 const written = langs.filter((l) => hasPage(entry.versions[l]));
 const titleLang = d.titleLang ?? lang, title = titleLang === 'ku' ? hats(d.title) : d.title;
-const hero = d.art === 'dil' ? { ground: 'blue', svg: dil(s.dil), lang: undefined } : d.art === 'welat' ? { ground: 'green', svg: welat(), lang: 'ku' } : d.art === 'kevan' ? { ground: 'pink', svg: kevan(), lang: 'ku' } : undefined;
+const hero = d.art === 'dil' ? { ground: 'blue', svg: dil(s.dil), lang: undefined } : d.art === 'welat' ? { ground: 'green', svg: welat(), lang: 'ku' } : d.art === 'kevan' ? { ground: 'pink', svg: kevan(), lang: 'ku' } : d.art === 'hawar' ? { ground: 'blue', svg: hawar(), lang: 'ku' } : undefined;
 const label = d.closed ? s.done : s.open;
 ---
 <Page lang={lang} title={`${d.title} · Mehdi Osmanoğlu`} description={d.summary ?? d.title} versions={Object.fromEntries(written.map((l) => [l, href(entry.slug, l)]))}>

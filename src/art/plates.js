@@ -51,3 +51,14 @@ export const gozeli = () => {
   const village = [[395, 215, 96], [560, 190, 96], [735, 235, 110], [545, 345, 140], [790, 390, 160], [640, 545, 200], [860, 640, 220], [660, 800, 230], [830, 1000, 250], [430, 1090, 270]];
   return plate('Gozelî', village.map((r) => roof(r, L)).join('') + roof([247, 655, 440], D) + glyph(G.e.d, x, y, s, L) + glyph(G.z.d, x + W('e', s) - 0.03 * s, y, s, L));
 };
+
+/** Hawar: the 31 letters of the alphabet of the magazine. The marks it gave to five of them are in colour. */
+export const hawar = () => {
+  const s = 138, abc = [...'abcçdeêfghiîjklmnopqrsştuûvwxyz'];
+  return plate(abc.join(' '), abc.map((c, i) => {
+    const x = 170 + (i % 4) * 220 - W(c, s) / 2, y = 150 + Math.floor(i / 4) * 146;
+    if (!'çêîşû'.includes(c)) return glyph(G[c].d, x, y, s, L);
+    const p = parts(c), mark = p.pop();
+    return glyph(mark, x, y, s, D) + glyph(p.join(''), x, y, s, L);
+  }).join(''));
+};
