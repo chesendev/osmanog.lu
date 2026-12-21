@@ -1,0 +1,38 @@
+// Drawings made from the letters themselves (outlines: Schibsted Grotesk 500). Colours come from CSS: --g ground, --l line, --d accent.
+import G from './glyphs.json';
+const U = 2048, L = 'var(--l)', D = 'var(--d)';
+const f = (n) => +n.toFixed(1), W = (c, s) => (G[c].w * s) / U;
+const glyph = (d, x, y, s, c) => `<path fill="${c}" transform="translate(${f(x)} ${f(y)}) scale(${(s / U).toFixed(5)} ${(-s / U).toFixed(5)})" d="${d}"/>`;
+const parts = (c) => G[c].d.split('Z').filter(Boolean).map((p) => p + 'Z');
+const plate = (alt, body) => `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1250" ${alt ? `role="img" aria-label="${alt}"` : 'aria-hidden="true"'}><rect width="1000" height="1250" fill="var(--g)"/>${body}</svg>`;
+
+/** dil, dil, dîl: the letters stay, the language changes, then the dot becomes a hat. */
+export const dil = ({ alt, rows }) => plate(`${alt}: ${rows.map((r) => r.join(', ')).join('; ')}`, ['i', 'i', 'î'].map((v, i) => {
+  const y = 402 + i * 380, s = 440, [body, hat] = parts(v), air = v === 'î' ? 0.04 * s : 0, t = -0.02 * s;
+  const xi = 60 + W('d', s) + t + air, xl = xi + W(v, s) + t + air;
+  const label = (text, dy, size) => `<text x="600" y="${y - dy}" fill="${L}" font-size="${size}">${text}</text>`;
+  return glyph(G.d.d, 60, y, s, L) + glyph(body, xi, y, s, L) + glyph(hat, xi, y, s, v === 'î' ? D : L) + glyph(G.l.d, xl, y, s, L) + label(rows[i][0], 86, 32) + label(rows[i][1], 0, 82);
+}).join(''));
+
+const frame = (v, s = 600, y = 600) => {
+  const x = (1000 - W('ş', s) - W(v, s) - W('r', s)) / 2, m = x + W('ş', s);
+  return { m, k: s / U, y, word: glyph(G['ş'].d, x, y, s, L) + glyph(G[v].d, m, y, s, L) + glyph(G.r.d, m + W(v, s), y, s, L) };
+};
+/** şîr, şêr, şûr: milk drops from the î, the ş of the lion has a tail, the û of the sword has a blade. */
+export const sir = () => {
+  const a = frame('î'), b = frame('ê'), c = frame('û'), cx = f(a.m + W('î', 600) / 2), t = b.m - W('ş', 600) + 560 * b.k, x1 = f(c.m + 850 * c.k), x2 = f(c.m + 1053 * c.k);
+  const drop = (r) => `M0 ${-2.9 * r}C${0.2 * r} ${-1.85 * r} ${r} ${-0.97 * r} ${r} 0A${r} ${r} 0 0 1 ${-r} 0C${-r} ${-0.97 * r} ${-0.2 * r} ${-1.85 * r} 0 ${-2.9 * r}Z`;
+  return [
+    plate('', `${a.word}<path fill="${D}" transform="translate(${cx} 1040)" d="${drop(64)}"/>`),
+    plate('', `${b.word}<path fill="none" stroke="${D}" stroke-width="30" d="M${f(t)} 735C${f(t)} 1010 ${f(t + 190)} 1130 ${f(t + 360)} 1090C${f(t + 520)} 1050 ${f(t + 430)} 880 ${f(t + 590)} 850"/><path fill="${D}" transform="translate(${f(t + 610)} 838) rotate(52)" d="${drop(52)}"/>`),
+    plate('', `${c.word}<path fill="${D}" d="M${x1} 626H${x2}V1080L${x1} 1180Z"/>`),
+  ];
+};
+
+/** Bê … ez kî me?: the word welat is missing. Its place stays open, exactly as wide as the word, over half an arc: open, as on the home page. */
+export const welat = (alt) => {
+  const s = 330, t = -0.03 * s, x0 = 70, line = (y) => 300 + y * 285;
+  const set = (word, y) => { let x = x0, o = ''; for (const c of word) { if (c === ' ') { x += 0.2 * s; continue; } o += glyph(G[c].d, x, y, s, L); x += W(c, s) + t; } return o; };
+  const w = [...'welat'].reduce((n, c) => n + W(c, s) + t, -t), y = line(1) - 0.62 * s;
+  return plate(alt, set('Bê', line(0)) + `<path fill="none" stroke="${D}" stroke-width="30" d="M${x0 + 15} ${f(y)}A${f(w - 30)} 150 0 0 0 ${f(x0 + w - 15)} ${f(y + 150)}"/>` + set('ez kî', line(2)) + set('me?', line(3)));
+};

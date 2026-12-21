@@ -1,0 +1,17 @@
+---
+// Decorative for assistive technology: the two lists below it say the same thing in words.
+import { timeline, wide, narrow, type Arc } from '../lib/timeline';
+interface Props { entries: Arc[] }
+const { entries } = Astro.props;
+const drawings = [['wide', timeline(entries, wide)], ['narrow', timeline(entries, narrow)]] as const;
+---
+<div class="line" aria-hidden="true">
+  {drawings.map(([name, d]) => (
+    <svg class={name} viewBox={d.viewBox}>
+      {d.closed.map((c) => c.d && <path d={c.d} fill="none" stroke="var(--ink)" stroke-width={d.thin} />)}
+      {d.open.map((o) => <path d={o.d} fill="none" stroke="var(--pen)" stroke-width={d.thick} />)}
+      {d.closed.map((c) => <circle cx={c.x} cy="0" r={d.dot} fill="var(--ink)" />)}
+      {d.labels.map((l) => <text x={d.right} y={l.y} text-anchor="end">{l.title}</text>)}
+    </svg>
+  ))}
+</div>

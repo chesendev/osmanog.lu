@@ -1,0 +1,1031 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#FFF3E8">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23191919'/%3E%3Ccircle cx='16' cy='16' r='6' fill='%23FFE0C9'/%3E%3C/svg%3E">
+  <title>Mehdi Osmanoğlu — osmanog.lu · Direction 01: Monograph</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@400;500;600&family=Martian+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://api.fontshare.com/v2/css?f[]=switzer@301,401&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --terracotta: #78260C;
+      --peach: #FFE0C9;
+      --cream: #FFF3E8;
+      --charcoal: #191919;
+
+      --space-1: 8px;
+      --space-2: 16px;
+      --space-3: 24px;
+      --space-4: 32px;
+      --space-5: 48px;
+      --space-6: 64px;
+      --space-7: 96px;
+      --space-8: 128px;
+
+      --font-sans: "Host Grotesk", ui-sans-serif, system-ui, -apple-system, sans-serif;
+      --font-mono: "Martian Mono", ui-monospace, SFMono-Regular, monospace;
+      --font-accent: "Switzer", "Host Grotesk", sans-serif;
+
+      --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+      --dur-fast: 160ms;
+      --dur-mid: 220ms;
+
+      color-scheme: light;
+      --color-paper: var(--cream);
+      --color-paper-2: color-mix(in srgb, var(--color-ink) 4%, var(--color-paper));
+      --color-ink: var(--charcoal);
+      --color-ink-2: color-mix(in srgb, var(--color-ink) 86%, var(--color-paper));
+      --color-muted: color-mix(in srgb, var(--color-ink) 70%, var(--color-paper));
+      --color-rule-2: color-mix(in srgb, var(--color-ink) 50%, var(--color-paper));
+      --color-rule: color-mix(in srgb, var(--color-ink) 15%, var(--color-paper));
+      --color-accent: var(--terracotta);
+      --color-accent-ink: var(--cream);
+      --color-contour: color-mix(in srgb, var(--terracotta) 28%, transparent);
+    }
+
+    :root[data-theme="dark"] {
+      color-scheme: dark;
+      --color-paper: var(--charcoal);
+      --color-paper-2: color-mix(in srgb, var(--color-ink) 5%, var(--color-paper));
+      --color-ink: var(--cream);
+      --color-ink-2: color-mix(in srgb, var(--color-ink) 86%, var(--color-paper));
+      --color-muted: color-mix(in srgb, var(--color-ink) 70%, var(--color-paper));
+      --color-rule-2: color-mix(in srgb, var(--color-ink) 50%, var(--color-paper));
+      --color-rule: color-mix(in srgb, var(--color-ink) 15%, var(--color-paper));
+      --color-accent: var(--peach);
+      --color-accent-ink: var(--charcoal);
+      --color-contour: color-mix(in srgb, var(--peach) 24%, transparent);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+
+    html {
+      scroll-behavior: smooth;
+      background: var(--color-paper);
+      color: var(--color-ink);
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--font-sans);
+      font-weight: 400;
+      font-size: 1.0625rem;
+      line-height: 1.55;
+      background: var(--color-paper);
+      color: var(--color-ink-2);
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+      overflow-x: clip;
+    }
+
+    ::selection {
+      background: var(--color-accent);
+      color: var(--color-accent-ink);
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--color-accent);
+      outline-offset: 3px;
+    }
+
+    h1, h2, h3 {
+      margin: 0;
+      font-weight: 600;
+      color: var(--color-ink);
+      text-wrap: balance;
+    }
+
+    p {
+      margin: 0;
+      text-wrap: pretty;
+    }
+
+    a {
+      color: var(--color-accent);
+      text-decoration: underline;
+      text-decoration-thickness: 1px;
+      text-underline-offset: 0.2em;
+      text-decoration-color: var(--color-rule-2);
+      transition: text-decoration-color var(--dur-fast) var(--ease-out), color var(--dur-fast) var(--ease-out);
+    }
+
+    a:hover {
+      text-decoration-color: var(--color-accent);
+    }
+
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: 0;
+    }
+
+    .skip-link:focus-visible {
+      position: fixed;
+      left: var(--space-2);
+      top: var(--space-2);
+      z-index: 100;
+      padding: var(--space-1) var(--space-2);
+      background: var(--color-paper);
+      color: var(--color-ink);
+      border: 1px solid var(--color-rule-2);
+      text-decoration: none;
+    }
+
+    /* Two-zone Swiss Monograph Shell: fixed archival rail + editorial folio */
+    .folio {
+      display: grid;
+      grid-template-columns: minmax(220px, 272px) minmax(0, 1fr);
+      min-height: 100svh;
+    }
+
+    .rail {
+      position: sticky;
+      top: 0;
+      height: 100svh;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: var(--space-5) var(--space-4) var(--space-4);
+      border-right: 1px solid var(--color-rule);
+      background: var(--color-paper);
+    }
+
+    .rail__top {
+      display: grid;
+      gap: var(--space-5);
+    }
+
+    .monogram {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: var(--space-2);
+    }
+
+    .monogram__mark {
+      font-size: 1.125rem;
+      font-weight: 600;
+      letter-spacing: -0.025em;
+      color: var(--color-ink);
+      text-decoration: none;
+    }
+
+    .monogram__dot {
+      color: var(--color-accent);
+    }
+
+    .theme-btn {
+      appearance: none;
+      background: transparent;
+      border: 1px solid var(--color-rule-2);
+      border-radius: 999px;
+      color: var(--color-ink);
+      font-family: var(--font-sans);
+      font-size: 0.875rem;
+      font-weight: 500;
+      min-height: 36px;
+      padding: 0 14px;
+      cursor: pointer;
+      transition: background-color var(--dur-fast) var(--ease-out), border-color var(--dur-fast) var(--ease-out);
+    }
+
+    .theme-btn:hover {
+      background: var(--color-paper-2);
+      border-color: var(--color-accent);
+    }
+
+    .index-nav {
+      display: grid;
+      gap: 4px;
+    }
+
+    .index-nav a {
+      display: grid;
+      grid-template-columns: 2.25rem 1fr auto;
+      align-items: center;
+      gap: var(--space-1);
+      padding: 10px 0;
+      border-top: 1px solid var(--color-rule);
+      color: var(--color-muted);
+      text-decoration: none;
+      font-size: 0.875rem;
+      font-weight: 500;
+      transition: color var(--dur-fast) var(--ease-out);
+    }
+
+    .index-nav a:last-child {
+      border-bottom: 1px solid var(--color-rule);
+    }
+
+    .index-nav a:hover,
+    .index-nav a[aria-current="true"] {
+      color: var(--color-ink);
+    }
+
+    .index-nav__num {
+      font-family: var(--font-mono);
+      font-size: 0.8125rem;
+      font-variant-numeric: tabular-nums;
+      color: var(--color-muted);
+    }
+
+    .index-nav__pip {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--color-accent);
+      opacity: 0;
+      transition: opacity var(--dur-fast) var(--ease-out);
+    }
+
+    .index-nav a[aria-current="true"] .index-nav__pip {
+      opacity: 1;
+    }
+
+    .rail__foot {
+      display: grid;
+      gap: var(--space-3);
+    }
+
+    .rail__contours {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .rail__meta {
+      font-family: var(--font-mono);
+      font-size: 0.8125rem;
+      line-height: 1.5;
+      color: var(--color-muted);
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Main editorial column */
+    .canvas {
+      min-width: 0;
+    }
+
+    .band {
+      padding: var(--space-7) clamp(var(--space-3), 6vw, var(--space-7)) var(--space-8);
+      border-bottom: 1px solid var(--color-rule);
+    }
+
+    .band--opening {
+      padding-top: clamp(var(--space-6), 10vh, var(--space-8));
+    }
+
+    .measure {
+      max-width: 960px;
+    }
+
+    /* Opening spread */
+    .opening__grid {
+      display: grid;
+      grid-template-columns: repeat(12, minmax(0, 1fr));
+      gap: var(--space-4);
+      align-items: end;
+    }
+
+    .opening__head {
+      grid-column: 1 / span 9;
+    }
+
+    .opening__name {
+      font-size: clamp(2.75rem, 6.2vw, 5.25rem);
+      line-height: 1.03;
+      letter-spacing: -0.035em;
+    }
+
+    .opening__role {
+      margin-top: var(--space-3);
+      font-size: clamp(1.125rem, 1.5vw, 1.375rem);
+      line-height: 1.45;
+      color: var(--color-muted);
+      max-width: 44ch;
+    }
+
+    .opening__aside {
+      grid-column: 10 / span 3;
+      padding-left: var(--space-3);
+      border-left: 1px solid var(--color-rule);
+      display: grid;
+      gap: var(--space-1);
+    }
+
+    .meta-line {
+      font-family: var(--font-mono);
+      font-size: 0.8125rem;
+      line-height: 1.45;
+      color: var(--color-muted);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .meta-line strong {
+      font-weight: 500;
+      color: var(--color-ink);
+    }
+
+    .bio-split {
+      margin-top: var(--space-6);
+      padding-top: var(--space-5);
+      border-top: 1px solid var(--color-rule);
+      display: grid;
+      grid-template-columns: repeat(12, minmax(0, 1fr));
+      gap: var(--space-4);
+    }
+
+    .bio-split__prose {
+      grid-column: 1 / span 7;
+      display: grid;
+      gap: var(--space-3);
+      max-width: 62ch;
+    }
+
+    .bio-split__langs {
+      grid-column: 9 / span 4;
+    }
+
+    .subhead {
+      font-size: 1rem;
+      font-weight: 600;
+      margin-bottom: var(--space-2);
+      color: var(--color-ink);
+    }
+
+    .lang-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .lang-list li {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: var(--space-2);
+      padding: 10px 0;
+      border-top: 1px solid var(--color-rule);
+      font-size: 0.9375rem;
+    }
+
+    .lang-list li:last-child {
+      border-bottom: 1px solid var(--color-rule);
+    }
+
+    .lang-list__name {
+      color: var(--color-ink);
+      font-weight: 500;
+    }
+
+    .lang-list__level {
+      font-family: var(--font-mono);
+      font-size: 0.8125rem;
+      color: var(--color-muted);
+    }
+
+    /* Section grid: asymmetric 3 + 9 inside canvas */
+    .section-grid {
+      display: grid;
+      grid-template-columns: repeat(12, minmax(0, 1fr));
+      gap: var(--space-4);
+      align-items: start;
+    }
+
+    .section-grid__label {
+      grid-column: 1 / span 4;
+      display: grid;
+      gap: var(--space-1);
+    }
+
+    .section-grid__num {
+      font-family: var(--font-mono);
+      font-size: 0.8125rem;
+      color: var(--color-accent);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .section-grid__title {
+      font-size: clamp(1.5rem, 2.2vw, 2rem);
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+    }
+
+    .section-grid__body {
+      grid-column: 5 / span 8;
+    }
+
+    /* Ledger table */
+    .ledger {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    .ledger tr {
+      border-top: 1px solid var(--color-rule);
+    }
+
+    .ledger tr:last-child {
+      border-bottom: 1px solid var(--color-rule);
+    }
+
+    .ledger th,
+    .ledger td {
+      padding: var(--space-2) 0;
+      text-align: left;
+      vertical-align: baseline;
+    }
+
+    .ledger th {
+      width: 7.5rem;
+      padding-right: var(--space-2);
+      font-family: var(--font-mono);
+      font-size: 0.875rem;
+      font-weight: 400;
+      color: var(--color-muted);
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+    }
+
+    .ledger__primary {
+      display: block;
+      font-weight: 500;
+      color: var(--color-ink);
+    }
+
+    .ledger__secondary {
+      display: block;
+      margin-top: 2px;
+      font-size: 0.9375rem;
+      color: var(--color-muted);
+    }
+
+    /* Personal expression & interests */
+    .statement {
+      font-family: var(--font-accent);
+      font-style: italic;
+      font-weight: 300;
+      font-size: clamp(1.75rem, 3.2vw, 2.75rem);
+      line-height: 1.14;
+      letter-spacing: -0.01em;
+      color: var(--color-ink);
+      max-width: 24ch;
+      margin-bottom: var(--space-5);
+    }
+
+    .interest-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .interest-list li {
+      display: grid;
+      grid-template-columns: 2.5rem minmax(0, 1fr);
+      gap: var(--space-2);
+      padding: var(--space-2) 0;
+      border-top: 1px solid var(--color-rule);
+    }
+
+    .interest-list li:last-child {
+      border-bottom: 1px solid var(--color-rule);
+    }
+
+    .interest-list__idx {
+      font-family: var(--font-mono);
+      font-size: 0.8125rem;
+      line-height: 1.8;
+      color: var(--color-accent);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .interest-list__title {
+      display: block;
+      font-weight: 500;
+      color: var(--color-ink);
+    }
+
+    .interest-list__desc {
+      display: block;
+      margin-top: 4px;
+      font-size: 0.9375rem;
+      color: var(--color-muted);
+      max-width: 56ch;
+    }
+
+    .notes-block {
+      margin-top: var(--space-5);
+      padding: var(--space-3);
+      background: var(--color-paper-2);
+      border: 1px solid var(--color-rule);
+      border-radius: 4px;
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: var(--space-3);
+      flex-wrap: wrap;
+    }
+
+    .notes-block__title {
+      font-weight: 500;
+      color: var(--color-ink);
+    }
+
+    .notes-block__meta {
+      font-family: var(--font-mono);
+      font-size: 0.8125rem;
+      color: var(--color-muted);
+    }
+
+    /* Builder bridge block */
+    .bridge {
+      margin-top: var(--space-6);
+      padding-top: var(--space-4);
+      border-top: 1px solid var(--color-rule-2);
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: var(--space-3);
+      flex-wrap: wrap;
+    }
+
+    .bridge__copy {
+      font-size: clamp(1.125rem, 1.8vw, 1.375rem);
+      font-weight: 500;
+      color: var(--color-ink);
+    }
+
+    .bridge__link {
+      font-family: var(--font-mono);
+      font-size: 0.9375rem;
+      font-weight: 500;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    /* Single Terracotta Contact Band */
+    .panel-terracotta {
+      --color-paper: var(--terracotta);
+      --color-ink: var(--cream);
+      --color-ink-2: color-mix(in srgb, var(--color-ink) 88%, var(--color-paper));
+      --color-muted: color-mix(in srgb, var(--color-ink) 72%, var(--color-paper));
+      --color-rule-2: color-mix(in srgb, var(--color-ink) 50%, var(--color-paper));
+      --color-rule: color-mix(in srgb, var(--color-ink) 18%, var(--color-paper));
+      --color-accent: var(--cream);
+
+      background: var(--color-paper);
+      color: var(--color-ink);
+      padding-top: var(--space-7);
+    }
+
+    .panel-terracotta__inner {
+      padding-inline: clamp(var(--space-3), 6vw, var(--space-7));
+    }
+
+    .contact-lead {
+      font-family: var(--font-accent);
+      font-style: italic;
+      font-weight: 300;
+      font-size: clamp(2.25rem, 4.5vw, 3.75rem);
+      line-height: 1.1;
+      color: var(--cream);
+    }
+
+    .contact-row {
+      margin-top: var(--space-4);
+      display: flex;
+      align-items: center;
+      gap: var(--space-3);
+      flex-wrap: wrap;
+    }
+
+    .contact-email {
+      font-size: clamp(1.375rem, 2.8vw, 2.25rem);
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      color: var(--cream);
+      text-decoration-color: var(--color-rule-2);
+    }
+
+    .copy-btn {
+      appearance: none;
+      min-height: 44px;
+      padding: 0 18px;
+      border-radius: 999px;
+      border: 1px solid var(--color-rule-2);
+      background: transparent;
+      color: var(--cream);
+      font-family: var(--font-sans);
+      font-size: 0.875rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: background-color var(--dur-fast) var(--ease-out);
+    }
+
+    .copy-btn:hover {
+      background: color-mix(in srgb, var(--cream) 12%, transparent);
+    }
+
+    .social-row {
+      list-style: none;
+      margin: var(--space-5) 0 0;
+      padding: var(--space-4) 0 0;
+      border-top: 1px solid var(--color-rule);
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-3) var(--space-5);
+    }
+
+    .social-row a {
+      color: var(--cream);
+      font-weight: 500;
+      text-decoration-color: var(--color-rule-2);
+    }
+
+    .colophon {
+      margin-top: var(--space-5);
+      font-size: 0.875rem;
+      color: var(--color-muted);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .panorama {
+      display: block;
+      width: 100%;
+      height: auto;
+      margin-top: var(--space-6);
+    }
+
+    .panorama--small {
+      display: none;
+    }
+
+    /* Responsive: tablet & mobile */
+    @media (max-width: 60rem) {
+      .folio {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .rail {
+        position: sticky;
+        top: 0;
+        height: auto;
+        z-index: 20;
+        flex-direction: row;
+        align-items: center;
+        padding: var(--space-2) var(--space-3);
+        border-right: 0;
+        border-bottom: 1px solid var(--color-rule);
+      }
+
+      .rail__top {
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: var(--space-2);
+      }
+
+      .index-nav,
+      .rail__foot {
+        display: none;
+      }
+
+      .opening__grid,
+      .bio-split,
+      .section-grid {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .opening__head,
+      .opening__aside,
+      .bio-split__prose,
+      .bio-split__langs,
+      .section-grid__label,
+      .section-grid__body {
+        grid-column: 1 / -1;
+      }
+
+      .opening__aside {
+        padding-left: 0;
+        padding-top: var(--space-2);
+        border-left: 0;
+        border-top: 1px solid var(--color-rule);
+        display: flex;
+        flex-wrap: wrap;
+        gap: var(--space-2) var(--space-4);
+      }
+
+      .band {
+        padding: var(--space-5) var(--space-3) var(--space-6);
+      }
+    }
+
+    @media (max-width: 40rem) {
+      .band {
+        padding: var(--space-5) var(--space-2) var(--space-6);
+      }
+
+      .panel-terracotta__inner {
+        padding-inline: var(--space-2);
+      }
+
+      .ledger th {
+        width: 6rem;
+        font-size: 0.8125rem;
+      }
+
+      .panorama--wide { display: none; }
+      .panorama--small { display: block; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { transition: none !important; animation: none !important; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="folio">
+    <aside class="rail" aria-label="Document index">
+      <div class="rail__top">
+        <div class="monogram">
+          <a href="#top" class="monogram__mark">osmanog<span class="monogram__dot">.</span>lu</a>
+          <button type="button" class="theme-btn" id="themeToggle" aria-label="Switch color theme">Dark</button>
+        </div>
+
+        <nav class="index-nav" aria-label="Primary sections">
+          <a href="#biography" aria-current="true">
+            <span class="index-nav__num">01</span>
+            <span>Biography</span>
+            <span class="index-nav__pip" aria-hidden="true"></span>
+          </a>
+          <a href="#record">
+            <span class="index-nav__num">02</span>
+            <span>Record</span>
+            <span class="index-nav__pip" aria-hidden="true"></span>
+          </a>
+          <a href="#focus">
+            <span class="index-nav__num">03</span>
+            <span>Focus &amp; Notes</span>
+            <span class="index-nav__pip" aria-hidden="true"></span>
+          </a>
+          <a href="#contact">
+            <span class="index-nav__num">04</span>
+            <span>Contact</span>
+            <span class="index-nav__pip" aria-hidden="true"></span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="rail__foot">
+        <svg class="rail__contours" viewBox="0 0 220 76" aria-hidden="true" focusable="false">
+          <g fill="none" stroke="var(--color-contour)" stroke-width="1.15" stroke-linecap="round">
+            <path d="M0 68 C32 58, 56 42, 92 48 C126 54, 152 24, 188 18 C202 15, 212 20, 220 26"/>
+            <path d="M0 74 C38 66, 66 54, 102 58 C134 62, 160 38, 194 34 C206 32, 214 36, 220 40"/>
+            <path d="M24 76 C58 70, 86 64, 118 66 C148 68, 174 52, 206 50 C212 49, 216 51, 220 53"/>
+          </g>
+        </svg>
+        <div class="rail__meta">
+          İzmir, Türkiye<br>
+          Monograph · 01
+        </div>
+      </div>
+    </aside>
+
+    <main id="main" class="canvas">
+      <section id="biography" class="band band--opening">
+        <div class="measure">
+          <div class="opening__grid">
+            <div class="opening__head">
+              <h1 id="top" class="opening__name">Mehdi Osmanoğlu</h1>
+              <p class="opening__role">Computer science student at Dokuz Eylül University, learning backend systems from the fundamentals and building in public.</p>
+            </div>
+            <div class="opening__aside">
+              <p class="meta-line"><strong>Location</strong><br>İzmir, Türkiye</p>
+              <p class="meta-line"><strong>Study</strong><br>2025–2030</p>
+              <p class="meta-line"><strong>Practice</strong><br>Java &amp; Spring Boot</p>
+            </div>
+          </div>
+
+          <div class="bio-split">
+            <div class="bio-split__prose">
+              <p>I am in my first year of Computer Science at Dokuz Eylül University. Most of my technical time goes into learning Java, Spring Boot, PostgreSQL, and testing by writing the code myself rather than skimming frameworks.</p>
+              <p>Outside coursework, I contribute to the local developer community with GDG İzmir, collaborate with Avalanche Team1, and explore practical workflows with AI, automation, and agents.</p>
+            </div>
+
+            <div class="bio-split__langs">
+              <h2 class="subhead">Languages</h2>
+              <ul class="lang-list">
+                <li><span class="lang-list__name">Kurdish</span><span class="lang-list__level">native</span></li>
+                <li><span class="lang-list__name">Turkish</span><span class="lang-list__level">native</span></li>
+                <li><span class="lang-list__name">English</span><span class="lang-list__level">upper-intermediate</span></li>
+                <li><span class="lang-list__name">German</span><span class="lang-list__level">learning</span></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="record" class="band">
+        <div class="measure section-grid">
+          <div class="section-grid__label">
+            <span class="section-grid__num">02</span>
+            <h2 class="section-grid__title">Education &amp; experience</h2>
+          </div>
+
+          <div class="section-grid__body">
+            <table class="ledger">
+              <tbody>
+                <tr>
+                  <th scope="row">2025–2030</th>
+                  <td>
+                    <span class="ledger__primary">Dokuz Eylül University</span>
+                    <span class="ledger__secondary">Computer Science · İzmir</span>
+                  </td>
+                </tr>
+                <tr>
+                  <th scope="row">2026</th>
+                  <td>
+                    <span class="ledger__primary">DevFest İzmir’26</span>
+                    <span class="ledger__secondary">Staff</span>
+                  </td>
+                </tr>
+                <tr>
+                  <th scope="row">2026</th>
+                  <td>
+                    <span class="ledger__primary">GDG İzmir</span>
+                    <span class="ledger__secondary">Social media team</span>
+                  </td>
+                </tr>
+                <tr>
+                  <th scope="row">2026</th>
+                  <td>
+                    <span class="ledger__primary">Avalanche Team1</span>
+                    <span class="ledger__secondary">Collaborator</span>
+                  </td>
+                </tr>
+                <tr>
+                  <th scope="row">2026</th>
+                  <td>
+                    <span class="ledger__primary">ODTÜ Blockchain Days</span>
+                    <span class="ledger__secondary">Attendee</span>
+                  </td>
+                </tr>
+                <tr>
+                  <th scope="row">2025</th>
+                  <td>
+                    <span class="ledger__primary">DevFest Istanbul</span>
+                    <span class="ledger__secondary">Attendee</span>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section id="focus" class="band">
+        <div class="measure section-grid">
+          <div class="section-grid__label">
+            <span class="section-grid__num">03</span>
+            <h2 class="section-grid__title">Interests &amp; notes</h2>
+          </div>
+
+          <div class="section-grid__body">
+            <p class="statement">“Fundamentals practiced daily, not collected as résumé keywords.”</p>
+
+            <ol class="interest-list">
+              <li>
+                <span class="interest-list__idx">01</span>
+                <div>
+                  <span class="interest-list__title">Backend foundations</span>
+                  <span class="interest-list__desc">Java, Spring Boot, PostgreSQL, Docker, JUnit 5, and Testcontainers — written by hand to understand what sits beneath abstractions.</span>
+                </div>
+              </li>
+              <li>
+                <span class="interest-list__idx">02</span>
+                <div>
+                  <span class="interest-list__title">AI, automation, and personal tools</span>
+                  <span class="interest-list__desc">Building lightweight tools and agent workflows for real day-to-day needs.</span>
+                </div>
+              </li>
+              <li>
+                <span class="interest-list__idx">03</span>
+                <div>
+                  <span class="interest-list__title">Community &amp; ecosystems</span>
+                  <span class="interest-list__desc">Contributing to developer events and communication in İzmir and Web3 communities.</span>
+                </div>
+              </li>
+              <li>
+                <span class="interest-list__idx">04</span>
+                <div>
+                  <span class="interest-list__title">Multilingual study</span>
+                  <span class="interest-list__desc">Daily technical English practice alongside native Kurdish, Turkish, and ongoing German study.</span>
+                </div>
+              </li>
+            </ol>
+
+            <div class="notes-block">
+              <span class="notes-block__title">Notes &amp; essays</span>
+              <span class="notes-block__meta">Forthcoming — first entries reserved for published personal writing.</span>
+            </div>
+
+            <div class="bridge">
+              <p class="bridge__copy">I build things under the name chesen.</p>
+              <a class="bridge__link" href="https://chesen.dev" target="_blank" rel="noopener noreferrer">chesen.dev ↗</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <footer id="contact" class="panel-terracotta">
+        <div class="panel-terracotta__inner">
+          <div class="measure">
+            <p class="contact-lead">Write anytime.</p>
+            <div class="contact-row">
+              <a class="contact-email" href="mailto:hello@chesen.dev">hello@chesen.dev</a>
+              <button type="button" class="copy-btn" id="copyEmail">Copy email</button>
+            </div>
+
+            <ul class="social-row">
+              <li><a href="https://github.com/chesendev" target="_blank" rel="noopener noreferrer">GitHub ↗</a></li>
+              <li><a href="https://www.linkedin.com/in/mehdiosmanoglu" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></li>
+              <li><a href="https://chesen.dev" target="_blank" rel="noopener noreferrer">chesen.dev ↗</a></li>
+            </ul>
+
+            <p class="colophon">© 2026 Mehdi Osmanoğlu · osmanog.lu</p>
+          </div>
+        </div>
+
+        <svg class="panorama panorama--wide" viewBox="0 0 1200 132" aria-hidden="true" focusable="false">
+          <g fill="none" stroke="#FFE0C9" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M0 132 C85 112, 165 88, 240 82 C315 76, 370 50, 445 64 C520 78, 595 96, 685 78 C775 60, 845 20, 935 16 C1025 12, 1110 68, 1200 132" stroke-width="1.6"/>
+            <path d="M40 132 C125 118, 200 100, 275 96 C348 92, 405 74, 480 86 C552 98, 632 108, 718 92 C804 76, 872 44, 956 42 C1040 40, 1118 88, 1188 132" stroke-width="1" opacity="0.72"/>
+            <path d="M120 132 C200 122, 268 112, 336 110 C406 108, 464 96, 536 104 C612 112, 686 118, 766 106 C848 94, 908 70, 982 70 C1054 70, 1118 104, 1168 132" stroke-width="0.9" opacity="0.5"/>
+          </g>
+        </svg>
+
+        <svg class="panorama panorama--small" viewBox="0 0 600 116" aria-hidden="true" focusable="false">
+          <g fill="none" stroke="#FFE0C9" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M0 116 C56 96, 108 60, 164 56 C220 52, 264 82, 326 78 C388 74, 434 20, 486 18 C532 16, 566 72, 600 116" stroke-width="1.6"/>
+            <path d="M36 116 C92 102, 138 78, 192 76 C246 74, 290 94, 348 90 C406 86, 448 48, 496 46 C538 44, 568 88, 594 116" stroke-width="1" opacity="0.65"/>
+          </g>
+        </svg>
+      </footer>
+    </main>
+  </div>
+
+  <script>
+    const root = document.documentElement;
+    const toggle = document.getElementById("themeToggle");
+    const metaTheme = document.querySelector('meta[name="theme-color"]');
+
+    function applyTheme(next) {
+      root.dataset.theme = next;
+      toggle.textContent = next === "dark" ? "Light" : "Dark";
+      metaTheme.setAttribute("content", next === "dark" ? "#191919" : "#FFF3E8");
+    }
+
+    const q = new URLSearchParams(location.search).get("theme");
+    if (q === "dark" || q === "light") applyTheme(q);
+
+    toggle.addEventListener("click", () => {
+      applyTheme(root.dataset.theme === "dark" ? "light" : "dark");
+    });
+
+    const copyBtn = document.getElementById("copyEmail");
+    copyBtn.addEventListener("click", async () => {
+      try {
+        await navigator.clipboard.writeText("hello@chesen.dev");
+        copyBtn.textContent = "Copied";
+        setTimeout(() => { copyBtn.textContent = "Copy email"; }, 2000);
+      } catch {
+        location.href = "mailto:hello@chesen.dev";
+      }
+    });
+
+    const navLinks = [...document.querySelectorAll(".index-nav a")];
+    const sections = navLinks.map((a) => document.querySelector(a.getAttribute("href")));
+    const onScroll = () => {
+      let activeIdx = 0;
+      const y = window.innerHeight * 0.35;
+      sections.forEach((sec, i) => {
+        if (sec && sec.getBoundingClientRect().top <= y) activeIdx = i;
+      });
+      if (document.documentElement.scrollHeight - (window.scrollY + window.innerHeight) < 40) {
+        activeIdx = navLinks.length - 1;
+      }
+      navLinks.forEach((a, i) => a.setAttribute("aria-current", i === activeIdx ? "true" : "false"));
+    };
+    window.addEventListener("scroll", onScroll, { passive: true });
+  </script>
+</body>
+</html>

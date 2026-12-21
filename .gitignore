@@ -1,0 +1,16 @@
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.hallmark/
+node_modules/
+.next/
+__pycache__/
+target/
+.venv/
+raw/
+renders/
+dist/
+dist-review/
+.astro/

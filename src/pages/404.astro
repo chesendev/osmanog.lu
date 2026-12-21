@@ -1,0 +1,10 @@
+---
+import Page from '../layouts/Page.astro';
+import { home, langs, t } from '../lib/i18n';
+---
+<Page lang="ku" title="404 · Mehdi Osmanoğlu" description={t.ku.lost}>
+  <main class="head">
+    <h1 class="title">404</h1>
+    {langs.map((l) => <p lang={l}>{t[l].lost} <a href={home(l)}>{t[l].back}</a></p>)}
+  </main>
+</Page>
