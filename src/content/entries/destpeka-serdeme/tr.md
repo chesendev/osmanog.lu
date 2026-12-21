@@ -19,3 +19,5 @@ Ben bilgisayar bilimlerinin ilk yılındayım. Yıllarımı vereceğim şey, ben
 Bugünkü korkularımızın hangisi çıktı, hangisine gülüyoruz?
 
 İzmir, 22 Aralık 2026
+
+Bu metni Claude Opus 5.6 ve GPT-6.3 Astra ile beraber yazdık.

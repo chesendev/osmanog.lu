@@ -19,3 +19,5 @@ In 2030 I will have graduated. Are programmers still needed? Is the phone still 
 Which of today’s fears came true, and which ones make us laugh?
 
 İzmir, 22 December 2026
+
+Written together with Claude Opus 5.6 and GPT-6.3 Astra.
