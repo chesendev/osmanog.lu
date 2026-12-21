@@ -4,6 +4,7 @@
 
 - **Done:** The Kurdish-first site (ADR-003) was merged in #2 and published. HTTPS works for the domain and `www`. The text of all three languages is approved. The Pages source is GitHub Actions.
 - **Checked live in Edge:** all pages load over HTTPS, internal links work, no external requests, no horizontal overflow at 390, 768 and 1440 px.
+- **Home page drawing:** both ends of the axis are named, the first month and "îro / bugün / today" (merged in #3).
 - **Not checked:** Safari, Firefox, a screen reader, a real phone.
 - **How to work:** branch from `main`, run `npm run check` and `npm run build`, open a PR. Anything merged into `main` goes live.
 - **Next:** see `ROADMAP.md`. Remove `previews/` when the owner agrees.
