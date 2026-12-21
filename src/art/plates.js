@@ -78,3 +78,13 @@ export const uzun = (href) => {
     return own ? `<a href="${href}" aria-label="${title}">${spine}</a>` : spine;
   }).join('')).replace('role="img"', 'role="group"');
 };
+
+/** Gavur Mahallesi, by way of Nar Çiçekleri: an open pomegranate. Seeds of three colours, one skin. */
+export const nar = () => {
+  const seeds = [], P = 'var(--paper)', B = 'var(--pen)', K = 'var(--ink)';
+  for (let row = -4; row <= 4; row++) for (let i = -4; i <= 4; i++) {
+    const x = (i + (row % 2 ? 0.5 : 0)) * 78, y = row * 68;
+    if (Math.hypot(x, y) < 265) seeds.push(`<circle cx="${f(500 + x)}" cy="${f(735 + y)}" r="29" fill="${[P, B, K][(((i - row) % 3) + 3) % 3]}"/>`);
+  }
+  return plate('', `<path fill="${D}" d="M405 420L345 175L445 265L500 150L555 265L655 175L595 420Z"/><circle cx="500" cy="735" r="360" fill="${D}"/>${seeds.join('')}`);
+};

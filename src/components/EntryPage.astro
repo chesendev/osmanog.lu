@@ -3,7 +3,7 @@ import { render } from 'astro:content';
 import Page from '../layouts/Page.astro';
 import Mark from './Mark.astro';
 import Address from './Address.astro';
-import { bir, dil, hawar, kevan, sir, uzun, welat } from '../art/plates.js';
+import { bir, dil, hawar, kevan, nar, sir, uzun, welat } from '../art/plates.js';
 import { hasPage, href, months, type Entry } from '../lib/entries';
 import { hats, home, langs, t, type Lang } from '../lib/i18n';
 interface Props { entry: Entry; lang: Lang }
@@ -19,6 +19,7 @@ const plates: Record<string, { ground: string; svg: string; lang?: string }> = {
   hawar: { ground: 'blue', svg: hawar(), lang: 'ku' },
   bir: { ground: 'paper', svg: bir(), lang: 'ku' },
   uzun: { ground: 'green', svg: uzun(href('bira-qedere', lang)), lang: 'ku' },
+  nar: { ground: 'green', svg: nar() },
 };
 const hero = d.art ? plates[d.art] : undefined;
 const label = d.closed ? s.done : s.open;
