@@ -8,7 +8,7 @@ export const thanks: { title: Record<Lang, string>; people: [name: string, word:
     ['Malika Favre', 'op art'],
     ['Olimpia Zagnoli', { ku: 'reng', tr: 'renk', en: 'colour' }],
     ['Emiliano Ponzi', { ku: 'metafor', tr: 'metafor', en: 'metaphor' }],
-    ['Adrian Johnson', { ku: 'sadeyî', tr: 'sadelik', en: 'simplicity' }],
+    ['Adrian Johnson', { ku: 'xwerû', tr: 'sadelik', en: 'simplicity' }],
     ['Tatsuro Kiuchi', { ku: 'atmosfer', tr: 'atmosfer', en: 'atmosphere' }],
   ] },
   { title: { ku: 'grafîk û tîpografî', tr: 'grafik ve tipografi', en: 'graphics and type' }, people: [
@@ -20,7 +20,7 @@ export const thanks: { title: Record<Lang, string>; people: [name: string, word:
     ['Wolfgang Weingart', 'New Wave'],
     ['Max Bill', 'Ulm'],
     ['Karl Gerstner', { ku: 'sîstem', tr: 'sistem', en: 'systems' }],
-    ['Studio Feixen', { ku: 'ceribandin', tr: 'deney', en: 'experiment' }],
+    ['Studio Feixen', { ku: 'cerb', tr: 'deney', en: 'experiment' }],
     ['Experimental Jetset', 'Amsterdam'],
     ['Grilli Type', { ku: 'font', tr: 'font', en: 'typefaces' }],
   ] },
