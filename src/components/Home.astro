@@ -1,0 +1,55 @@
+---
+import Page from '../layouts/Page.astro';
+import Mark from './Mark.astro';
+import Timeline from './Timeline.astro';
+import site from '../site.json';
+import { dil } from '../art/plates.js';
+import { entries, review, rows, years } from '../lib/entries';
+import { codes, hats, home, langs, names, t, type Lang } from '../lib/i18n';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const s = t[lang], list = rows(await entries(), lang);
+const cover = list.find((e) => e.art === 'dil' && e.href);
+const groups = [['Vekirî', s.gloss[0], list.filter((e) => !e.closed)], ['Qediyayî', s.gloss[1], list.filter((e) => e.closed)]] as const;
+const email = site.email || (review ? '[e-mail]' : '');
+const others = [['tr', 'Türkçe', ''], ['en', 'English', ''], ['de', 'Deutsch', s.learning]] as const;
+---
+<Page lang={lang} title="Mehdi Osmanoğlu" description={s.description} versions={Object.fromEntries(langs.map((l) => [l, home(l)]))} person>
+  <header class="top">
+    <h1 class="name">Mehdi Osmano<span class="breve">ğ</span>lu</h1>
+    <nav class="langs" aria-label={s.language}>
+      <ul>{langs.map((l) => <li><a lang={l} hreflang={l} href={home(l)} aria-label={`${codes[l]}, ${names[l]}`} aria-current={l === lang ? 'page' : undefined}>{codes[l]}</a></li>)}</ul>
+    </nav>
+  </header>
+  <main>
+    <Timeline entries={list} />
+    <section class="intro">
+      {cover && <div class="plate pink" set:html={dil(s.dil)} />}
+      <div class="text">
+        {s.bio.map((p) => <p>{p}</p>)}
+        <p>{s.software[0]}<a href="https://chesen.dev">chesen.dev</a>{s.software[1]}</p>
+        {email && <p>{s.write}<a href={`mailto:${email}`}>{email}</a></p>}
+        {cover && <div class="cap"><div class="when"><Mark closed={cover.closed} label={cover.closed ? s.done : s.open} />{years(cover)}</div><a href={cover.href} lang={cover.lang}>{cover.title}</a></div>}
+      </div>
+    </section>
+    <div class="lists">
+      {groups.filter(([, , g]) => g.length).map(([title, gloss, g]) => (
+        <Fragment>
+          <h2><span lang="ku" set:html={hats(title)} />{gloss && <small>{gloss}</small>}</h2>
+          <ul>{g.map((e) => (
+            <li>
+              <Mark closed={e.closed} label={e.closed ? s.done : s.open} />
+              {e.href ? <a href={e.href} lang={e.titleLang}>{e.title}</a> : <span class="t" lang={e.titleLang}>{e.title}</span>}
+              {e.lang !== lang && <span class="in">{s.inLang[e.lang]}</span>}
+              <span class="y">{years(e)}</span>
+            </li>
+          ))}</ul>
+        </Fragment>
+      ))}
+    </div>
+    <section class="tongues">
+      <h2 lang="ku"><span set:html={hats('Kurdî')} /><small>(Kurmancî)</small></h2>
+      <ul>{others.map(([l, n, note]) => <li><span lang={l}>{n}</span>{note && <small>{note}</small>}</li>)}</ul>
+    </section>
+  </main>
+</Page>

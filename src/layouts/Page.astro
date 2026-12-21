@@ -1,0 +1,44 @@
+---
+import '../styles/site.css';
+import { home, t, type Lang } from '../lib/i18n';
+import { review } from '../lib/entries';
+interface Props { lang: Lang; title: string; description: string; versions?: Partial<Record<Lang, string>>; person?: boolean }
+const { lang, title, description, versions = {}, person } = Astro.props;
+const abs = (p: string) => new URL(p, Astro.site).href;
+const alternates = Object.entries(versions) as [Lang, string][];
+const feed = `${home(lang)}feed.xml`;
+const data = { '@context': 'https://schema.org', '@type': 'Person', name: 'Mehdi Osmanoğlu', alternateName: 'Mehdi Osmanoglu', url: abs('/'), sameAs: ['https://chesen.dev'] };
+---
+<!doctype html>
+<html lang={lang}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    {review && <meta name="robots" content="noindex" />}
+    <link rel="canonical" href={abs(Astro.url.pathname)} />
+    {alternates.length > 1 && alternates.map(([l, p]) => <link rel="alternate" hreflang={l} href={abs(p)} />)}
+    {alternates.length > 1 && versions.en && <link rel="alternate" hreflang="x-default" href={abs(versions.en)} />}
+    <link rel="alternate" type="application/rss+xml" title="osmanog.lu" href={feed} />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="preload" href="/fonts/schibsted.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/schibsted-ext.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/literata.woff2" as="font" type="font/woff2" crossorigin />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content={person ? 'profile' : 'article'} />
+    <meta property="og:url" content={abs(Astro.url.pathname)} />
+    <meta property="og:image" content={abs('/share.png')} />
+    <meta property="og:image:alt" content="Mehdi Osmanoğlu" />
+    <meta name="twitter:card" content="summary_large_image" />
+    {person && <script is:inline type="application/ld+json" set:html={JSON.stringify(data)} />}
+  </head>
+  <body>
+    <slot />
+    <footer>
+      <span class="name">osmanog<span class="dot">.</span>lu</span>
+      <p>{t[lang].mark}</p>
+    </footer>
+  </body>
+</html>

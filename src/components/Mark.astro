@@ -1,0 +1,5 @@
+---
+interface Props { closed?: string; label: string }
+const { closed, label } = Astro.props;
+---
+<svg class="mark" viewBox="0 0 18 9" aria-hidden="true">{closed ? <circle cx="9" cy="4.6" r="3.3" fill="currentColor" /> : <path d="M1.6 .3A7.4 5.8 0 0 0 16.4 .3" fill="none" stroke="currentColor" stroke-width="2.8" />}</svg><span class="sr">{label}: </span>

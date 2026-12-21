@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://osmanog.lu/sitemap-index.xml

@@ -1,0 +1,8 @@
+---
+import EntryPage from '../components/EntryPage.astro';
+import { entries, hasText } from '../lib/entries';
+export async function getStaticPaths() {
+  return (await entries()).filter((e) => hasText(e.versions.ku)).map((entry) => ({ params: { slug: entry.slug }, props: { entry } }));
+}
+---
+<EntryPage entry={Astro.props.entry} lang="ku" />
