@@ -1,9 +1,13 @@
-# Builds the site and publishes it to GitHub Pages. Runs only when main changes or when started by hand.
+# Builds the site and publishes it to GitHub Pages: when main changes, by hand, and on the first of every month.
+# The monthly build moves the open arcs on the home page forward. GitHub pauses schedules in public repositories
+# after 60 days without activity; start the workflow by hand or re-enable it in the Actions tab.
 name: Publish
 on:
   push:
     branches: [main]
   workflow_dispatch:
+  schedule:
+    - cron: '17 4 1 * *'
 permissions:
   contents: read
   pages: write
