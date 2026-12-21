@@ -5,5 +5,5 @@ export default defineConfig({
   trailingSlash: 'always',
   build: { inlineStylesheets: 'always' },
   i18n: { defaultLocale: 'ku', locales: ['ku', 'tr', 'en'], routing: { prefixDefaultLocale: false } },
-  integrations: [sitemap()],
+  integrations: [sitemap({ filter: (page) => !page.endsWith('/gozeli/') })],
 });

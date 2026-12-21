@@ -2,8 +2,8 @@
 import '../styles/site.css';
 import { home, t, type Lang } from '../lib/i18n';
 import { review } from '../lib/entries';
-interface Props { lang: Lang; title: string; description: string; versions?: Partial<Record<Lang, string>>; person?: boolean }
-const { lang, title, description, versions = {}, person } = Astro.props;
+interface Props { lang: Lang; title: string; description: string; versions?: Partial<Record<Lang, string>>; person?: boolean; hidden?: boolean }
+const { lang, title, description, versions = {}, person, hidden } = Astro.props;
 const abs = (p: string) => new URL(p, Astro.site).href;
 const alternates = Object.entries(versions) as [Lang, string][];
 const feed = `${home(lang)}feed.xml`;
@@ -16,7 +16,7 @@ const data = { '@context': 'https://schema.org', '@type': 'Person', name: 'Mehdi
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title}</title>
     <meta name="description" content={description} />
-    {review && <meta name="robots" content="noindex" />}
+    {(review || hidden) && <meta name="robots" content="noindex" />}
     <link rel="canonical" href={abs(Astro.url.pathname)} />
     {alternates.length > 1 && alternates.map(([l, p]) => <link rel="alternate" hreflang={l} href={abs(p)} />)}
     {alternates.length > 1 && versions.en && <link rel="alternate" hreflang="x-default" href={abs(versions.en)} />}
