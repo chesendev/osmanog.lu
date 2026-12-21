@@ -29,7 +29,7 @@ export const thanks: { title: Record<Lang, string>; people: [name: string, word:
     ['Sam Altman', 'OpenAI'],
     ['Dario Amodei', 'Anthropic'],
     ['Paul Graham', 'Y Combinator'],
-    ['Andrej Karpathy', { ku: 'hişê çêkirî', tr: 'yapay zekâ', en: 'AI' }],
+    ['Andrej Karpathy', 'Anthropic'],
     ['Patrick Collison', 'Stripe'],
     ['Nat Friedman', 'GitHub'],
     ['Gwern', { ku: 'gotar', tr: 'deneme', en: 'essays' }],
