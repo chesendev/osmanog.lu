@@ -14,7 +14,7 @@ In his last years <span lang="ku">Celadet Alî Bedirxan</span> turned to farming
 
 On 15 July 1951 he died in an accident at that well.
 
-In 1995 [Mehmed Uzun](/en/mehmed-uzun/) made his life into a novel and gave it the same name.
+In 1995 [Mehmed Uzun](/en/mehmed-uzun/) made his life into a novel and gave it the same name. The novel begins with a newborn taken for dead and laid beside a well in the garden, and ends at the well he had dug himself.
 
 The [cry](/en/hawar/) that tried to give Kurds their language, their alphabet and their identity fell silent in hardship, far from its country.
 
