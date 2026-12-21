@@ -93,6 +93,8 @@ footer p { margin: 14px var(--m) 0 var(--axis); max-width: 34em; font: 400 1rem/
 .hero { display: grid; grid-template-columns: var(--axis) minmax(0, 1fr); background: var(--pen); color: var(--paper); }
 .hero.on-green { background: var(--green); }
 .hero.on-pink { background: var(--pink); color: var(--ink); }
+.hero.on-paper { background: var(--paper); color: var(--ink); }
+@media (min-width: 900px) { .on-paper .plate { padding-right: 40px; } }
 :is(.on-blue, .on-green).hero :focus-visible { outline-color: var(--paper); }
 .hero .plate svg { height: 100%; }
 .hero .side { display: flex; flex-direction: column; justify-content: space-between; align-items: flex-start; padding: 28px var(--m) 40px 0; }

@@ -51,3 +51,30 @@ export const gozeli = () => {
   const village = [[395, 215, 96], [560, 190, 96], [735, 235, 110], [545, 345, 140], [790, 390, 160], [640, 545, 200], [860, 640, 220], [660, 800, 230], [830, 1000, 250], [430, 1090, 270]];
   return plate('Gozelî', village.map((r) => roof(r, L)).join('') + roof([247, 655, 440], D) + glyph(G.e.d, x, y, s, L) + glyph(G.z.d, x + W('e', s) - 0.03 * s, y, s, L));
 };
+
+/** Hawar: the 31 letters of the alphabet of the magazine. The marks it gave to five of them are in colour. */
+export const hawar = () => {
+  const s = 138, abc = [...'abcçdeêfghiîjklmnopqrsştuûvwxyz'];
+  return plate(abc.join(' '), abc.map((c, i) => {
+    const x = 170 + (i % 4) * 220 - W(c, s) / 2, y = 150 + Math.floor(i / 4) * 146;
+    if (!'çêîşû'.includes(c)) return glyph(G[c].d, x, y, s, L);
+    const p = parts(c), mark = p.pop();
+    return glyph(mark, x, y, s, D) + glyph(p.join(''), x, y, s, L);
+  }).join(''));
+};
+
+/** Bîra Qederê: the î of bîr is the well. Its stem is the shaft, its hat the roof, and the dot it lost lies at the bottom. */
+export const bir = () => {
+  const k = 470 / 661;
+  return plate('bîr', `<path fill="${L}" d="M0 470H390V1090H610V470H1000V1250H0Z"/><path fill="${D}" transform="translate(${f(500 - 259.5 * k)} ${f(400 + 1225 * k)}) scale(${k.toFixed(5)} ${(-k).toFixed(5)})" d="${parts('î')[1]}"/><circle cx="500" cy="1010" r="58" fill="${D}"/>`);
+};
+
+/** Mehmed Uzun: his seven novels, each spine as long as its title. The coloured one leads to its own entry. */
+export const uzun = (href) => {
+  const books = [['Tu', 130], ['Mirina Kalekî Rind', 530], ['Siya Evînê', 340], ['Rojek ji Rojên Evdalê Zeynikê', 800], ['Bîra Qederê', 385], ['Ronî Mîna Evînê, Tarî Mîna Mirinê', 910], ['Hawara Dîcleyê', 465]];
+  return plate(books.map(([b]) => b).join(', '), books.map(([title, h], i) => {
+    const x = 60 + i * 128, own = title === 'Bîra Qederê';
+    const spine = `<rect x="${x}" y="${1190 - h}" width="112" height="${h}" fill="${own ? D : L}"/><text transform="translate(${x + 73} 1155) rotate(-90)" fill="var(--g)" font-size="50" font-weight="500">${title}</text>`;
+    return own ? `<a href="${href}" aria-label="${title}">${spine}</a>` : spine;
+  }).join('')).replace('role="img"', 'role="group"');
+};
