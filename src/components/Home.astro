@@ -22,7 +22,7 @@ const others = [['tr', 'Türkçe', ''], ['en', 'English', ''], ['de', 'Deutsch',
     </nav>
   </header>
   <main>
-    <Timeline entries={list} />
+    <Timeline entries={list} today={s.today} />
     <section class="intro">
       {cover && <div class="plate pink" set:html={dil(s.dil)} />}
       <div class="text">

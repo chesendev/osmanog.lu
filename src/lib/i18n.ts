@@ -8,15 +8,15 @@ export const home = (l: Lang) => (l === 'ku' ? '/' : `/${l}/`);
 export const t = {
   ku: {
     bio: [
-      'Ez li Îzmîrê, li Zanîngeha Dokuz Eylülê, zanista komputerê dixwînim. Min di îlona 2025an de dest pê kir; li gorî planê ez ê di pûşpera 2030an de biqedînim.',
+      'Ez li Îzmîrê, li Zanîngeha Dokuz Eylülê, zanista kombersê dixwînim. Min di îlona 2025an de dest pê kir; li gorî planê ez ê di pûşpera 2030an de biqedînim.',
       'Ez hînî endezyariya paşxaneyê dibim. Teknolojiya darayî û dîroka wê bala min dikişînin.',
       'Ez di amadekirina çalakiyên ji bo xwendekar û pêşdebiran de alîkariyê dikim. Herwiha dixwînim, wêneyan dikişînim û bala xwe didim şiklê tîpan.',
     ],
     software: ['Nermalavên min li ', ' in. Ev malper ji bo her tiştê din e.'],
-    write: 'Ji min re binivîse: ', open: 'vekirî', done: 'qediyayî', gloss: ['', ''], learning: 'hîn dibim', language: 'Ziman',
+    write: 'Ji min re binivîse: ', open: 'vekirî', done: 'qediyayî', gloss: ['', ''], learning: 'hîn dibim', language: 'Ziman', today: 'îro',
     mark: 'Tîpa ğ ya di paşnavê min de bêdeng e; ew dengê o yê berî xwe dirêj dike. Di kurdî de kumik vî karî dike: ê, î, û.',
     inLang: { ku: 'bi kurdî', tr: 'bi tirkî', en: 'bi îngilîzî' }, read: 'Bi kurdî bixwîne',
-    description: 'Mehdi Osmanoğlu li Îzmîrê zanista komputerê dixwîne.', lost: 'Ev rûpel tune.', back: 'Vegere destpêkê',
+    description: 'Mehdi Osmanoğlu li Îzmîrê zanista kombersê dixwîne.', lost: 'Ev rûpel tune.', back: 'Vegere destpêkê',
     dil: { alt: 'Peyva dil du caran û dîl carekê', rows: [['tirkî', 'ziman'], ['kurdî', 'qelb'], ['kurdî', 'girtî']] }, sir: ['şîr', 'şêr', 'şûr'], welat: 'Bê … ez kî me? Cihê peyva welat vala ye.',
   },
   tr: {
@@ -26,7 +26,7 @@ export const t = {
       'Öğrenciler ve geliştiriciler için etkinlik hazırlanmasına yardım ediyorum. Okuyorum, fotoğraf çekiyorum, harflerin nasıl çizildiğine bakıyorum.',
     ],
     software: ['Yazılımlarım ', '’de. Bu site geri kalan her şey için.'],
-    write: 'Bana yaz: ', open: 'açık', done: 'bitmiş', gloss: ['açık', 'bitmiş'], learning: 'öğreniyorum', language: 'Dil',
+    write: 'Bana yaz: ', open: 'açık', done: 'bitmiş', gloss: ['açık', 'bitmiş'], learning: 'öğreniyorum', language: 'Dil', today: 'bugün',
     mark: 'Soyadımdaki ğ okunmaz; kendinden önceki o’yu uzatır. Kürtçede bu işi şapka yapar: ê, î, û.',
     inLang: { ku: 'Kürtçe', tr: 'Türkçe', en: 'İngilizce' }, read: 'Türkçe oku',
     description: 'Mehdi Osmanoğlu İzmir’de bilgisayar bilimleri okuyor.', lost: 'Bu sayfa yok.', back: 'Ana sayfaya dön',
@@ -39,7 +39,7 @@ export const t = {
       'I help organise events for students and developers. I also read, take photographs, and care about how letters are drawn.',
     ],
     software: ['My software is at ', '. This site is for everything else.'],
-    write: 'Write to ', open: 'still open', done: 'finished', gloss: ['open', 'finished'], learning: 'currently learning', language: 'Language',
+    write: 'Write to ', open: 'still open', done: 'finished', gloss: ['open', 'finished'], learning: 'currently learning', language: 'Language', today: 'today',
     mark: 'The ğ in my surname is silent; it makes the o before it longer. In Kurdish a hat does that work: ê, î, û.',
     inLang: { ku: 'in Kurdish', tr: 'in Turkish', en: 'in English' }, read: 'Read this in English',
     description: 'Mehdi Osmanoğlu studies computer science in İzmir.', lost: 'There is no page here.', back: 'Back to the start',

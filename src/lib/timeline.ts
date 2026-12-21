@@ -33,5 +33,8 @@ export function timeline(list: Arc[], s: Shape, now = Date.now()) {
   open.sort((a, b) => a.y - b.y);
   const labels = open.filter((o, i) => o.y >= s.min && !(open[i + 1] && open[i + 1].y - o.y < s.gap)).map((o) => ({ title: o.title, y: n(o.y + s.thick / 2 + s.label) }));
   const height = Math.max(open.at(-1)?.y ?? 0, 40) + s.thick / 2 + s.label + 12;
-  return { closed, open, labels, right: n(right), viewBox: `0 -${s.dot + 6} ${s.width} ${n(height + s.dot + 6)}`, thin: s.thin * f, thick: s.thick * f, dot: s.dot * f };
+  // The two ends of the axis. The first sits just inside the opening arc; the last hangs under the dots, clear of them as they move left.
+  const first = list.reduce((a, b) => (from(b.opened) < from(a.opened) ? b : a)).opened;
+  const ends = { first: `${first.slice(5, 7)}.${first.slice(0, 4)}`, x: n(x(start) + s.thick * 2), y: n(s.label * 0.3), below: n(s.dot * f + s.label) };
+  return { closed, open, labels, ends, right: n(right), viewBox: `0 -${s.dot + 6} ${s.width} ${n(height + s.dot + 6)}`, thin: s.thin * f, thick: s.thick * f, dot: s.dot * f };
 }
