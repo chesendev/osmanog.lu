@@ -34,6 +34,7 @@ h1, h2 { font-family: var(--sans); font-weight: 500; letter-spacing: -.03em; tex
 .breve, .hat { --text: var(--ink); --mark: var(--pen); display: inline-block; line-height: 1; padding: .15em .06em .12em; margin: -.15em -.06em -.12em; color: transparent; background: linear-gradient(var(--mark) 0 .385em, var(--text) .385em); -webkit-background-clip: text; background-clip: text; }
 .hat { background-image: linear-gradient(var(--mark) 0 .41em, var(--text) .41em); }
 .hat-i { padding-right: .1em; margin: -.15em -.1em -.12em -.02em; }
+.word { white-space: nowrap; }
 .dot { color: var(--pen); }
 :is(.on-blue, .on-green) .hat { --text: var(--paper); --mark: var(--pink); }
 :is(.on-blue, .on-green) .dot, :is(.on-blue, .on-green) .mark { color: var(--pink); }

@@ -47,5 +47,6 @@ export const t = {
   },
 } satisfies Record<Lang, unknown>;
 
-/** Colours the circumflexes of a Kurmancî heading. The letters stay ordinary text. */
-export const hats = (s: string) => s.replace(/[êîû]/g, (c) => `<span class="hat${c === 'î' ? ' hat-i' : ''}">${c}</span>`);
+/** Colours the circumflexes of a Kurmancî heading. Each word stays in one piece: a coloured letter would otherwise allow a line break before it. */
+export const hats = (s: string) =>
+  s.replace(/\S*[êîû]\S*/g, (word) => `<span class="word">${word.replace(/[êîû]/g, (c) => `<span class="hat${c === 'î' ? ' hat-i' : ''}">${c}</span>`)}</span>`);
