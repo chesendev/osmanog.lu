@@ -30,5 +30,5 @@ Record consequential decisions only. Keep superseded records. Allowed statuses: 
 - **Scope:** Visual design, languages, information architecture, stack
 - **Context:** The three previews of ADR-002 looked too close to `chesen.dev`. The owner chose a new direction and asked for Kurdish to lead.
 - **Decision:** The name written as Osmanoğlu and the address written as osmanog.lu share one axis, the ğ. The home page picture is an arc for every entry, computed from its dates. Kurmancî is the default language; Turkish and English are full editions. Entries are Markdown files, one per language. Astro 7, static output, plain CSS, no client-side JavaScript.
-- **Consequences:** The Chesen Design System no longer applies here. GitHub Pages needs a build step before this branch can replace `main`. The drawing moves forward only when the site is built, so a scheduled build is worth considering.
+- **Consequences:** The Chesen Design System no longer applies here. GitHub Pages must be set to GitHub Actions before this branch replaces `main`. The drawing moves forward only when the site is built, so a scheduled build is worth considering.
 - **Related files:** `src/`, `scripts/launch-check.mjs`, `AGENTS.md`.
