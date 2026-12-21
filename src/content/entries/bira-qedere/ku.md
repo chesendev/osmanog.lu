@@ -11,6 +11,6 @@ Di 15ê tîrmeha 1951ê de, di qezaya li wê bîrê de, çû ser dilovaniya xwe.
 
 [Mehmed Uzun](/mehmed-uzun/) di 1995an de romana jiyana wî nivîsand û heman nav lê kir. Roman bi pitikekî dest pê dike ku di zayînê de mirî tê hesibandin û li ber devê bîreke hewşê tê danîn; li bîra ku wî bi xwe da kolandin diqede.
 
-Ew [hawara](/hawar/) ku dixwest ziman, alfabe û nasnameya kurdan bide wan, di tengasiyê de, dûrî welatê xwe, bêdeng ma.
+Ew [**Hawar**a](/hawar/) ku dixwest ziman, alfabe û nasnameya kurdan bide wan, di tengasiyê de, dûrî welatê xwe, bêdeng ma.
 
 Ji bo bîranîna wî.
