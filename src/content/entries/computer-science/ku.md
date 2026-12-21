@@ -1,5 +1,5 @@
 ---
-title: Zanista komputerê, Zanîngeha Dokuz Eylülê
-short: Zanista komputerê
+title: Zanista kombersê, Zanîngeha Dokuz Eylülê
+short: Zanista kombersê
 opened: 2025-09
 ---
