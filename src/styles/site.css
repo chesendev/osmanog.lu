@@ -63,27 +63,23 @@ h1, h2 { font-family: var(--sans); font-weight: 500; letter-spacing: -.03em; tex
 .line svg { overflow: visible; }
 .line text { font-size: 15px; fill: var(--ink); }
 .line .narrow { display: none; }
-.intro { display: grid; grid-template-columns: var(--axis) minmax(0, 1fr); margin-top: 32px; }
-.intro .plate { width: calc(.56 * var(--axis) + 40px); margin: 0 0 0 auto; padding-right: 40px; }
-.intro .text { grid-column: 2; padding-right: var(--m); max-width: 640px; display: flex; flex-direction: column; }
-.intro .cap { margin-top: auto; padding-top: 40px; }
-.intro .cap a { display: inline-block; margin-top: 6px; font: 500 1.75rem/1.1 var(--sans); letter-spacing: -.02em; text-decoration: none; }
-.intro .cap a:hover { text-decoration: underline; }
-.lists { display: grid; grid-template-columns: var(--axis) minmax(0, 1fr); row-gap: 64px; margin-top: 128px; }
-.lists h2 { justify-self: end; padding-right: 40px; font-size: clamp(2.25rem, 3.4vw, 3.75rem); line-height: 1.1; text-align: right; }
-.lists h2 small { display: block; font: 400 1.0625rem/1.4 var(--sans); letter-spacing: 0; color: var(--soft); }
-.lists ul { padding: 8px var(--m) 0 0; font: 400 1.1875rem/1.4 var(--sans); }
-.lists li { display: flex; gap: 16px; align-items: baseline; }
-.lists li > a, .lists li > .t { padding: 9px 0; }
-.lists a { text-decoration: none; }
-.lists a:hover { text-decoration: underline; }
-.lists .in { font-size: .875rem; color: var(--soft); white-space: nowrap; }
-.lists .y { margin-left: auto; color: var(--soft); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.intro { margin: 32px var(--m) 0 var(--axis); max-width: 640px; }
+.works { display: grid; grid-template-columns: var(--axis) minmax(0, 1fr); margin-top: 128px; }
+.works .plate { width: calc(.56 * var(--axis)); margin: 0 40px 0 auto; align-self: start; }
+.works ul { padding-right: var(--m); font: 400 1.1875rem/1.4 var(--sans); }
+.works li { display: flex; gap: 16px; align-items: baseline; }
+.works li a { padding: 9px 0; text-decoration: none; }
+.works a:hover { text-decoration: underline; }
+.works .cover { margin-bottom: 20px; }
+.works .cover a { padding: 0; font: 500 clamp(2.25rem, 3.4vw, 3.75rem)/1.1 var(--sans); letter-spacing: -.03em; }
+.works .in { font-size: .875rem; color: var(--soft); white-space: nowrap; }
+.works .y { margin-left: auto; color: var(--soft); font-variant-numeric: tabular-nums; white-space: nowrap; }
 .tongues { margin-top: 128px; }
 .tongues h2 { font-size: var(--big); line-height: 1; letter-spacing: -.035em; margin-left: calc(var(--axis) - 2.262 * var(--big)); }
 .tongues h2 small { font: 500 clamp(1.375rem, 2vw, 1.875rem)/1 var(--sans); letter-spacing: -.01em; margin-left: .9em; }
 .tongues ul { margin: 26px var(--m) 0 var(--axis); font: 500 clamp(1.375rem, 2vw, 1.875rem)/1.45 var(--sans); letter-spacing: -.01em; }
 .tongues li small { font: 400 1.0625rem var(--sans); letter-spacing: 0; color: var(--soft); margin-left: 12px; }
+.small { display: inline-block; margin: 64px 0 0 var(--axis); padding: 8px 0; font: 400 .9375rem/1.45 var(--sans); color: var(--soft); }
 footer { padding: 150px 0 34px; }
 footer .name { display: block; margin-left: calc(var(--axis) - 3.551 * var(--big)); }
 footer p { margin: 14px var(--m) 0 var(--axis); max-width: 34em; font: 400 1rem/1.4 var(--sans); }
@@ -123,6 +119,13 @@ footer p { margin: 14px var(--m) 0 var(--axis); max-width: 34em; font: 400 1rem/
 .others { grid-column: 2; margin-top: 2em; font: 400 1.0625rem/1.4 var(--sans); }
 .others a { display: inline-block; padding: 8px 0; margin-right: 24px; }
 
+/* Thanks */
+.groups { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; padding: 48px var(--m) 0; font: 400 1.1875rem/1.4 var(--sans); }
+.groups h2 { font: 400 1.0625rem/1.4 var(--sans); letter-spacing: 0; color: var(--soft); margin-bottom: 10px; }
+.groups li { display: flex; flex-wrap: wrap; column-gap: 12px; align-items: baseline; padding: 4px 0; }
+.groups small { font-size: .875rem; color: var(--soft); }
+.groups + .others { margin: 64px var(--m) 0; }
+
 @media (max-width: 899px) {
   :root { --big: 11.4vw; }
   body { font-size: 1.3125rem; }
@@ -131,20 +134,17 @@ footer p { margin: 14px var(--m) 0 var(--axis); max-width: 34em; font: 400 1rem/
   .line .wide { display: none; }
   .line .narrow { display: block; }
   .line text { font-size: 8px; }
-  .intro, .lists, .hero, .body { display: block; }
-  .intro { margin-top: 26px; display: flex; flex-direction: column; }
-  .intro .text { display: contents; }
-  .intro .text > p { margin: 0 var(--m) .7em; }
-  .intro .plate { order: 1; width: auto; margin: 20px 0 0; padding: 0; }
-  .intro .cap { order: 2; margin: 0; padding: 20px var(--m) 0; }
-  .lists { margin-top: 84px; }
-  .lists h2 { justify-self: start; padding: 0 var(--m); margin-top: 48px; text-align: left; }
-  .lists h2 small { display: inline; margin-left: 10px; }
-  .lists ul { padding: 8px var(--m) 0; }
-  .lists li > a, .lists li > .t { padding: 11px 0; }
+  .works, .hero, .body { display: block; }
+  .intro { margin: 26px var(--m) 0; max-width: none; }
+  .works { margin-top: 64px; }
+  .works .plate { display: block; width: auto; margin: 0; }
+  .works ul { padding: 24px var(--m) 0; }
+  .works li a { padding: 11px 0; }
+  .works .cover { margin-bottom: 12px; }
   .tongues { margin-top: 84px; }
   .tongues h2 { margin-left: var(--m); }
   .tongues ul { margin: 16px var(--m) 0; }
+  .small { margin: 48px 0 0 var(--m); }
   footer { padding-top: 96px; }
   footer .name { margin-left: calc(var(--m) + 3.125 * var(--big)); }
   footer p { margin-left: var(--m); }
@@ -159,7 +159,7 @@ footer p { margin: 14px var(--m) 0 var(--axis); max-width: 34em; font: 400 1rem/
   .notes { padding: 0 0 28px; justify-content: start; }
 }
 @media (min-width: 600px) and (max-width: 899px) {
-  .intro .plate svg, .hero .plate svg { width: auto; height: 88vw; }
+  .works .plate svg, .hero .plate svg { width: auto; height: 88vw; }
 }
 @media (max-width: 599px) {
   :root { --big: 16.6vw; }
@@ -168,6 +168,7 @@ footer p { margin: 14px var(--m) 0 var(--axis); max-width: 34em; font: 400 1rem/
   .line text { font-size: 13px; }
   footer .name { margin-left: calc(var(--m) + .173 * var(--big)); }
   .prose blockquote { font-size: min(1.0625em, 4.7vw); }
+  .groups { grid-template-columns: 1fr; gap: 32px; }
   .three { grid-template-columns: 1fr; }
   .three figure + figure { margin-top: 28px; }
 }

@@ -1,0 +1,27 @@
+---
+import Page from '../layouts/Page.astro';
+import Address from './Address.astro';
+import { thanks } from '../lib/thanks';
+import { home, langs, t, type Lang } from '../lib/i18n';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const s = t[lang], names = thanks.flatMap((g) => g.people.map(([name]) => name));
+---
+<Page lang={lang} title="Spas · Mehdi Osmanoğlu" description={`${names.slice(0, 5).join(', ')} …`} versions={Object.fromEntries(langs.map((l) => [l, `${home(l)}spas/`]))}>
+  <main>
+    <header class="head">
+      <Address href={home(lang)} />
+      <h1 class="title" lang="ku">Spas</h1>
+      {s.thanks && <div class="when">{s.thanks}</div>}
+    </header>
+    <div class="groups">
+      {thanks.map((g) => (
+        <section>
+          <h2>{g.title[lang]}</h2>
+          <ul>{g.people.map(([name, word]) => <li><span>{name}</span> <small>{typeof word === 'string' ? word : word[lang]}</small></li>)}</ul>
+        </section>
+      ))}
+    </div>
+    <p class="others">{langs.filter((l) => l !== lang).map((l) => <a lang={l} hreflang={l} href={`${home(l)}spas/`}>{t[l].read}</a>)}</p>
+  </main>
+</Page>
