@@ -7,7 +7,8 @@ export interface Entry { slug: string; versions: Partial<Record<Lang, Version>>;
 export interface Row { slug: string; title: string; short?: string; lang: Lang; titleLang: string; href?: string; opened: string; closed?: string; art?: string }
 
 export const review = import.meta.env.DEV || import.meta.env.MODE === 'review';
-export const hasText = (v?: Version) => Boolean(v?.body?.trim());
+/** Something to show on a page of its own: words, or a drawing that stands without them. */
+export const hasPage = (v?: Version) => Boolean(v?.body?.trim() || v?.data.art);
 export const href = (slug: string, l: Lang) => `${home(l)}${slug}/`;
 
 export async function entries(): Promise<Entry[]> {
@@ -28,7 +29,7 @@ export const rows = (list: Entry[], l: Lang): Row[] =>
   list.map((e) => {
     const lang = e.versions[l] ? l : langs.find((x) => e.versions[x])!;
     const v = e.versions[lang]!;
-    return { slug: e.slug, title: v.data.title, short: v.data.short, lang, titleLang: v.data.titleLang ?? lang, href: hasText(v) ? href(e.slug, lang) : undefined, opened: e.opened, closed: e.closed, art: v.data.art };
+    return { slug: e.slug, title: v.data.title, short: v.data.short, lang, titleLang: v.data.titleLang ?? lang, href: hasPage(v) ? href(e.slug, lang) : undefined, opened: e.opened, closed: e.closed, art: v.data.art };
   }).sort((a, b) => Number(Boolean(a.closed)) - Number(Boolean(b.closed)) || (b.closed ?? '').localeCompare(a.closed ?? '') || b.opened.localeCompare(a.opened));
 
 export const years = (e: { opened: string; closed?: string }) => {

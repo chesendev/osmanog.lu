@@ -7,5 +7,3 @@ art: welat
 ---
 
 Vatansız ben kimim?
-
-Çizimde <span lang="ku">welat</span>, yani vatan kelimesi yok. Yeri boş.

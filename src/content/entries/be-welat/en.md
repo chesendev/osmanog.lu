@@ -7,5 +7,3 @@ art: welat
 ---
 
 Without a homeland, who am I?
-
-The word <span lang="ku">welat</span>, homeland, is missing from the drawing. Its place is empty.
