@@ -10,10 +10,10 @@ const s = t[lang], names = thanks.flatMap((g) => g.people.map(([name]) => name))
 ---
 <Page lang={lang} title="Spas · Mehdi Osmanoğlu" description={`${names.slice(0, 5).join(', ')} …`} versions={Object.fromEntries(langs.map((l) => [l, `${home(l)}spas/`]))}>
   <main>
-    <header class="head">
+    <header class="head middle">
       <Address href={home(lang)} />
       <h1 class="title" lang="ku">Spas <Signs /></h1>
-      {s.thanks && <div class="when">{s.thanks}</div>}
+      {s.inspired && <div class="when">{s.inspired}</div>}
     </header>
     <div class="groups">
       {thanks.map((g) => (
