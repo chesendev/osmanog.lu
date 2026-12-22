@@ -16,10 +16,10 @@ Bağdat Üniversitesi’nde sosyoloji okuyor, Kürdistan Öğrenci Birliği’nd
 
 <blockquote lang="ku"><p>Min bikujin, lê vê rastiyê jî bizanin ku bi kuştina min dê bi hezaran Kurd ji xewa giran şiyar bibin.</p></blockquote>
 
-“Beni öldürün, ama şunu da bilin: benim ölümümle binlerce Kürt derin uykusundan uyanacak.”
+<p class="said">“Beni öldürün, ama şunu da bilin: benim ölümümle binlerce Kürt derin uykusundan uyanacak.”</p>
 
 12 Mayıs’ta, dört arkadaşıyla birlikte idam edildi. İdama Kürt kıyafetleriyle gitti.
 
 <blockquote lang="ku"><p>Bi vî cilê kurdî, ez dibim bûka Kurdistanê.</p></blockquote>
 
-“Bu Kürt kıyafetiyle Kürdistan’ın gelini oluyorum.”
+<p class="said">“Bu Kürt kıyafetiyle Kürdistan’ın gelini oluyorum.”</p>

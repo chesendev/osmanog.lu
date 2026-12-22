@@ -1,5 +1,6 @@
 ---
-title: Mehdî
+title: Mehdi
+titleLang: tr
 summary: Min ferq kir ku navê min çiqas xweş e.
 opened: 2026-12-22
 closed: 2026-12-22

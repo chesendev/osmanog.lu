@@ -14,7 +14,7 @@ Babam <span lang="ku">Hebûn</span> ismini seviyor. Var olmak demek. Benim de ol
 
 <blockquote lang="ku"><p>Hawar dengê zanînê ye.<br>Zanîn xwe nasîn e.</p></blockquote>
 
-“Hawar bilginin sesidir. Bilgi, kendini tanımaktır.”
+<p class="said">“Hawar bilginin sesidir. Bilgi, kendini tanımaktır.”</p>
 
 Ben de buna ekliyorum: aynı zamanda kendin olmaktır.
 
