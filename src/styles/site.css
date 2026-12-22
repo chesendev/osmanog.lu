@@ -69,6 +69,7 @@ h1, h2 { font-family: var(--sans); font-weight: 500; letter-spacing: -.03em; tex
 .works { margin: 96px var(--m) 0 var(--axis); }
 .works ul { font: 400 1.1875rem/1.4 var(--sans); }
 .works li { display: flex; gap: 16px; align-items: baseline; }
+.works li.opens { margin-top: 34px; }
 .works li a { padding: 9px 0; text-decoration: none; }
 .works a:hover { text-decoration: underline; }
 .works .in { font-size: .875rem; color: var(--soft); white-space: nowrap; }

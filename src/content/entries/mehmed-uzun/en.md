@@ -21,3 +21,7 @@ In 1977 he went into exile in Sweden. He wrote his novels there: seven, all in K
 - <cite lang="ku">Hawara Dîcleyê</cite>, 2001–2003 (The Cry of the Tigris): told by the dengbêj Biro.
 
 Among his essays: <cite lang="tr">Nar Çiçekleri</cite>, Pomegranate Flowers, 1996. There he goes back to [Gavur Mahallesi](/en/gavur-mahallesi/).
+
+Reading about his life, I came across something that felt very close to my own. His mother tongue was Kurdish, but his schooling was in Turkish. In time he came to think in Turkish too. To write in his own language, he had to learn to read and write it again years later.
+
+Like me.

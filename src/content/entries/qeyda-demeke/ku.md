@@ -11,4 +11,6 @@ Mirov dema diguhere pê nahese. Tiştên ku îro asayî xuya dikin, piştî çen
 
 Min ev malper çêkir da ku ew winda nebin. Da ku piştî salan ez vegerim û bibînim ka wê rojê ez kî bûm.
 
+Her wek ku ez bi salan li wî yê ku min di hundirê xwe de winda kiriye digerim.
+
 Îzmîr, 22.12.2026
