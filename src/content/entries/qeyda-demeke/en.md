@@ -11,4 +11,6 @@ You don’t notice yourself changing. The things that seem ordinary today won’
 
 I made this site so they don’t get lost. So that years from now I can come back and see who I was.
 
+Just as I have been searching for years for the one I lost inside me.
+
 İzmir, 22 December 2026
