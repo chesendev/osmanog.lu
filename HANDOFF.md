@@ -9,7 +9,7 @@
 - **Home page order:** drawing, text, then one list of everything that can be read. Drawings are only on the entry pages. No open and finished lists. A small link leads to the thanks page (`/spas/`, names in `src/lib/thanks.ts`).
 - **Linked entries:** Hawar, Bîra Qederê and Mehmed Uzun point to each other. Sources disagree on how Celadet Alî Bedirxan died (well or traffic accident); the owner chose the well.
 - **Bilbil:** the owner supplied the Cegerxwîn poem and approved spelling corrections; the text has not been compared with a printed edition.
-- **Selahaddin:** Turkish only, on `feat/selahaddin`, not published. The owner asked for an illustration with his sword: helmet and dome, shoulders and walls, and the î as the sword. Its last two sentences are set large with the new `last` field. The owner still has to approve the added history and the Kurmancî words `Selahedîn` and `Rewadî`.
+- **Saladin (`/tr/selahaddin/`):** Turkish only; the owner approved text and drawing on 2026-12-22. Helmet and dome, shoulders and walls, and the î as the sword. The last two sentences are set large with the `last` field.
 - **Not checked:** Safari, Firefox, a screen reader, a real phone.
 - **How to work:** branch from `main`, run `npm run check` and `npm run build`, open a PR. Anything merged into `main` goes live.
 - **Next:** see `ROADMAP.md`. Remove `previews/` when the owner agrees.
