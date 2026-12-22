@@ -14,6 +14,6 @@ notes:
 
 [Mehmed Uzun](/tr/mehmed-uzun/) 1995’te onun hayatını romanlaştırırken kitabına da bu kuyunun adını verdi. Roman, doğduğunda öldü sanılıp bahçedeki bir kuyunun kenarına bırakılan bebekle başlıyor ve o bebeğin yıllar sonra kendi kazdırdığı kuyuda bitiyor.
 
-Kürtlere dillerini, alfabelerini ve kimliklerini vermeye çalışan o [**Çığlık**](/tr/hawar/), ülkesinden uzakta, geçim derdi içinde sustu.
+Kürtlere dillerini, alfabelerini ve kimliklerini vermeye çalışan o [**Çığlık**](/tr/hawar/), vatanından uzakta, geçim derdi içinde sustu.
 
-Anısına.
+Saygı ve hürmetle.
