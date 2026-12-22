@@ -3,7 +3,7 @@ import { render } from 'astro:content';
 import Page from '../layouts/Page.astro';
 import Mark from './Mark.astro';
 import Address from './Address.astro';
-import { bir, dil, hawar, kevan, nar, selah, sir, uzun, welat } from '../art/plates.js';
+import { bir, delalim, dil, dilber, dut, hawar, kevan, leyla, mehdi, nar, selah, sir, uzun, welat } from '../art/plates.js';
 import { hasPage, href, months, type Entry } from '../lib/entries';
 import { hats, home, langs, t, type Lang } from '../lib/i18n';
 interface Props { entry: Entry; lang: Lang }
@@ -21,6 +21,11 @@ const plates: Record<string, { ground: string; svg: string; lang?: string }> = {
   uzun: { ground: 'green', svg: uzun(href('bira-qedere', lang)), lang: 'ku' },
   nar: { ground: 'green', svg: nar() },
   selah: { ground: 'green', svg: selah(), lang: 'ku' },
+  mehdi: { ground: 'pink', svg: mehdi() },
+  dut: { ground: 'paper', svg: dut() },
+  leyla: { ground: 'blue', svg: leyla(), lang: 'ku' },
+  delalim: { ground: 'green', svg: delalim() },
+  dilber: { ground: 'paper', svg: dilber() },
 };
 const hero = d.art ? plates[d.art] : undefined;
 const label = d.closed ? s.done : s.open;
@@ -49,7 +54,7 @@ const label = d.closed ? s.done : s.open;
         {v.body?.trim() && <div class="prose"><Content /></div>}
         {written.length > 1 && <p class="others">{written.filter((l) => l !== lang).map((l) => <a lang={l} hreflang={l} href={href(entry.slug, l)}>{t[l].read}</a>)}</p>}
       </div>
-      {d.last && <div class={`last on-${hero?.ground ?? 'blue'} ${hero?.ground ?? 'blue'}`}>{d.last.map((p) => <p>{p}</p>)}</div>}
+      {d.last && <div class:list={['last', `on-${hero?.ground ?? 'blue'}`, hero?.ground ?? 'blue', d.art === 'selah' && 'wall']}>{d.last.map((p) => <p>{p}</p>)}</div>}
     </article>
   </main>
 </Page>

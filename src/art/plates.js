@@ -1,5 +1,5 @@
 // Drawings made from the letters themselves (outlines: Schibsted Grotesk 500). Colours come from CSS: --g ground, --l line, --d accent.
-import G from './glyphs.json';
+import G from './glyphs.json' with { type: 'json' };
 const U = 2048, L = 'var(--l)', D = 'var(--d)';
 const f = (n) => +n.toFixed(1), W = (c, s) => (G[c].w * s) / U;
 const glyph = (d, x, y, s, c) => `<path fill="${c}" transform="translate(${f(x)} ${f(y)}) scale(${(s / U).toFixed(5)} ${(-s / U).toFixed(5)})" d="${d}"/>`;
@@ -110,4 +110,75 @@ export const selah = () => {
     + `<path fill="${L}" d="M312 380C268 243 372 173 500 90C628 173 732 243 688 380ZM492 30H508L516 108H484Z"/><circle cx="500" cy="70" r="17" fill="${L}"/><path fill="none" stroke="${K}" stroke-width="7" d="${[-0.68, -0.25, 0.25, 0.68].map(rib).join('')}"/>`
     + `<path fill="${K}" d="M296 374H704V430H296Z"/>${Array.from({ length: 9 }, (_, i) => `<circle cx="${324 + i * 44}" cy="402" r="9" fill="${L}"/>`).join('')}`
     + `<path fill="${L}" d="${wall}V1250Z"/>${[100, 220, 690, 810].map((x) => arch(x, 870, 90, 270)).join('')}<path fill="${K}" d="M45 1190H955V1202H45Z"/>${arch(355, 752, 290, 500)}${sword}`);
+};
+
+const P = 'var(--paper)', K = 'var(--ink)', B = 'var(--pen)', PINK = 'var(--pink)', GREEN = 'var(--green)';
+const path = (fill, d) => `<path fill="${fill}" d="${d}"/>`;
+const line = (stroke, width, d) => `<path fill="none" stroke="${stroke}" stroke-width="${width}" stroke-linecap="round" d="${d}"/>`;
+const dot = (x, y, r, fill) => `<circle cx="${f(x)}" cy="${f(y)}" r="${r}" fill="${fill}"/>`;
+
+/** Mehdi: someone looking for himself is the i of his own name, alone on a dune. The steps behind him wander before they arrive. */
+export const mehdi = () => {
+  const s = 400, x = 640 - W('i', s) / 2, y = 745, [body, head] = parts('i');
+  const steps = [[95, 1190], [205, 1150], [330, 1140], [450, 1105], [500, 1040], [440, 985], [345, 950], [330, 895], [405, 852], [495, 822], [570, 788]];
+  return plate('i', dot(640, 470, 300, P)
+    + path(B, 'M0 790C170 680 350 690 520 800S860 1060 1000 1250H0Z')
+    + path(K, 'M0 1010C170 1000 420 760 640 738C800 760 890 1010 1000 1250H0Z')
+    + steps.map(([a, b], i) => `<ellipse cx="${a}" cy="${b}" rx="${f(21 - i * 1.2)}" ry="${f(11 - i * 0.6)}" fill="${P}"/>`).join('')
+    + glyph(body, x, y, s, K) + glyph(head, x, y, s, B));
+};
+
+/** Dut ağacı: beside the pomegranate of Mehmed Uzun, the same circle as a tree. Half of the mulberries are already on the ground. */
+export const dut = () => {
+  const berry = (x, y, c, t = 0) => `<g transform="translate(${f(x)} ${f(y)}) rotate(${t}) scale(1.35)" fill="${c}">${[[0, -30], [-13, -16], [13, -16], [-15, 4], [15, 4], [0, -4], [0, 9], [-9, 21], [9, 21], [0, 34]].map(([a, b]) => `<circle cx="${a}" cy="${b}" r="13"/>`).join('')}<path fill="none" stroke="${c}" stroke-width="6" d="M0 -40V-58"/></g>`;
+  const up = [[325, 285], [480, 190], [640, 255], [765, 380], [230, 445], [400, 420], [570, 415], [700, 560], [300, 610]];
+  const down = [[120, 1150, 70], [255, 1105, -40], [330, 1155, 95], [655, 1160, 60], [735, 1075, -75], [830, 1150, 35], [900, 1080, 100]];
+  const c = [PINK, P, K];
+  return plate('', dot(500, 460, 380, GREEN)
+    + path(K, 'M465 1090L482 600Q500 575 518 600L535 1090Z') + line(K, 30, 'M492 900C480 790 390 770 335 700M508 850C520 750 635 730 690 650')
+    + path(K, 'M465 1080C465 1160 420 1190 380 1205H620C580 1190 535 1160 535 1080Z') + path(K, 'M0 1200H1000V1212H0Z')
+    + up.map(([x, y], i) => berry(x, y, c[i % 3], (i % 5) * 7 - 14)).join('') + down.map(([x, y, t], i) => berry(x, y - 6, i % 2 ? K : B, t)).join(''));
+};
+
+const lens = (x, y, w, open, white, black) => open
+  ? path(white, `M${f(x - w)} ${y}Q${x} ${f(y - w * 1.05)} ${f(x + w)} ${y}Q${x} ${f(y + w * 1.05)} ${f(x - w)} ${y}Z`) + dot(x, y, f(w * 0.36), black)
+  : line(white, 8, `M${f(x - w)} ${f(y - 4)}Q${x} ${f(y + w * 0.85)} ${f(x + w)} ${f(y - 4)}`);
+
+/** Leyla Qasim: she said that thousands would wake. On her dress the eyes are shut at the hem and open as they come near her. */
+export const leyla = () => {
+  let eyes = '';
+  for (let r = 0; r < 7; r++) for (let i = -6; i <= 6; i++) {
+    const x = 500 + (i + (r % 2 ? 0.5 : 0)) * 104, y = 800 + r * 68, half = 190 + (y - 700) * 0.62;
+    if (Math.abs(x - 500) + 34 > half || (r < 1 && Math.abs(i) < 1)) continue;
+    eyes += lens(f(x), y, 34, r < 3 || (r === 3 && i % 2 === 0) || (r === 4 && i % 3 === 0), P, K);
+  }
+  const k = 300 / 661;
+  return plate('Leyla Qasim', path(K, 'M500 130C300 130 235 300 245 470C255 620 215 720 190 800H810C785 720 745 620 755 470C765 300 700 130 500 130Z')
+    + path(GREEN, 'M400 690C300 715 235 780 190 880L-10 1250H1010L810 880C765 780 700 715 600 690Z')
+    + path(P, 'M430 600H570V700C570 770 430 770 430 700Z') + path(P, 'M500 235C375 235 335 330 342 440C350 560 425 660 500 660S650 560 658 440C665 330 625 235 500 235Z')
+    + path(K, 'M335 400C360 300 430 262 500 250C570 262 640 300 665 400L690 330C660 220 590 190 500 190S340 220 310 330Z')
+    + lens(430, 440, 44, true, K, P) + lens(570, 440, 44, true, K, P) + line(K, 9, 'M385 392Q430 366 474 388M526 388Q570 366 615 392') + line(K, 9, 'M466 575Q500 590 534 575M444 648Q500 684 556 648')
+    + path(D, 'M282 300C330 200 410 160 500 160S670 200 718 300L690 330C650 255 580 225 500 225S350 255 310 330Z')
+    + [...Array(9)].map((_, i) => { const a = Math.PI * (1.17 + i * 0.0825 * 1); return dot(500 + Math.cos(a) * 212, 372 + Math.sin(a) * 180, 11, K); }).join('')
+    + eyes);
+};
+
+/** Delalîm: a record. One stretch of one groove is the word that was sung over. */
+export const delalim = () => {
+  const cx = 470, cy = 660, at = (r, a) => `${f(cx + Math.cos(a) * r)} ${f(cy + Math.sin(a) * r)}`;
+  const grooves = [395, 365, 335, 305, 275, 245, 215].map((r) => `<circle cx="${cx}" cy="${cy}" r="${r}"/>`).join('');
+  return plate('', dot(cx, cy, 430, K) + `<g fill="none" stroke="${P}" stroke-width="5" opacity=".55">${grooves}</g>` + dot(cx, cy, 150, P) + dot(cx, cy, 16, K)
+    + `<path fill="none" stroke="${K}" stroke-width="22" d="M${at(305, -1.35)}A305 305 0 0 1 ${at(305, -0.12)}"/><path fill="none" stroke="${D}" stroke-width="22" stroke-linecap="round" d="M${at(305, -1.25)}A305 305 0 0 1 ${at(305, -0.2)}"/>`
+    + line(P, 24, 'M890 150V420L738 520') + dot(890, 150, 62, P) + dot(890, 150, 22, 'var(--g)') + `<path fill="${P}" transform="translate(738 520) rotate(147)" d="M-20 -26H60V26H-20Z"/>`);
+};
+
+/** Li Qamişlo: four beloveds in four cities are one face, cut by borders. */
+export const dilber = () => {
+  const quarter = (n, [ground, hair, skin, mark], x, y, dx, dy) => `<clipPath id="q${n}"><path d="M${x} ${y}h500v625h-500z"/></clipPath><g transform="translate(${dx} ${dy})"><g clip-path="url(#q${n})">${path(ground, 'M0 0H1000V1250H0Z')}`
+    + path(hair, 'M500 170C250 170 180 360 190 600C200 850 150 1000 90 1250H910C850 1000 800 850 810 600C820 360 750 170 500 170Z')
+    + path(skin, 'M420 860H580V1010C700 1040 800 1120 830 1250H170C200 1120 300 1040 420 1010Z') + path(skin, 'M500 300C340 300 290 430 300 590C312 770 410 910 500 910S688 770 700 590C710 430 660 300 500 300Z')
+    + path(hair, 'M285 560C300 400 390 330 500 300C610 330 700 400 715 560L740 420C700 270 610 230 500 230S300 270 260 420Z')
+    + lens(405, 575, 56, true, mark, skin) + lens(595, 575, 56, true, mark, skin) + line(mark, 11, 'M345 505Q405 470 462 500M538 500Q595 470 655 505') + line(mark, 11, 'M452 775Q500 800 548 775M424 893Q500 934 576 893')
+    + [...Array(7)].map((_, i) => dot(500 + (i - 3) * 62, 1088 - ((i - 3) ** 2) * 9, 17, mark)).join('') + `</g><path fill="none" stroke="var(--g)" stroke-width="5" d="M${x} ${y}h500v625h-500z"/></g>`;
+  return plate('', quarter(1, [PINK, K, P, K], 0, 0, -16, -16) + quarter(2, [GREEN, K, PINK, K], 500, 0, 16, 10) + quarter(3, [K, B, PINK, B], 0, 625, -16, 6) + quarter(4, [PINK, B, P, B], 500, 625, 16, 32));
 };

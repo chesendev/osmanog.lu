@@ -10,6 +10,7 @@
 - **Linked entries:** Hawar, Bîra Qederê and Mehmed Uzun point to each other. Sources disagree on how Celadet Alî Bedirxan died (well or traffic accident); the owner chose the well.
 - **Bilbil:** the owner supplied the Cegerxwîn poem and approved spelling corrections; the text has not been compared with a printed edition.
 - **Saladin (`/tr/selahaddin/`):** Turkish only; the owner approved text and drawing on 2026-12-22. Helmet and dome, shoulders and walls, and the î as the sword. The last two sentences are set large with the `last` field.
+- **Waiting for approval (`feat/new-pages`, not published):** Mehdi, Dut ağacı, Leyla Qasim, Delalîm and Li Qamişlo in Turkish, each with a drawing; additions to Mehmed Uzun and Gavur Mahallesi (with the signed page); the footer note in Turkish says `ana dilimde`. No song lyrics are quoted. That Şivan Perwer wrote the melody of Delalîm rests on one newspaper column.
 - **Not checked:** Safari, Firefox, a screen reader, a real phone.
 - **How to work:** branch from `main`, run `npm run check` and `npm run build`, open a PR. Anything merged into `main` goes live.
 - **Next:** see `ROADMAP.md`. Remove `previews/` when the owner agrees.
