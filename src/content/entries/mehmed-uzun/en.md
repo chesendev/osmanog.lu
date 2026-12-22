@@ -4,6 +4,8 @@ titleLang: ku
 opened: 2026-12-22
 closed: 2026-12-22
 art: uzun
+notes:
+  - { term: dengbêj, lang: ku, text: 'Kurdish singer of stories' }
 ---
 
 Siverek, 1953 – Diyarbakır, 2007.
