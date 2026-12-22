@@ -6,7 +6,6 @@ closed: 2026-12-22
 art: nar
 notes:
   - { term: Մեր այդ կողմերը, lang: hy, text: 'mer ayt goğmerı: bizim oralar' }
-  - { term: apê, lang: ku, text: 'amca' }
 ---
 
 Diyarbakır’ın Hançepek mahallesine Gavur Mahallesi denirdi. Mıgırdiç Margosyan (1938–2022) bu mahallede doğdu ve orada geçen çocukluğunu önce Ermenice yazdı. <cite lang="hy">Մեր այդ կողմերը</cite> 1984’te çıktı. 1992’de aynı öyküleri bu kez Türkçe yazıp kitaba mahallenin adını verdi: <cite>Gavur Mahallesi</cite>. Kürtçesi 1999’da <cite lang="ku">Li Ba Me, Li Wan Deran</cite> adıyla yayımlandı, 2011’de de üç dil tek ciltte buluştu.

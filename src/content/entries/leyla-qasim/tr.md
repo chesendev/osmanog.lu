@@ -4,9 +4,6 @@ titleLang: ku
 opened: 2026-12-22
 closed: 2026-12-22
 art: leyla
-notes:
-  - { term: Xaneqîn, lang: ku, text: 'Hanekin' }
-  - { term: Bexda, lang: ku, text: 'Bağdat' }
 last:
   - 22 yaşındaydı.
 ---
