@@ -6,6 +6,7 @@ Static site: Astro, plain CSS, Markdown. No client-side JavaScript.
 npm install
 npm run dev       # with drafts
 npm run review    # local build with drafts, in dist-review/
+npm run look      # opens every page in a browser, checks it and saves pictures in look/
 npm run build     # release build; stops until scripts/launch-check.mjs passes
 ```
 

@@ -13,6 +13,7 @@
 - **Added 2026-12-22, approved by the owner:** Mehdi, Dut ağacı, Leyla Qasim, Delalê and Li Qamişlo in Turkish, each with a drawing; additions to Mehmed Uzun and Gavur Mahallesi (with the signed page); the footer note in Turkish says `ana dilimde`. The owner added the verses on the two song pages himself and calls Delalê an anonymous folk song.
 - **Three languages:** the Kurmancî and English versions of the 2026-12-22 pages were written by Claude at the owner's request. The verses on the two song pages are only in the Turkish version. The home page list follows a story, set in `src/lib/order.ts`.
 - **Not checked:** Safari, Firefox, a screen reader, a real phone.
-- **How to work:** branch from `main`, run `npm run check` and `npm run build`, open a PR. Anything merged into `main` goes live.
-- **Next:** see `ROADMAP.md`. Remove `previews/` when the owner agrees.
+- **Rules:** `docs/RULES.md` (ADR-004). `npm run look` found no problems on 59 pages at 12 widths.
+- **How to work:** your own worktree from `origin/main`; `npm run check`, `npm run build`, `npm run look`; then ask before a PR. Anything merged into `main` goes live.
+- **Next:** the drawings marked in `docs/DRAWINGS.md`; see `ROADMAP.md`. Remove `previews/` when the owner agrees.
 - **Watch out:** no push, PR, merge, deployment or DNS change without explicit approval. Keep `CNAME` and `public/CNAME`. Scheduled builds pause after 60 days without repository activity.

@@ -32,3 +32,11 @@ Record consequential decisions only. Keep superseded records. Allowed statuses: 
 - **Decision:** The name written as Osmanoğlu and the address written as osmanog.lu share one axis, the ğ. The home page picture is an arc for every entry, computed from its dates. Kurmancî is the default language; Turkish and English are full editions. Entries are Markdown files, one per language. Astro 7, static output, plain CSS, no client-side JavaScript.
 - **Consequences:** The Chesen Design System no longer applies here. GitHub Pages must be set to GitHub Actions before this branch replaces `main`. The drawing moves forward only when the site is built, so a scheduled build is worth considering.
 - **Related files:** `src/`, `scripts/launch-check.mjs`, `AGENTS.md`.
+
+## ADR-004 — The first rules are the measure
+- **Date:** 2026-12-22
+- **Status:** Accepted
+- **Scope:** Drawing, layout, wording and the way conversations work on this repository
+- **Context:** The site grew quickly in several conversations. Colours, typefaces and the axis held, but the drawing rules had never been written down here, and some drawings became portraits and scenes. The owner prefers the rules the site began with.
+- **Decision:** `docs/RULES.md` holds those rules together with the owner's later decisions, and wins over other documents. `docs/DRAWINGS.md` compares every drawing with them. `npm run look` checks every page in a browser.
+- **Consequences:** Drawings that do not fit are redrawn one at a time, each shown to the owner first. The present ones stay until then.
