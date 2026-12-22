@@ -21,13 +21,13 @@ export const t = {
   },
   tr: {
     bio: [
-      'İzmir’de, Dokuz Eylül Üniversitesi’nde bilgisayar bilimleri okuyorum. Eylül 2025’te başladım; planım Haziran 2030’da bitirmek.',
-      'Backend mühendisliği öğreniyorum. Finansal teknoloji ve onun tarihi ilgimi çekiyor.',
-      'Öğrenciler ve geliştiriciler için etkinlik hazırlanmasına yardım ediyorum. Okuyorum, fotoğraf çekiyorum, harflerin nasıl çizildiğine bakıyorum.',
+      'İzmir’de, Dokuz Eylül Üniversitesi’nde bilgisayar bilimleri okuyorum. Eylül 2025’te başladım, Haziran 2030’da mezun olmayı planlıyorum.',
+      'Backend mühendisliği öğreniyorum. Finansal teknolojiye ve bu alanın tarihine ilgi duyuyorum.',
+      'Öğrenciler ve geliştiriciler için düzenlenen etkinliklerin hazırlığına yardım ediyorum. Kitap okuyorum, fotoğraf çekiyorum, harflerin nasıl çizildiğiyle ilgileniyorum.',
     ],
     software: ['Yazılımlarım ', '’de. Bu site geri kalan her şey için.'],
     write: 'Bana yaz: ', open: 'açık', done: 'bitmiş', learning: 'öğreniyorum', language: 'Dil', today: 'bugün', thanks: 'teşekkürler', inspired: 'ilham için',
-    mark: 'Soyadımdaki ğ okunmaz; kendinden önceki o’yu uzatır. Ana dilimde bu işi şapka yapar: ê, î, û.',
+    mark: 'Soyadımdaki ğ okunmaz, önündeki o’yu uzatır. Ana dilimde bu işi şapka yapar: ê, î, û.',
     inLang: { ku: 'Kürtçe', tr: 'Türkçe', en: 'İngilizce' }, read: 'Türkçe oku',
     description: 'Mehdi Osmanoğlu İzmir’de bilgisayar bilimleri okuyor.', lost: 'Bu sayfa yok.', back: 'Ana sayfaya dön',
     dil: { alt: 'İki kez dil, bir kez dîl kelimesi', rows: [['Türkçe', 'lisan'], ['Kürtçe', 'yürek'], ['Kürtçe', 'tutsak']] }, sir: ['şîr, süt', 'şêr, aslan', 'şûr, kılıç'],

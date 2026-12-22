@@ -8,6 +8,6 @@ notes:
   - { term: tu, lang: ku, text: 'sen' }
 ---
 
-[Mehmed Uzun](/tr/mehmed-uzun/)’un çocukluğu nar ağaçlarının arasında geçmiş. Büyüdüğü evin bahçesinde dört tane varmış. Yıllar sonra onları <cite>Nar Çiçekleri</cite>’nde yazmış.
+[Mehmed Uzun](/tr/mehmed-uzun/)’un çocukluğu nar ağaçlarının arasında geçmiş. Büyüdüğü evin bahçesinde dört tane varmış ve yıllar sonra <cite>Nar Çiçekleri</cite>’nde onları anlatmış.
 
-Benim çocukluğumda dut ağacı vardı.
+Benim çocukluğumda ise dut ağacı vardı.

@@ -5,6 +5,8 @@ summary: Min ferq kir ku navê min çiqas xweş e.
 opened: 2026-12-22
 closed: 2026-12-22
 art: mehdi
+notes:
+  - { term: مهدي, lang: ar, text: 'mehdî: yê ku riya rast dîtiye' }
 ---
 
 Demekê ez gelek xemgîn dibûm ku navekî min ê kurdî tune ye. Heta min digot, gelo divê ez navê xwe biguherim? Rojekê, di sohbetekê de, yekî pêşniyar kir ku ez Zana li navê xwe zêde bikim. Hingê min ew li xwe nedianî, min digot li min nayê.
@@ -27,8 +29,6 @@ Dema min di filmî de dît ku mirov bi baweriyeke mezin bang dikin Mehdî, min f
 
 Di mayîna filmî de demeke dirêj hişê min li wir bû. Dibe ku çend dîmen ji min çûbin.
 
-Min hewl da bînim bîra xwe ku min kengî biryar da ku ez ji navê xwe hez nakim. Paşê tiştên din ên ku ez di xwe de jê hez nakim hatin bîra min, û ew dema ku ez bi xwebûna xwe çiqas bextewar bûm.
-
 Ez her tim hewl didim xwe bibînim.
 
 Yek ji tiştên ku ez ji zaroktiya xwe herî baş tînim bîra xwe, baweriya min a bi xwe ye. Li dibistanê ez serkeftî bûm, mirovên li dora min digotin ez jîr im. Xeyalên min ên mezin hebûn. Ez bi xwebûna xwe bextewar bûm.
@@ -39,7 +39,7 @@ Wê rojê, li ber filmî, min ferq kir ku dema ez bi salan li xwe digeriyam, min
 
 Ez bêriya zaroktiya xwe dikim. Min dixwest, bi tiştên ku ez îro dizanim, dîsa wek wê demê bi xwebûna xwe bextewar bim.
 
-Wateyeke navê min jî heye. Mehdî navekî bi eslê xwe erebî ye: <span lang="ar">مهدي</span>. Yê ku riya rast dîtiye.
+Wateyeke navê min jî heye. Mehdî navekî bi eslê xwe erebî ye. Yê ku riya rast dîtiye.
 
 Ji bo kesekî ku bi salan li riyekê digere, gelek îronîk e.
 

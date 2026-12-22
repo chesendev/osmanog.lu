@@ -5,11 +5,17 @@ summary: I noticed how beautiful my own name is.
 opened: 2026-12-22
 closed: 2026-12-22
 art: mehdi
+notes:
+  - { term: Zana, lang: ku, text: 'knowing, learned, wise' }
+  - { term: Hebûn, lang: ku, text: 'to exist' }
+  - { term: Xwebûn, lang: ku, text: 'to be yourself' }
+  - { term: Serxwebûn, lang: ku, text: 'independence' }
+  - { term: مهدي, lang: ar, text: 'mahdi: guided, on the right path' }
 ---
 
-For a time it made me quite sad that I had no Kurdish name. I even wondered whether I should change mine. One day, in a conversation, someone suggested adding <span lang="ku">Zana</span> to it. In Kurdish it means knowing, learned, wise. Back then I could not see it on myself; it did not seem to fit.
+For a time it made me quite sad that I had no Kurdish name. I even wondered whether I should change mine. One day, in a conversation, someone suggested <span lang="ku">Zana</span>. Back then I could not see it on myself; it did not seem to fit.
 
-My father likes the name <span lang="ku">Hebûn</span>. It means to exist. There is another word I like very much: <span lang="ku">Xwebûn</span>. To be yourself.
+My father likes the name <span lang="ku">Hebûn</span>. There is another word I like very much: <span lang="ku">Xwebûn</span>.
 
 <span lang="ku">Celadet Alî Bedirxan</span> opens the first issue of [<cite lang="ku">Hawar</cite>](/en/hawar/), published on 15 May 1932, with these words:
 
@@ -19,7 +25,7 @@ My father likes the name <span lang="ku">Hebûn</span>. It means to exist. There
 
 I would add: it is also being yourself.
 
-The name I like most is <span lang="ku">Serxwebûn</span>. It means independence. <span lang="ku">Xwebûn</span> is inside it.
+The name I like most is <span lang="ku">Serxwebûn</span>. <span lang="ku">Xwebûn</span> is inside it.
 
 But in Turkey today I cannot carry this name on my identity card the way it is written in my own language. Almost a century has passed since the first issue of <cite lang="ku">Hawar</cite>, and the letters x and w still cannot be used in registered names.
 
@@ -28,8 +34,6 @@ The other day I watched the second <cite>Dune</cite> film. The Fremen, the peopl
 Watching people call out that name with such faith all through the film, I noticed how beautiful it is. I have carried it for twenty years and everyone calls me by it. It felt quite strange to be thinking this for the first time.
 
 My mind stayed there for a good part of the film. I may have missed a few scenes.
-
-I tried to remember when I had decided that I did not like my name. Then the other things I do not like about myself, and how happy I once was to be me.
 
 I am always trying to find myself.
 
@@ -41,7 +45,7 @@ That day, watching the film, I noticed that in years of trying to find myself I 
 
 I miss who I was as a child. I wish I could know what I know today and still be as happy to be myself as I was then.
 
-And then there is what my name means. Mehdi comes from Arabic: <span lang="ar">مهدي</span>. The one who has been guided, who has found the right path.
+And then there is what my name means. Mehdi comes from Arabic. The one who has been guided, who has found the right path.
 
 Quite ironic for someone who has been looking for a path for years.
 

@@ -18,18 +18,12 @@ last:
 
 Tikrit, 1137 – Şam, 1193.
 
-<span lang="ku">Rewadî</span> Kürtlerinden Eyyub’un oğluydu. Ailesinin Tikrit’ten sürüldüğü gece doğdu.
+Selahaddin Eyyubi, <span lang="ku">Rewadî</span> Kürtlerinden Eyyub’un oğluydu ve ailesinin Tikrit’ten sürüldüğü gece doğdu.
 
-1187 yılının ekim ayında Selahaddin Eyyubi, kutsal Kudüs’ü Haçlılardan geri aldı.
+1187’nin temmuz ayında Hattin’de Haçlı ordusunu yendi. Bu zaferin ardından 20 Eylül’de Kudüs’ün önüne geldi ve 2 Ekim’de, 88 yıldır Haçlıların elinde olan kutsal şehre girdi. Haçlılar 1099’da Kudüs’ü aldıklarında içerideki Müslümanları ve Yahudileri öldürmüştü. Selahaddin ise şehri geri aldığında aynısını yapmadı.
 
-Temmuzda Hattin’de Haçlı ordusunu yenmişti. 20 Eylül’de Kudüs’ün önüne geldi, 2 Ekim’de şehre girdi. Kudüs 88 yıldır Haçlıların elindeydi.
+Pazartesi ve perşembe günleri halkın önünde oturup davaları dinlerdi. Bir gün bir tüccar, Selahaddin’in kendisinden davacı olunca tahtından indi ve tüccarla aynı hizaya oturdu. Davayı kazandı ama tüccarı yine de eli boş göndermedi. Bunu, davaya bakan kadı İbn Şeddad anlatıyor.
 
-Haçlılar 1099’da şehri aldıklarında içerideki Müslümanları ve Yahudileri öldürmüştü. Selahaddin öyle yapmadı.
+Düşmanları bile ona saygı duyardı. Aslan Yürekli Richard hastalandığında ona meyve ve kar göndermişti. Haçlıları yenen bu adam, sonunda Avrupa’da şövalyeliği anlatan bir şiirin kahramanı oldu. Dante de <cite>İlahi Komedya</cite>’da onu cehennemin azap çekilmeyen yerine, Homeros’la Sezar’ın yanına koydu.
 
-Pazartesi ve perşembe günleri halkın önünde oturup davaları dinlerdi. Bir gün bir tüccar, Selahaddin’in kendisinden davacı oldu. O da tahtından indi, tüccarla aynı hizada oturdu. Davayı kazandı, yine de tüccarı eli boş göndermedi. Bunu, davaya bakan kadı İbn Şeddad yazıyor.
-
-Düşmanı bile ona saygı duydu. Selahaddin, Aslan Yürekli Richard hastalandığında ona meyve ve kar göndermişti. Haçlıları yenen adam, Avrupa’da şövalyeliği anlatan bir şiirin kahramanı oldu. Dante, <cite>İlahi Komedya</cite>’da onu cehennemin azap çekilmeyen yerine, Homeros’un ve Sezar’ın yanına koydu.
-
-1193’ün mart ayında Şam’da vefat etti. Hazinesinden kırk yedi dirhem ve tek bir altın çıktı. Mezarı Emevi Camii’nin yanında.
-
-Üzerinden sekiz asırdan fazla zaman geçti. Bugün hâlâ İslam dünyasının hemen her köşesinde büyük bir saygıyla anılıyor.
+1193’ün mart ayında Şam’da vefat ettiğinde hazinesinden yalnızca kırk yedi dirhem ve bir altın çıktı. Mezarı bugün Emevi Camii’nin yanında. Aradan sekiz asırdan fazla zaman geçti ama İslam dünyasında hâlâ büyük bir saygıyla anılıyor.

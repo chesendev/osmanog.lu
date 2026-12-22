@@ -4,6 +4,9 @@ titleLang: ku
 opened: 2026-12-22
 closed: 2026-12-22
 art: leyla
+notes:
+  - { term: Xaneqîn, lang: ku, text: 'Khanaqin' }
+  - { term: Bexda, lang: ku, text: 'Baghdad' }
 last:
   - She was 22.
 ---

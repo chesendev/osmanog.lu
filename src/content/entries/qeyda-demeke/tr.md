@@ -6,12 +6,10 @@ closed: 2026-12-22
 art: qeyd
 ---
 
-20 yaşındayım, üniversitenin ilk yılındayım. Kafam kalabalık: ne iş yapacağım, nerede yaşayacağım, nereye aitim. Kürtçeye ve geldiğim yere her zamankinden yakınım.
+20 yaşındayım ve üniversitede ilk yılım. Bu aralar ne iş yapacağımı, nerede yaşayacağımı, nereye ait olduğumu düşünüp duruyorum. Bir yandan da Kürtçeye ve geldiğim yere hiç olmadığım kadar yakınım.
 
-İnsan değişirken fark etmiyor. Bugün sıradan gelen şeyler, birkaç yıl sonra akla bile gelmiyor.
+İnsan değişirken bunun farkına varmıyor. Bugün bana sıradan gelen şeyleri birkaç yıl sonra belki hatırlamayacağım bile. Bu siteyi de onlar kaybolmasın, yıllar sonra dönüp baktığımda bugün kim olduğumu görebileyim diye kurdum.
 
-Bu siteyi onlar kaybolmasın diye kurdum. Yıllar sonra dönüp o gün kim olduğumu görebileyim diye.
-
-Tıpkı kaybettiğim içimdekini yıllardır aradığım gibi.
+Çünkü içimde kaybettiğim birini zaten yıllardır arıyorum.
 
 İzmir, 22 Aralık 2026
