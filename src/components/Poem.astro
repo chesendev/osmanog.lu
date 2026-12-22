@@ -1,0 +1,16 @@
+---
+// The poem stays where it is; its translation opens beside it, line against line. A checkbox does the work, so no script is needed.
+import type { Entry } from '../lib/entries';
+import { names, type Lang } from '../lib/i18n';
+interface Props { entry: Entry; lang: Lang }
+const { entry, lang } = Astro.props;
+const stanzas = (l: Lang) => [...(entry.versions[l]?.body ?? '').matchAll(/<p>(.*?)<\/p>/gs)].map((m) => m[1]);
+const poem = stanzas('ku'), translation = stanzas('tr');
+if (translation.length && translation.length !== poem.length) throw new Error(`${entry.slug}: the translation needs as many stanzas as the poem`);
+const author = entry.versions.ku!.body!.split('</blockquote>')[1].trim();
+---
+<div class="poem">
+  {translation.length > 0 && <label class="switch"><input type="checkbox" role="switch" checked={lang === 'tr'} autocomplete="off" /><span lang="tr">{names.tr}</span></label>}
+  {poem.map((p, i) => <Fragment><p lang="ku" style={`grid-row: ${i + 2}`} set:html={p} />{translation[i] && <p class="tr" lang="tr" style={`grid-row: ${i + 2}`} set:html={translation[i]} />}</Fragment>)}
+  <p class="by" lang="ku">{author}</p>
+</div>
