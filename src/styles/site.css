@@ -86,12 +86,19 @@ footer p { margin: 14px var(--m) 0 var(--axis); max-width: 34em; font: 400 1rem/
 
 /* Entries */
 .home { display: inline-block; font: 500 1.875rem/1 var(--sans); letter-spacing: -.035em; text-decoration: none; padding: 7px 0; }
-.home .dot, .home .lu, .home .up { display: inline-block; transition: transform .24s cubic-bezier(.3, 0, .2, 1), opacity .12s linear; }
-.home .up { position: absolute; width: .36em; margin: .1em 0 0 -.47em; opacity: 0; transform: translate(.3em, .5em); color: var(--pen); }
+/* The dot jumps over the g and the address becomes the name, in the small address and in the one at the foot of the page. */
+:is(.home, footer .name) :is(.dot, .lu, .up) { display: inline-block; transition: transform .24s cubic-bezier(.3, 0, .2, 1), opacity .12s linear; }
+:is(.home, footer .name) .up { position: absolute; width: .36em; margin: .1em 0 0 -.47em; opacity: 0; transform: translate(.3em, .5em); color: var(--pen); }
 :is(.on-blue, .on-green) .home .up { color: var(--pink); }
-.home:is(:hover, :focus-visible) .dot { opacity: 0; transform: translate(-.3em, -.6em); }
-.home:is(:hover, :focus-visible) .up { opacity: 1; transform: none; }
-.home:is(:hover, :focus-visible) .lu { transform: translateX(-.24em); }
+:is(.home:is(:hover, :focus-visible), footer .name:hover) .dot { opacity: 0; transform: translate(-.3em, -.6em); }
+:is(.home:is(:hover, :focus-visible), footer .name:hover) .up { opacity: 1; transform: none; }
+:is(.home:is(:hover, :focus-visible), footer .name:hover) .lu { transform: translateX(-.24em); }
+footer .name { width: fit-content; }
+footer .name :is(.dot, .lu, .up) { transition-duration: .42s, .16s; }
+/* The hat of Kurdî is raised as a greeting. It is a second î of which only the hat shows. */
+.tongues .hat { position: relative; background-image: linear-gradient(transparent 0 .41em, var(--text) .41em); }
+.tongues .hat::after { content: "î"; content: "î" / ""; position: absolute; inset: 0; padding: inherit; color: var(--mark); clip-path: inset(-1em -1em calc(100% - .41em) -1em); transform-origin: 85% .4em; transition: transform .42s cubic-bezier(.34, 1.56, .64, 1); }
+.tongues h2 > span:hover .hat::after { transform: translate(.05em, -.1em) rotate(20deg); }
 .title { font-size: clamp(2.625rem, 4.9vw, 5.375rem); line-height: 1.04; }
 .hero { display: grid; grid-template-columns: var(--axis) minmax(0, 1fr); background: var(--pen); color: var(--paper); }
 .hero.on-green { background: var(--green); }
@@ -222,9 +229,10 @@ footer p { margin: 14px var(--m) 0 var(--axis); max-width: 34em; font: 400 1rem/
 }
 @media (prefers-reduced-motion: reduce) {
   @view-transition { navigation: none; }
-  * { transition: none !important; }
+  *, ::before, ::after { transition: none !important; }
 }
 @media (forced-colors: active) {
+  .tongues .hat::after { content: none; }
   .switch input { appearance: auto; }
   .switch input::before { content: none; }
   .breve, .hat { background: none; color: CanvasText; }
