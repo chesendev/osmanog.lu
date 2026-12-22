@@ -2,6 +2,7 @@
 title: Gulfiroş
 opened: 2026-12-22
 closed: 2026-12-22
+poem: true
 art: gulfiros
 ---
 
