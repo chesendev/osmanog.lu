@@ -88,3 +88,26 @@ export const nar = () => {
   }
   return plate('', `<path fill="${D}" d="M405 420L345 175L445 265L500 150L555 265L655 175L595 420Z"/><circle cx="500" cy="735" r="360" fill="${D}"/>${seeds.join('')}`);
 };
+
+/** Selahaddin: a warrior who is also the city. His helmet is the dome, his shoulders are the walls. The sword in the gate is an î: its stem is the blade, its hat the guard. */
+export const selah = () => {
+  const K = 'var(--ink)', B = 'var(--pen)';
+  const arch = (x, y, w, h) => `<path fill="${K}" d="M${x} ${y + h}V${f(y + w * 0.62)}Q${x} ${f(y + w * 0.2)} ${x + w / 2} ${y}Q${x + w} ${f(y + w * 0.2)} ${x + w} ${f(y + w * 0.62)}V${y + h}Z"/>`;
+  // Half the width of the mail at height y: straight under the helmet, then out to the shoulders.
+  const half = (y) => 182 + (y < 470 ? 0 : ((y - 470) / 250) ** 1.7 * 215), rows = Array.from({ length: 17 }, (_, i) => 400 + i * 20);
+  const edge = [...rows.map((y) => [500 - half(y), y]), ...rows.reverse().map((y) => [500 + half(y), y])].map(([x, y]) => `${f(x)} ${y}`).join('L');
+  let rings = '', wall = 'M45 1250V712';
+  for (let r = 0; r < 4; r++) for (let i = -9; i <= 9; i++) {
+    const x = 500 + (i + (r % 2 ? 0.5 : 0)) * 50, y = 552 + r * 43;
+    if (Math.abs(x - 500) + 19 <= half(y + 4) - 16) rings += `M${x - 19} ${y}a19 19 0 0 0 38 0`;
+  }
+  for (let i = 0; i < 13; i++) wall += `V${i % 2 ? 762 : 712}H${45 + (i + 1) * 70}`;
+  const eye = (d) => `<path fill="${L}" d="M${500 + d * 36} 480Q${500 + d * 78} 442 ${500 + d * 124} 468Q${500 + d * 80} 498 ${500 + d * 36} 480Z"/><circle cx="${500 + d * 80}" cy="471" r="13" fill="${K}"/>`;
+  const rib = (q) => `M500 100C${500 + q * 150} 188 ${500 + q * 330} 258 ${500 + q * 266} 380`;
+  const k = 212 / 661, sword = `<path fill="${L}" d="M474 880H526V1120Q526 1175 500 1226Q474 1175 474 1120ZM484 800H516V900H484Z"/><rect x="466" y="782" width="68" height="26" rx="13" fill="${L}"/><path fill="none" stroke="${K}" stroke-width="6" d="M480 818H520M480 836H520M500 960V1110"/><path fill="${D}" transform="translate(${f(500 - 259.5 * k)} ${f(922 + 1225 * k * 0.62)}) scale(${k.toFixed(5)} ${(-k * 0.62).toFixed(5)})" d="${parts('î')[1]}"/>`;
+  return plate('Selahedîn', `<circle cx="500" cy="372" r="306" fill="${D}"/><path fill="${B}" d="M${edge}Z"/><path fill="none" stroke="${L}" stroke-width="8" stroke-linecap="round" d="${rings}"/>`
+    + `<path fill="${K}" d="M352 420H648V474Q648 520 602 520H398Q352 520 352 474Z"/>${eye(-1)}${eye(1)}`
+    + `<path fill="${L}" d="M312 380C268 243 372 173 500 90C628 173 732 243 688 380ZM492 30H508L516 108H484Z"/><circle cx="500" cy="70" r="17" fill="${L}"/><path fill="none" stroke="${K}" stroke-width="7" d="${[-0.68, -0.25, 0.25, 0.68].map(rib).join('')}"/>`
+    + `<path fill="${K}" d="M296 374H704V430H296Z"/>${Array.from({ length: 9 }, (_, i) => `<circle cx="${324 + i * 44}" cy="402" r="9" fill="${L}"/>`).join('')}`
+    + `<path fill="${L}" d="${wall}V1250Z"/>${[100, 220, 690, 810].map((x) => arch(x, 870, 90, 270)).join('')}<path fill="${K}" d="M45 1190H955V1202H45Z"/>${arch(355, 752, 290, 500)}${sword}`);
+};
