@@ -5,25 +5,8 @@ opened: 2026-12-22
 closed: 2026-12-22
 art: dilber
 ---
-ji mir gotin li qamişlo
-dîlbera te mest û gêj e
-li ser êşa vê dîlberê
-yek şîretê kes nabêje
 
-gotin bûk e, lê biçûk e
-çîroka wê pir dirêj e
-destê nojdar brîndar e
-bin nenûka tev qirêj e
-
-ji mir gotin li amedê
-dîlbera te pir dinale
-di çavê min ji hêsra re
-şev û rojê sor peyal e
-
-gotin bûk e, lê biçûk e
-çîroka wê pir dirêj e
-destê nojdar brîndar e
-bin nenûka tev qirêj e
+<blockquote lang="ku"><p>ji mir gotin li Qamişlo<br>dîlbera te mest û gêj e<br>li ser êşa vê dîlberê<br>yek şîretê kes nabêje</p><p>gotin bûk e, lê biçûk e<br>çîroka wê pir dirêj e<br>destê nojdar brîndar e<br>bin nenûka tev qirêj e</p><p>ji mir gotin li Amedê<br>dîlbera te pir dinale<br>di çavê min ji hêsra re<br>şev û rojê sor peyal e</p><p>gotin bûk e, lê biçûk e<br>çîroka wê pir dirêj e<br>destê nojdar brîndar e<br>bin nenûka tev qirêj e</p></blockquote>
 
 Çocukluğumun şarkısı.
 

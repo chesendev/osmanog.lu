@@ -163,7 +163,7 @@ export const leyla = () => {
     + eyes);
 };
 
-/** Delalîm: a record. One stretch of one groove is the word that was sung over. */
+/** Delalê: a record. One stretch of one groove is the word that was sung over. */
 export const delalim = () => {
   const cx = 470, cy = 660, at = (r, a) => `${f(cx + Math.cos(a) * r)} ${f(cy + Math.sin(a) * r)}`;
   const grooves = [395, 365, 335, 305, 275, 245, 215].map((r) => `<circle cx="${cx}" cy="${cy}" r="${r}"/>`).join('');
