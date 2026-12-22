@@ -124,6 +124,16 @@ footer p { margin: 14px var(--m) 0 var(--axis); max-width: 34em; font: 400 1rem/
 .prose blockquote { font-size: 1.25em; line-height: 1.4; margin: 0 0 1.4em; }
 .prose blockquote p + p { margin-top: 1em; }
 .prose p + blockquote { margin-top: 1em; }
+/* Words quoted inside a text, unlike a whole poem, are set as large as a heading, with the opening mark in the margin. */
+.prose blockquote:has(> p:only-child) { position: relative; margin: 1.5em 0; font: 500 1.28em/1.3 var(--sans); letter-spacing: -.02em; }
+.prose blockquote:has(> p:only-child)::before { content: "“"; content: "“" / ""; position: absolute; right: calc(100% + .1em); top: -.04em; font-size: 2.6em; line-height: 1; color: var(--pen); }
+.prose blockquote:has(> p:only-child):has(+ .said) { margin-bottom: .4em; }
+.prose blockquote:has(> p:only-child):first-child { margin-top: 0; }
+.prose .said { margin: 0 0 1.9em; color: var(--soft); }
+/* The way to another entry is the arc of the site, drawn under its name. It tightens when pointed at. */
+.prose a[href^="/"] { font: 500 .96em/1 var(--sans); letter-spacing: -.01em; white-space: nowrap; text-decoration: none; padding-bottom: .3em; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 10' preserveAspectRatio='none'%3E%3Cpath d='M1 1Q50 16 99 1' fill='none' stroke='%231f3fd0' stroke-width='2.5' vector-effect='non-scaling-stroke'/%3E%3C/svg%3E") 0 100% / 100% .36em no-repeat; transition: background-size .18s; }
+.prose a[href^="/"]:is(:hover, :focus-visible) { background-size: 100% .2em; }
+.prose a[href^="/"] :is(cite, strong) { font-style: normal; font-weight: inherit; }
 .prose ul, .prose ol { margin: .8em 0 .8em 1.2em; }
 .prose ul { list-style: disc; }
 .prose img { max-width: 100%; height: auto; }
@@ -177,6 +187,9 @@ footer p { margin: 14px var(--m) 0 var(--axis); max-width: 34em; font: 400 1rem/
   .head .title { margin-top: 40px; }
   .body { padding: 32px var(--m) 0; }
   .notes { padding: 0 0 28px; justify-content: start; }
+  .prose blockquote:has(> p:only-child) { padding-left: 1.25em; }
+  .prose .said { padding-left: 1.6em; }
+  .prose blockquote:has(> p:only-child)::before { right: auto; left: -.04em; }
 }
 @media (min-width: 600px) and (max-width: 899px) {
   .hero .plate svg { width: auto; height: 88vw; }
@@ -188,6 +201,8 @@ footer p { margin: 14px var(--m) 0 var(--axis); max-width: 34em; font: 400 1rem/
   .line text { font-size: 13px; }
   footer .name { margin-left: calc(var(--m) + .173 * var(--big)); }
   .prose blockquote { font-size: min(1.0625em, 4.7vw); }
+  .prose blockquote:has(> p:only-child) { font-size: 1.15em; }
+  .prose .said { padding-left: 1.4375em; }
   .groups { grid-template-columns: 1fr; gap: 32px; }
   .three { grid-template-columns: 1fr; }
   .three figure + figure { margin-top: 28px; }
@@ -198,11 +213,13 @@ footer p { margin: 14px var(--m) 0 var(--axis); max-width: 34em; font: 400 1rem/
 }
 @media (forced-colors: active) {
   .breve, .hat { background: none; color: CanvasText; }
+  .prose a[href^="/"] { background: none; text-decoration: underline; }
   .plate svg, .line svg, .three svg { forced-color-adjust: none; background: var(--paper); }
 }
 @media print {
   :root { --paper: #fff; --ink: #000; }
   .langs, .others, .home, .plate, .skip, .wall::before { display: none; }
+  .prose a[href^="/"] { background: none; text-decoration: underline; }
   .last, .last p + p { background: none; color: #000; font-size: 1.5rem; }
   .prose a::after { content: " (" attr(href) ")"; }
 }

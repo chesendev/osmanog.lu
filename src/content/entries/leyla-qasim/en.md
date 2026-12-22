@@ -16,10 +16,10 @@ She was arrested at the end of April 1974. In court, it is told, she said to the
 
 <blockquote lang="ku"><p>Min bikujin, lê vê rastiyê jî bizanin ku bi kuştina min dê bi hezaran Kurd ji xewa giran şiyar bibin.</p></blockquote>
 
-“Kill me, but know this too: with my death thousands of Kurds will wake from their deep sleep.”
+<p class="said">“Kill me, but know this too: with my death thousands of Kurds will wake from their deep sleep.”</p>
 
 On 12 May she was executed together with four friends. She went to her death in Kurdish dress.
 
 <blockquote lang="ku"><p>Bi vî cilê kurdî, ez dibim bûka Kurdistanê.</p></blockquote>
 
-“In this Kurdish dress I become the bride of Kurdistan.”
+<p class="said">“In this Kurdish dress I become the bride of Kurdistan.”</p>

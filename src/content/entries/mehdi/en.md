@@ -15,7 +15,7 @@ My father likes the name <span lang="ku">Hebûn</span>. It means to exist. There
 
 <blockquote lang="ku"><p>Hawar dengê zanînê ye.<br>Zanîn xwe nasîn e.</p></blockquote>
 
-“Hawar is the voice of knowledge. Knowledge is knowing yourself.”
+<p class="said">“Hawar is the voice of knowledge. Knowledge is knowing yourself.”</p>
 
 I would add: it is also being yourself.
 
