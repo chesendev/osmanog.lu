@@ -2,6 +2,7 @@
 title: Yapay zekâ çağının başlangıcı
 summary: 2030’da dönüp bakmak için sorular.
 opened: 2026-12-22
+art: serdem
 ---
 
 2026’nın son günleri. Herkes yapay zekâyı konuşuyor, kimse nereye gittiğimizi bilmiyor.

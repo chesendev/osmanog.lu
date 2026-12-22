@@ -2,6 +2,7 @@
 title: Destpêka serdema hişê çêkirî
 summary: Pirsên ku ez ê di 2030an de li wan vegerim.
 opened: 2026-12-22
+art: serdem
 ---
 
 Rojên dawî yên 2026an in. Her kes behsa hişê çêkirî dike, kes nizane em ber bi ku ve diçin.
