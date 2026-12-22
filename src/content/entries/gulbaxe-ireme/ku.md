@@ -2,6 +2,7 @@
 title: Gulî baxê iremî Bihtan im
 opened: 2026-12-22
 closed: 2026-12-22
+poem: true
 art: cizir
 ---
 

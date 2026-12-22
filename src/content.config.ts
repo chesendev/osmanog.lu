@@ -21,6 +21,7 @@ export const collections = {
       summary: z.string().max(160).optional(),
       art: z.enum(['dil', 'sir', 'welat', 'kevan', 'hawar', 'bir', 'uzun', 'nar', 'selah', 'mehdi', 'dut', 'leyla', 'delalim', 'dilber', 'qeyd', 'cizir', 'gulfiros', 'bilbil', 'segadors', 'serdem']).optional(),
       notes: z.array(z.object({ term: z.string(), lang: z.string(), text: z.string() })).default([]),
+      poem: z.boolean().default(false), // the language is chosen above the text, not below it
       last: z.array(z.string()).optional(), // closing sentences, set large on a ground of their own
       rights: z.enum(['pending']).optional(), // someone else's text that may not be published yet
       draft: z.boolean().default(false),

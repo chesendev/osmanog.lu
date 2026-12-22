@@ -6,6 +6,10 @@ opened: 2026-12-22
 closed: 2026-12-22
 art: mehdi
 notes:
+  - { term: Zana, lang: ku, text: 'yê ku dizane' }
+  - { term: Hebûn, lang: ku, text: 'heyîn' }
+  - { term: Xwebûn, lang: ku, text: 'bi xwe bûn' }
+  - { term: Serxwebûn, lang: ku, text: 'azadî' }
   - { term: مهدي, lang: ar, text: 'mehdî: yê ku riya rast dîtiye' }
 ---
 
