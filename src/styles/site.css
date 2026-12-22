@@ -121,6 +121,12 @@ footer p { margin: 14px var(--m) 0 var(--axis); max-width: 34em; font: 400 1rem/
 .others { grid-column: 2; margin-top: 2em; font: 400 1.0625rem/1.4 var(--sans); }
 .others a { display: inline-block; padding: 8px 0; margin-right: 24px; }
 
+/* Closing sentences. The upper edge is a city wall. */
+.last { position: relative; margin-top: clamp(112px, 13.2vw, 210px); padding: clamp(56px, 8vw, 128px) var(--m); background: var(--g); color: var(--l); font: 500 clamp(2.25rem, 6.1vw, 7.5rem)/1.06 var(--sans); letter-spacing: -.035em; }
+.last::before { content: ""; position: absolute; left: 0; right: 0; bottom: calc(100% - 1px); height: 3.4vw; background: repeating-linear-gradient(90deg, var(--g) 0 calc(100% / 13), transparent 0 calc(200% / 13)); }
+.last p { text-wrap: balance; }
+.last p + p { margin-top: .5em; color: var(--d); }
+
 /* Thanks */
 @media (min-width: 900px) {
   .middle { padding-left: var(--m); text-align: center; }
@@ -187,6 +193,7 @@ footer p { margin: 14px var(--m) 0 var(--axis); max-width: 34em; font: 400 1rem/
 }
 @media print {
   :root { --paper: #fff; --ink: #000; }
-  .langs, .others, .home, .plate, .skip { display: none; }
+  .langs, .others, .home, .plate, .skip, .last::before { display: none; }
+  .last, .last p + p { background: none; color: #000; font-size: 1.5rem; }
   .prose a::after { content: " (" attr(href) ")"; }
 }

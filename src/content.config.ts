@@ -19,8 +19,9 @@ export const collections = {
       opened: day,
       closed: day.optional(),
       summary: z.string().max(160).optional(),
-      art: z.enum(['dil', 'sir', 'welat', 'kevan', 'hawar', 'bir', 'uzun', 'nar']).optional(),
+      art: z.enum(['dil', 'sir', 'welat', 'kevan', 'hawar', 'bir', 'uzun', 'nar', 'selah']).optional(),
       notes: z.array(z.object({ term: z.string(), lang: z.string(), text: z.string() })).default([]),
+      last: z.array(z.string()).optional(), // closing sentences, set large on a ground of their own
       rights: z.enum(['pending']).optional(), // someone else's text that may not be published yet
       draft: z.boolean().default(false),
     }).refine((e) => !e.closed || e.closed.slice(0, e.opened.length) >= e.opened.slice(0, e.closed.length), 'closed is earlier than opened'),

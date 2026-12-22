@@ -17,6 +17,7 @@ npm run build     # release build; stops until scripts/launch-check.mjs passes
 | `opened`, `closed` | `YYYY-MM` or `YYYY-MM-DD`; no `closed` means it is still open |
 | `summary` | up to 160 characters |
 | `notes` | words explained beside the text |
+| `last` | closing sentences, set large at the end of the page |
 | `art` | `dil` or `sir`: a drawing from `src/art/plates.js` |
 | `titleLang` | language of the title, when it differs from the text |
 | `rights` | `pending` when someone else's text may not be published yet |
