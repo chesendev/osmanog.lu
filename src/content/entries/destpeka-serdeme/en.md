@@ -2,6 +2,7 @@
 title: The beginning of the AI age
 summary: Questions to come back to in 2030.
 opened: 2026-12-22
+art: serdem
 ---
 
 The last days of 2026. Everyone is talking about AI, and nobody knows where we are going.

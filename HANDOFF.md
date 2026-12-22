@@ -12,6 +12,7 @@
 - **Saladin (`/tr/selahaddin/`):** Turkish only; the owner approved text and drawing on 2026-12-22. Helmet and dome, shoulders and walls, and the î as the sword. The last two sentences are set large with the `last` field.
 - **Added 2026-12-22, approved by the owner:** Mehdi, Dut ağacı, Leyla Qasim, Delalê and Li Qamişlo in Turkish, each with a drawing; additions to Mehmed Uzun and Gavur Mahallesi (with the signed page); the footer note in Turkish says `ana dilimde`. The owner added the verses on the two song pages himself and calls Delalê an anonymous folk song.
 - **Three languages:** the Kurmancî and English versions of the 2026-12-22 pages were written by Claude at the owner's request. The verses on the two song pages are only in the Turkish version. The home page list follows a story, set in `src/lib/order.ts`.
+- **Drawings for the last six texts (2026-12-22, approved by the owner):** Qeyda demekê, Gulî baxê iremî, Gulfiroş, Bilbil, Els Segadors and Destpêka serdemê. No text was changed. Computer Science has neither text nor drawing.
 - **Not checked:** Safari, Firefox, a screen reader, a real phone.
 - **How to work:** branch from `main`, run `npm run check` and `npm run build`, open a PR. Anything merged into `main` goes live.
 - **Next:** see `ROADMAP.md`. Remove `previews/` when the owner agrees.

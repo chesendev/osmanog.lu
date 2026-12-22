@@ -3,6 +3,7 @@ title: A record of a time
 summary: So that years from now I can come back and see who I was.
 opened: 2026-12-22
 closed: 2026-12-22
+art: qeyd
 ---
 
 I am 20, in my first year of university. My head is crowded: what work I will do, where I will live, where I belong. I feel closer than ever to Kurdish and to the place I come from.

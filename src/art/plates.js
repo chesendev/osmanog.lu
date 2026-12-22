@@ -182,3 +182,62 @@ export const dilber = () => {
     + [...Array(7)].map((_, i) => dot(500 + (i - 3) * 62, 1088 - ((i - 3) ** 2) * 9, 17, mark)).join('') + `</g><path fill="none" stroke="var(--g)" stroke-width="5" d="M${x} ${y}h500v625h-500z"/></g>`;
   return plate('', quarter(1, [PINK, K, P, K], 0, 0, -16, -16) + quarter(2, [GREEN, K, PINK, K], 500, 0, 16, 10) + quarter(3, [K, B, PINK, B], 0, 625, -16, 6) + quarter(4, [PINK, B, P, B], 500, 625, 16, 32));
 };
+
+/** Qeyda demekê: twenty heights marked on a door frame, one for each year. The last line is still there; nobody stands under it. */
+export const qeyd = () => {
+  const floor = 1090, marks = Array.from({ length: 20 }, (_, i) => f(floor - 195 - i * 47 + i * (i - 1) * 0.72));
+  return plate('', path(K, `M230 90H860V${floor}H1000V${floor + 14}H0V${floor}H230Z`) + path(PINK, `M400 190H770V${floor}L980 1250H480L400 ${floor}Z`)
+    + `<path fill="none" stroke="${P}" stroke-width="8" d="${marks.slice(0, -1).map((y, i) => `M400 ${y}H${i % 5 === 4 ? 290 : 330}`).join('')}"/>`
+    + path(D, `M260 ${marks[19] - 11}H650V${marks[19] + 11}H260Z`));
+};
+
+/** Gulî baxê iremî: the rose is the lamp of the night. The night turns around it in circles, and the point stands in the middle. */
+export const cizir = () => {
+  const cx = 500, cy = 470, petals = Array.from({ length: 19 }, (_, i) => { const a = i * 2.39996, r = 178 * (1 - i / 18); return `<circle cx="${f(cx + Math.cos(a) * r)}" cy="${f(cy + Math.sin(a) * r)}" r="${f(118 - i * 4)}"/>`; }).join('');
+  let night = '';
+  for (let k = 0; k < 6; k++) { const r = 365 + k * 72, n = 30 + k * 6; for (let i = 0; i < n; i++) { const a = (i + (k % 2) / 2) * 2 * Math.PI / n - Math.PI / 2, x = cx + Math.cos(a) * r, y = cy + Math.sin(a) * r; if (x > 12 && x < 988 && y > 12 && y < 985 && (y < 715 || Math.abs(x - 500) > 190)) night += dot(x, y, 15 - k * 2.2, L); } }
+  return plate('', night + path(K, 'M0 1120C250 1010 380 1000 500 1000S780 1020 1000 1130V1250H0Z')
+    + path('var(--g)', 'M440 700H560V1000H440Z') + path(L, 'M488 690H512V1030H488Z')
+    + path(L, 'M500 930C420 930 350 880 330 790C430 790 495 840 500 930ZM500 880C575 875 640 830 660 745C565 750 505 795 500 880Z')
+    + `<g fill="${D}" stroke="var(--g)" stroke-width="9">${petals}</g>` + dot(cx, cy, 30, L));
+};
+
+/** Gulfiroş: at the market one rose outweighs a heart full of wounds. */
+export const gulfiros = () => {
+  const [ax, ay, bx, by] = [215, 372, 785, 208], drop = 640;
+  const pan = (x, y) => path(K, `M${x - 165} ${y}H${x + 165}A165 129 0 0 1 ${x - 165} ${y}Z`) + `<path fill="none" stroke="${K}" stroke-width="8" d="M${x - 155} ${y}L${x} ${y - drop}L${x + 155} ${y}"/>`;
+  return plate('', path(K, 'M487 0H513V290H487Z') + `<path stroke="${K}" stroke-width="30" d="M${ax - 35} ${ay + 10}L${bx + 35} ${by - 10}"/>` + dot(500, 290, 40, K) + dot(500, 290, 13, P) + pan(ax, ay + drop) + pan(bx, by + drop)
+    + `<g transform="translate(${ax} ${ay + drop})"><path fill="none" stroke="${GREEN}" stroke-width="18" d="M0 0V-190"/>${path(GREEN, 'M0 -20C60 -20 105 -50 115 -115C45 -115 5 -80 0 -20ZM0 -50C-50 -52 -85 -80 -92 -135C-35 -133 -3 -102 0 -50Z')}`
+    + `<g fill="${PINK}" stroke="${K}" stroke-width="8" stroke-linejoin="round"><path d="M-78 -300C-95 -400 -40 -425 0 -395C40 -425 95 -400 78 -300Z"/><path d="M-50 -200V-290C-58 -375 58 -375 50 -290V-200Z"/><path d="M-112 -335C-125 -215 -75 -160 0 -160C52 -205 25 -290 -112 -335Z"/><path d="M112 -335C125 -215 75 -160 0 -160C-22 -225 15 -300 112 -335Z"/></g></g>`
+    + `<g transform="translate(${bx} ${by + drop})">${path(D, 'M0 -8C-80 -70 -125 -120 -125 -180C-125 -260 -35 -275 0 -205C35 -275 125 -260 125 -180C125 -120 80 -70 0 -8Z')}<path stroke="${P}" stroke-width="11" d="M-78 -205L-38 -165M-46 -128L-6 -88M22 -188L62 -148M34 -112L58 -88"/></g>`);
+};
+
+/** Bilbil: the bird is free, on top of the cage. The one inside it is ez, I. */
+export const bilbil = () => {
+  const s = 390, y = 1035, letter = (c, x) => glyph(G[c].d, x - W(c, s) / 2, y, s, D);
+  const cage = 'M210 1120V760A290 290 0 0 1 790 760V1120Z', bars = [-220, -110, 0, 110, 220].map((a) => `M${500 + a} 1120V${f(760 - Math.sqrt(290 ** 2 - a ** 2))}`).join('');
+  return plate('ez', path(K, cage) + letter('e', 390) + letter('z', 610)
+    + `<path fill="none" stroke="${K}" stroke-width="26" d="${bars}"/><path fill="none" stroke="${L}" stroke-width="11" d="${bars}"/><path fill="none" stroke="${L}" stroke-width="24" d="${cage}M210 760H790"/>` + path(L, 'M160 1108H840V1150H160Z')
+    + path(L, 'M330 330L120 215L165 185L375 262C420 190 500 175 555 150C590 95 665 90 700 135L800 70L728 165L815 170L722 205C715 330 640 425 520 425C430 425 370 390 330 330Z')
+    + path(K, 'M400 300C470 260 560 270 600 300C560 370 470 380 400 300Z') + dot(655, 160, 13, K) + `<path stroke="${L}" stroke-width="12" d="M490 415V475M545 415V475"/>`);
+};
+
+/** Els Segadors: ears of wheat on stalks of chain, and one sickle for both. */
+export const segadors = () => {
+  const grain = (q, y) => path(K, `M${q * 5} ${y}C${q * 8} ${y - 38} ${q * 30} ${y - 60} ${q * 60} ${y - 68}C${q * 62} ${y - 28} ${q * 42} ${y - 2} ${q * 5} ${y}Z`);
+  const ear = path(K, 'M0 -190C26 -165 26 -130 0 -108C-26 -130 -26 -165 0 -190Z') + [-40, 12, 64, 116].map((y) => grain(-1, y) + grain(1, y)).join('');
+  // A link seen from the front, then one seen from the side, and so on.
+  const chain = (n) => Array.from({ length: n }, (_, i) => (i % 2 ? path(K, `M-8 ${120 + i * 62}H8V${212 + i * 62}H-8Z`) : `<rect x="-26" y="${120 + i * 62}" width="52" height="92" rx="26" fill="none" stroke="${K}" stroke-width="15"/>`)).join('');
+  const stalk = (x, y, n, t = 0) => `<g transform="translate(${x} ${y}) rotate(${t})">${ear}${chain(n)}</g>`, stub = (x, y, n) => `<g transform="translate(${x} ${y - 120})">${chain(n)}</g>`;
+  return plate('', stalk(120, 330, 15) + stalk(285, 260, 15) + stalk(450, 350, 15) + stub(620, 1040, 4) + stub(790, 1040, 4) + stalk(640, 320, 5, 8) + stalk(850, 290, 3, 28)
+    + path(D, 'M385 790C450 1010 720 1070 860 890C915 815 925 760 922 700H880C880 760 850 820 800 855C680 940 480 920 385 790Z') + path(K, 'M872 480H930V712H872Z'));
+};
+
+/** Destpêka serdemê: a car that drives itself, seen from the back seat. The road ends before the horizon does. */
+export const serdem = () => {
+  const glass = 'M150 110C115 330 90 610 80 880C350 815 650 815 920 880C910 610 885 330 850 110C620 78 380 78 150 110Z';
+  return plate('', `<clipPath id="glass"><path d="${glass}"/></clipPath><g clip-path="url(#glass)">${path(D, 'M0 0H1000V540H0Z') + path(L, 'M330 540A200 200 0 0 1 730 540Z') + path(K, 'M0 540H1000V1000H0Z')}`
+    + `${path(L, 'M330 900C420 800 640 770 640 700C640 660 590 640 550 625H602C660 640 745 665 745 715C745 780 700 830 720 900Z')}<path fill="none" stroke="var(--g)" stroke-width="9" stroke-dasharray="34 24" d="M530 880C570 800 690 770 692 708C692 670 630 645 590 628"/></g>`
+    + `<g transform="translate(300 900) rotate(18)" fill="none" stroke="${L}"><circle r="185" stroke-width="28"/><path stroke-width="24" d="M-175 0H175M0 0V175"/></g>` + dot(300, 900, 46, L)
+    + path(K, 'M215 1000H385Q415 1000 415 1030V1090Q415 1120 385 1120H355V1165H440Q500 1165 510 1250H90Q100 1165 160 1165H245V1120H215Q185 1120 185 1090V1030Q185 1000 215 1000ZM261 1120V1165H339V1120Z').replace('<path', '<path fill-rule="evenodd"'));
+};

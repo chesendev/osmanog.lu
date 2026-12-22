@@ -3,7 +3,7 @@ import { render } from 'astro:content';
 import Page from '../layouts/Page.astro';
 import Mark from './Mark.astro';
 import Address from './Address.astro';
-import { bir, delalim, dil, dilber, dut, hawar, kevan, leyla, mehdi, nar, selah, sir, uzun, welat } from '../art/plates.js';
+import { bilbil, bir, cizir, delalim, dil, dilber, dut, gulfiros, hawar, kevan, leyla, mehdi, nar, qeyd, segadors, selah, serdem, sir, uzun, welat } from '../art/plates.js';
 import { hasPage, href, months, type Entry } from '../lib/entries';
 import { hats, home, langs, t, type Lang } from '../lib/i18n';
 interface Props { entry: Entry; lang: Lang }
@@ -26,6 +26,12 @@ const plates: Record<string, { ground: string; svg: string; lang?: string }> = {
   leyla: { ground: 'blue', svg: leyla(), lang: 'ku' },
   delalim: { ground: 'green', svg: delalim() },
   dilber: { ground: 'paper', svg: dilber() },
+  qeyd: { ground: 'paper', svg: qeyd() },
+  cizir: { ground: 'blue', svg: cizir() },
+  gulfiros: { ground: 'paper', svg: gulfiros() },
+  bilbil: { ground: 'green', svg: bilbil(), lang: 'ku' },
+  segadors: { ground: 'pink', svg: segadors() },
+  serdem: { ground: 'blue', svg: serdem() },
 };
 const hero = d.art ? plates[d.art] : undefined;
 const label = d.closed ? s.done : s.open;
