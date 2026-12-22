@@ -18,6 +18,8 @@ last:
 
 Tikrit, 1137 – Şam, 1193.
 
+<span lang="ku">Rewadî</span> Kürtlerinden Eyyub’un oğluydu. Ailesinin Tikrit’ten sürüldüğü gece doğdu.
+
 1187 yılının ekim ayında Selahaddin Eyyubi, kutsal Kudüs’ü Haçlılardan geri aldı.
 
 Temmuzda Hattin’de Haçlı ordusunu yenmişti. 20 Eylül’de Kudüs’ün önüne geldi, 2 Ekim’de şehre girdi. Kudüs 88 yıldır Haçlıların elindeydi.
@@ -31,7 +33,3 @@ Düşmanı bile ona saygı duydu. Selahaddin, Aslan Yürekli Richard hastalandı
 1193’ün mart ayında Şam’da vefat etti. Hazinesinden kırk yedi dirhem ve tek bir altın çıktı. Mezarı Emevi Camii’nin yanında.
 
 Üzerinden sekiz asırdan fazla zaman geçti. Bugün hâlâ İslam dünyasının hemen her köşesinde büyük bir saygıyla anılıyor.
-
-Kürt olmasıysa çoğu zaman anlatılan hikâyenin küçük bir ayrıntısı.
-
-Babasının adı Eyyub’du. Ailesinin Tikrit’ten sürüldüğü gece doğdu. <span lang="ku">Rewadî</span> Kürtlerindendi.
