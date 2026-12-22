@@ -11,4 +11,6 @@ closed: 2026-12-22
 
 Bu siteyi onlar kaybolmasın diye kurdum. Yıllar sonra dönüp o gün kim olduğumu görebileyim diye.
 
+Tıpkı kaybettiğim içimdekini yıllardır aradığım gibi.
+
 İzmir, 22 Aralık 2026
