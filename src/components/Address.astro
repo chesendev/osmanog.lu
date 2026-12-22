@@ -1,4 +1,5 @@
 ---
+import Breve from './Breve.astro';
 interface Props { href: string }
 ---
-<a class="home" href={Astro.props.href}><span>osmanog</span><svg class="up" viewBox="0 0 18 9" aria-hidden="true"><path d="M1.6 .3A7.4 5.8 0 0 0 16.4 .3" fill="none" stroke="currentColor" stroke-width="4" /></svg><span class="dot">.</span><span class="lu">lu</span></a>
+<a class="home" href={Astro.props.href}><span>osmanog</span><Breve /><span class="dot">.</span><span class="lu">lu</span></a>
