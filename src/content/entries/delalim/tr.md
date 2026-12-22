@@ -9,6 +9,8 @@ last:
   - Kurdistan.
 ---
 
-Bu şarkı bizlere yıllarca Türkçe ezberletildi. Sevdaların boşuna olduğunu söylüyordu.
+Anonim bir Kürt halk şarkısı, <span lang="ku">gelêrî</span>.
 
-Oysa ezgisi <span lang="ku">Şivan Perwer</span>’in. 1970’lerin sonunda <span lang="ku">Gulistan Perwer</span> Kürtçe söyledi.
+Bizlere yıllarca Türkçe ezberletildi. Sevdaların boşuna olduğunu söylüyordu, Kürdistan’dan bahsederek.
+
+O melodi her Kürdün diline, o sevdanın boş olduğu sözüyle kazınmaya çalışıldı.
