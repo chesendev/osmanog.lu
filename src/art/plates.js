@@ -212,14 +212,17 @@ export const gulfiros = () => {
     + `<g transform="translate(${bx} ${by + drop})">${path(D, 'M0 -8C-80 -70 -125 -120 -125 -180C-125 -260 -35 -275 0 -205C35 -275 125 -260 125 -180C125 -120 80 -70 0 -8Z')}<path stroke="${P}" stroke-width="11" d="M-78 -205L-38 -165M-46 -128L-6 -88M22 -188L62 -148M34 -112L58 -88"/></g>`);
 };
 
-/** Bilbil: the bird is free, on top of the cage. The one inside it is ez, I. */
+/** Bilbil: the night seen from inside a cell. The bars cross the moon and the branch, but not the bird. */
 export const bilbil = () => {
-  const s = 390, y = 1035, letter = (c, x) => glyph(G[c].d, x - W(c, s) / 2, y, s, D);
-  const cage = 'M210 1120V760A290 290 0 0 1 790 760V1120Z', bars = [-220, -110, 0, 110, 220].map((a) => `M${500 + a} 1120V${f(760 - Math.sqrt(290 ** 2 - a ** 2))}`).join('');
-  return plate('ez', path(K, cage) + letter('e', 390) + letter('z', 610)
-    + `<path fill="none" stroke="${K}" stroke-width="26" d="${bars}"/><path fill="none" stroke="${L}" stroke-width="11" d="${bars}"/><path fill="none" stroke="${L}" stroke-width="24" d="${cage}M210 760H790"/>` + path(L, 'M160 1108H840V1150H160Z')
-    + path(L, 'M330 330L120 215L165 185L375 262C420 190 500 175 555 150C590 95 665 90 700 135L800 70L728 165L815 170L722 205C715 330 640 425 520 425C430 425 370 390 330 330Z')
-    + path(K, 'M400 300C470 260 560 270 600 300C560 370 470 380 400 300Z') + dot(655, 160, 13, K) + `<path stroke="${L}" stroke-width="12" d="M490 415V475M545 415V475"/>`);
+  const leaf = (x, y, t, k = 1) => `<path fill="${L}" transform="translate(${x} ${y}) rotate(${t}) scale(${k})" d="M0 0C-48 -38 -46 -104 0 -150C46 -104 48 -38 0 0Z"/>`;
+  return plate('', dot(655, 400, 315, L)
+    + path(L, 'M0 1052C240 1010 430 1000 640 950C780 916 890 870 1000 800V838C890 908 790 952 650 986C440 1036 240 1046 0 1092Z')
+    + leaf(120, 1040, -28) + leaf(385, 1015, 158) + leaf(640, 965, 150, 0.9) + leaf(800, 905, 28) + leaf(905, 868, 165, 0.85)
+    + path(K, [90, 295, 500, 705, 910].map((x) => `M${x - 25} 0H${x + 25}V1250H${x - 25}Z`).join(''))
+    + `<g transform="translate(25 215)"><path fill="none" stroke="${D}" stroke-width="17" d="M470 690L492 800M548 678L574 782"/>`
+    + path(D, 'M700 262L806 180L724 298L818 302L714 352C748 450 722 590 612 665C542 712 452 716 392 702L196 872L140 806L330 610C380 480 480 440 540 370C545 290 590 238 650 238C672 238 690 246 700 262Z')
+    + path('var(--g)', 'M636 442C530 440 432 520 338 668C488 676 640 610 636 442Z')
+    + `<path fill="none" stroke="${D}" stroke-width="11" d="M584 506C548 578 486 626 404 648"/>` + dot(654, 300, 14, K) + '</g>');
 };
 
 /** Els Segadors: ears of wheat on stalks of chain, and one sickle for both. */
