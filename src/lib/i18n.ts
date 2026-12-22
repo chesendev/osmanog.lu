@@ -27,7 +27,7 @@ export const t = {
     ],
     software: ['Yazılımlarım ', '’de. Bu site geri kalan her şey için.'],
     write: 'Bana yaz: ', open: 'açık', done: 'bitmiş', learning: 'öğreniyorum', language: 'Dil', today: 'bugün', thanks: 'teşekkürler', inspired: 'ilham için',
-    mark: 'Soyadımdaki ğ okunmaz; kendinden önceki o’yu uzatır. Kürtçede bu işi şapka yapar: ê, î, û.',
+    mark: 'Soyadımdaki ğ okunmaz; kendinden önceki o’yu uzatır. Ana dilimde bu işi şapka yapar: ê, î, û.',
     inLang: { ku: 'Kürtçe', tr: 'Türkçe', en: 'İngilizce' }, read: 'Türkçe oku',
     description: 'Mehdi Osmanoğlu İzmir’de bilgisayar bilimleri okuyor.', lost: 'Bu sayfa yok.', back: 'Ana sayfaya dön',
     dil: { alt: 'İki kez dil, bir kez dîl kelimesi', rows: [['Türkçe', 'lisan'], ['Kürtçe', 'yürek'], ['Kürtçe', 'tutsak']] }, sir: ['şîr, süt', 'şêr, aslan', 'şûr, kılıç'],

@@ -19,7 +19,7 @@ export const collections = {
       opened: day,
       closed: day.optional(),
       summary: z.string().max(160).optional(),
-      art: z.enum(['dil', 'sir', 'welat', 'kevan', 'hawar', 'bir', 'uzun', 'nar', 'selah']).optional(),
+      art: z.enum(['dil', 'sir', 'welat', 'kevan', 'hawar', 'bir', 'uzun', 'nar', 'selah', 'mehdi', 'dut', 'leyla', 'delalim', 'dilber']).optional(),
       notes: z.array(z.object({ term: z.string(), lang: z.string(), text: z.string() })).default([]),
       last: z.array(z.string()).optional(), // closing sentences, set large on a ground of their own
       rights: z.enum(['pending']).optional(), // someone else's text that may not be published yet

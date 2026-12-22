@@ -21,3 +21,7 @@ Yedi yaşına kadar Türkçe bilmiyordu. On yedi yaşına kadar Kürtçe okuyup 
 - <cite lang="ku">Hawara Dîcleyê</cite>, 2001–2003 (Dicle’nin Sesi): dengbêj Biro’nun ağzından.
 
 Denemelerinden: <cite>Nar Çiçekleri</cite>, 1996. Orada [Gavur Mahallesi](/tr/gavur-mahallesi/)’ne döner.
+
+Hayatını okurken kendime oldukça yakın bulduğum bir ayrıntıyla karşılaştım. Ana dili Kürtçe, ama okulu Türkçe okumuş. Zamanla Türkçe düşünmeye de başlamış. Kendi dilinde yazabilmek için yıllar sonra o dilde okumayı ve yazmayı yeniden öğrenmesi gerekmiş.
+
+Benim gibi.
