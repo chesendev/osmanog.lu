@@ -8,12 +8,12 @@ last:
   - Kurdistan.
 ---
 
-<blockquote lang="ku"><p>Qurbana wê fikrê bim<br>Kurdistan eşq di dil de lê<br>Kurdistan evîn di dil de<br>Delalê, delalê, delalê</p></blockquote>
+<blockquote lang="ku"><p>Heyrana wê fikrê bim lo<br>Qurbana wê fikrê bim<br>Kurdistan eşq di dil de lê<br>Kurdistan <strong>evîn</strong> di dil de<br>Delalê, delalê, delalê</p></blockquote>
 
 Straneke gelêrî ya kurdan. Bi salan tirkiya wê bi me dan jiberkirin:
 
-<blockquote lang="tr"><p>Diyarbekir yoluna le Diyarbekir yoluna<br>Toydum düştüm toruna le toydum düştüm toruna<br>Bu sevdalar boşuna le bu sevdalar boşuna</p></blockquote>
+<blockquote lang="tr"><p>Diyarbekir yoluna le Diyarbekir yoluna<br>Toydum düştüm toruna le toydum düştüm toruna<br>Bu <strong>sevdalar</strong> boşuna le bu <strong>sevdalar</strong> boşuna</p></blockquote>
 
-<p class="said">“Li riya Diyarbekirê lê li riya Diyarbekirê<br>Xam bûm ketim torê lê xam bûm ketim torê<br>Ev evîn vala ne lê ev evîn vala ne”</p>
+<p class="said">“Li riya Diyarbekirê lê li riya Diyarbekirê<br>Xam bûm ketim torê lê xam bûm ketim torê<br>Ev <strong>evîn</strong> vala ne lê ev <strong>evîn</strong> vala ne”</p>
 
-Awaz heman awaz e, lê di van gotinan de evîn vala ye.
+Awaz heman awaz e, lê di van gotinan de <strong>evîn</strong> vala ye.
