@@ -8,7 +8,7 @@ last:
   - Kurdistan.
 ---
 
-<blockquote lang="ku"><p>Heyrana wê fikrê bim lo<br>Qurbana wê fikrê bim<br>Kurdistan eşq di dil de lê<br>Kurdistan <strong>evîn</strong> di dil de<br>Delalê, delalê, delalê</p></blockquote>
+<blockquote lang="ku"><p>Heyrana wê fikrê bim lo<br>Qurbana wê fikrê bim<br>Kurdistan eşq di dil da<br>Kurdistan <strong>evîn</strong> di dil da<br>Delalê, delalê, delalê, delalê, delalê</p></blockquote>
 
 Straneke gelêrî ya kurdan. Bi salan tirkiya wê bi me dan jiberkirin:
 
