@@ -12,9 +12,9 @@ last:
   - Kurdistan.
 ---
 
-<blockquote lang="ku"><p>Qurbana wê fikrê bim<br>Kurdistan eşq di dil de lê<br>Kurdistan nedîm di dil de<br>Delalê, delalê, delalê</p></blockquote>
+<blockquote lang="ku"><p>Qurbana wê fikrê bim<br>Kurdistan eşq di dil de lê<br>Kurdistan evîn di dil de<br>Delalê, delalê, delalê</p></blockquote>
 
-<p class="said">“Kurban olayım o düşünceye ki<br>Kürdistan aşkı gönülde<br>Kürdistan can yoldaşı gönülde<br>Güzelim, güzelim, güzelim”</p>
+<p class="said">“Kurban olayım o düşünceye ki<br>Kürdistan aşkı gönülde<br>Kürdistan sevdası gönülde<br>Güzelim, güzelim, güzelim”</p>
 
 Bu, anonim bir Kürt halk şarkısı. Ama bize yıllarca Türkçesi ezberletildi ve o sözlerde sevdaların boşuna olduğu söyleniyordu:
 

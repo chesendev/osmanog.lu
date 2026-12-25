@@ -12,9 +12,9 @@ last:
   - Kurdistan.
 ---
 
-<blockquote lang="ku"><p>Qurbana wê fikrê bim<br>Kurdistan eşq di dil de lê<br>Kurdistan nedîm di dil de<br>Delalê, delalê, delalê</p></blockquote>
+<blockquote lang="ku"><p>Qurbana wê fikrê bim<br>Kurdistan eşq di dil de lê<br>Kurdistan evîn di dil de<br>Delalê, delalê, delalê</p></blockquote>
 
-<p class="said">“May I be a sacrifice to that thought<br>The love of Kurdistan is in the heart<br>Kurdistan is the heart’s companion<br>My beautiful, my beautiful, my beautiful”</p>
+<p class="said">“May I be a sacrifice to that thought<br>The love of Kurdistan is in the heart<br>Kurdistan is the love in the heart<br>My beautiful, my beautiful, my beautiful”</p>
 
 An anonymous Kurdish folk song.
 
