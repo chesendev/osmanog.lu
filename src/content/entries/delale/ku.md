@@ -8,14 +8,12 @@ last:
   - Kurdistan.
 ---
 
-<blockquote lang="ku"><p>Qurbana wê fikrê bim<br>Kurdistan eşq di dil de lê<br>Kurdistan nedîm di dil de<br>Delalê, delalê, delalê</p></blockquote>
+<blockquote lang="ku"><p>Qurbana wê fikrê bim<br>Kurdistan eşq di dil de lê<br>Kurdistan evîn di dil de<br>Delalê, delalê, delalê</p></blockquote>
 
-Straneke gelêrî ya kurdan.
-
-Bi salan ew bi tirkî bi me dan jiberkirin. Digot ku evîn vala ne, dema ku behsa Kurdistanê dikir:
+Straneke gelêrî ya kurdan. Bi salan tirkiya wê bi me dan jiberkirin:
 
 <blockquote lang="tr"><p>Diyarbekir yoluna le Diyarbekir yoluna<br>Toydum düştüm toruna le toydum düştüm toruna<br>Bu sevdalar boşuna le bu sevdalar boşuna</p></blockquote>
 
 <p class="said">“Li riya Diyarbekirê lê li riya Diyarbekirê<br>Xam bûm ketim torê lê xam bûm ketim torê<br>Ev evîn vala ne lê ev evîn vala ne”</p>
 
-Xwestin wê awazê, bi gotina ku ew evîn vala ye, li ser zimanê her kurdî bikolin.
+Awaz heman awaz e, lê di van gotinan de evîn vala ye.
