@@ -6,7 +6,7 @@ export const chapters = [
   ['qeyda-demeke', 'mehdi'],
   ['hawar', 'bira-qedere', 'mehmed-uzun', 'dut-agaci', 'gavur-mahallesi'],
   ['dil-u-dil', 'sir-ser-sur', 'xal-u-kevan'],
-  ['gulbaxe-ireme', 'gulfiros', 'bilbil', 'li-qamislo', 'delale'],
+  ['gulbaxe-ireme', 'gulfiros', 'bilbil', 'bade-nobehari', 'li-qamislo', 'delale'],
   ['selahaddin', 'leyla-qasim', 'els-segadors', 'be-welat'],
   ['destpeka-serdeme'],
 ];
