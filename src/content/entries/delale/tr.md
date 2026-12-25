@@ -7,6 +7,8 @@ art: delalim
 notes:
   - { term: delal, lang: ku, text: 'güzel, sevgili' }
   - { term: gelêrî, lang: ku, text: 'halka ait, anonim' }
+  - { term: toy, lang: tr, text: 'acemi' }
+  - { term: tor, lang: tr, text: 'ağ' }
 last:
   - 'Kürtçesinde o sevdanın bir adı var:'
   - Kurdistan.

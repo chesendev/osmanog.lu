@@ -14,6 +14,6 @@ Straneke gelêrî ya kurdan. Bi salan tirkiya wê bi me dan jiberkirin:
 
 <blockquote lang="tr"><p>Diyarbekir yoluna le Diyarbekir yoluna<br>Toydum düştüm toruna le toydum düştüm toruna<br>Bu <strong>sevdalar</strong> boşuna le bu <strong>sevdalar</strong> boşuna</p></blockquote>
 
-<p class="said">“Li riya Diyarbekirê lê li riya Diyarbekirê<br>Xam bûm ketim torê lê xam bûm ketim torê<br>Ev <strong>evîn</strong> vala ne lê ev <strong>evîn</strong> vala ne”</p>
+<p class="said">“Li riya Diyarbekirê lê li riya Diyarbekirê<br>Xam bûm ketim tora te lê xam bûm ketim tora te<br>Ev <strong>evîn</strong> vala ne lê ev <strong>evîn</strong> vala ne”</p>
 
 Awaz heman awaz e, lê di van gotinan de <strong>evîn</strong> vala ye.
