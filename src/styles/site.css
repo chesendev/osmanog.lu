@@ -2,6 +2,7 @@
 @font-face { font-family: Schibsted; font-weight: 400 900; font-display: swap; src: url(/fonts/schibsted-ext.woff2) format("woff2"); unicode-range: U+11E-130, U+15E-15F; }
 @font-face { font-family: Literata; font-display: swap; src: url(/fonts/literata.woff2) format("woff2"); unicode-range: U+0-11D, U+131, U+2000-206F; }
 @font-face { font-family: Literata; font-display: swap; src: url(/fonts/literata-ext.woff2) format("woff2"); unicode-range: U+11E-130, U+15E-15F; }
+@font-face { font-family: Naskh; font-display: swap; src: url(/fonts/naskh.woff2) format("woff2"); unicode-range: U+60C-6CC, U+200C; }
 
 /* --axis is the left edge of the ğ in the name: 6.676em is the width of "Mehdi Osmano" in Schibsted Grotesk 500 at -0.035em. */
 :root {
@@ -136,6 +137,8 @@ footer .name :is(.dot, .lu, .up) { transition-duration: .42s, .16s; }
 .poem p { grid-column: 2; margin: 0 0 1.12em; font-size: 1.25em; line-height: 1.4; }
 .poem .tr { display: none; grid-column: 1; width: 23em; max-width: calc(100% - var(--m)); justify-self: end; margin-bottom: 1.4em; font-size: 1em; line-height: 1.75; color: var(--soft); }
 .poem:has(:checked) .tr { display: block; }
+.poem [lang="fa"] { font-family: Naskh, "Noto Naskh Arabic", "Geeza Pro", Tahoma, serif; width: 16.5em; max-width: 100%; line-height: 1.6; }
+.poem [lang="fa"] + .tr { line-height: 2; }
 .poem .by { margin: .6em 0 0; font-size: 1em; }
 .switch { grid-column: 2; justify-self: start; display: flex; align-items: center; gap: 12px; margin-bottom: 1.6em; padding: 8px 0; font: 400 1.0625rem/1.2 var(--sans); cursor: pointer; }
 .switch input { appearance: none; width: 44px; height: 24px; border: 2px solid var(--ink); border-radius: 12px; cursor: pointer; }
@@ -206,6 +209,8 @@ footer .name :is(.dot, .lu, .up) { transition-duration: .42s, .16s; }
   .notes { padding: 0 0 28px; justify-content: start; }
   .poem { display: block; }
   .poem p { font-size: 1.0625em; }
+  .poem [lang="fa"] { width: auto; }
+  .poem [lang="fa"] + .tr { line-height: 1.5; }
   .poem .tr { width: auto; max-width: none; justify-self: stretch; margin: -.7em 0 1.7em; font-size: .9375em; line-height: 1.5; }
   .prose blockquote:has(> p:only-child) { padding-left: 1.25em; }
   .prose .said { padding-left: 1.6em; }

@@ -244,3 +244,14 @@ export const serdem = () => {
     + `<g transform="translate(300 900) rotate(18)" fill="none" stroke="${L}"><circle r="185" stroke-width="28"/><path stroke-width="24" d="M-175 0H175M0 0V175"/></g>` + dot(300, 900, 46, L)
     + path(K, 'M215 1000H385Q415 1000 415 1030V1090Q415 1120 385 1120H355V1165H440Q500 1165 510 1250H90Q100 1165 160 1165H245V1120H215Q185 1120 185 1090V1030Q185 1000 215 1000ZM261 1120V1165H339V1120Z').replace('<path', '<path fill-rule="evenodd"'));
 };
+
+/** Ey bayê biharê: the wind bends every thorn in the garden. The one rose among them stands. */
+export const bostan = () => {
+  const thorn = (x, y, h, c) => path(c, `M${f(x - h * 0.075)} ${y}C${f(x - h * 0.05)} ${f(y - h * 0.5)} ${f(x + h * 0.1)} ${f(y - h * 0.85)} ${f(x + h * 0.42)} ${f(y - h)}C${f(x + h * 0.2)} ${f(y - h * 0.75)} ${f(x + h * 0.09)} ${f(y - h * 0.4)} ${f(x + h * 0.075)} ${y}Z`);
+  const row = (y, h, n, shift, c) => Array.from({ length: n }, (_, i) => [shift + i * 1000 / (n - 1), y, h * (1 + 0.16 * Math.sin(i * 2.4 + y))]).filter(([x]) => x < 330 || x > 520).map((t) => thorn(...t, c)).join('');
+  const cx = 470, cy = 520, petals = Array.from({ length: 16 }, (_, i) => { const a = i * 2.39996, r = 112 * (1 - i / 15); return `<circle cx="${f(cx + Math.cos(a) * r)}" cy="${f(cy + Math.sin(a) * r)}" r="${f(78 - i * 3.2)}"/>`; }).join('');
+  const wind = [[150, 0, 760], [225, 250, 1000], [300, 0, 330]].map(([y, a, b]) => `M${a} ${y}Q${(a + b) / 2} ${y + 90} ${b} ${y}`).join('');
+  return plate('', `<path fill="none" stroke="${L}" stroke-width="12" d="${wind}"/>` + row(1250, 590, 9, -100, K) + path(L, `M${cx - 11} ${cy}H${cx + 11}V1250H${cx - 11}Z`)
+    + path(L, 'M470 905C400 905 340 860 325 780C415 780 465 825 470 905ZM470 830C540 825 590 785 605 715C520 720 472 755 470 830Z')
+    + `<g fill="${D}" stroke="var(--g)" stroke-width="8">${petals}</g>` + row(1250, 370, 8, -90, L));
+};

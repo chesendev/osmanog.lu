@@ -1,10 +1,10 @@
 ---
-import { render } from 'astro:content';
+import { getCollection, render } from 'astro:content';
 import Page from '../layouts/Page.astro';
 import Mark from './Mark.astro';
 import Address from './Address.astro';
 import Poem from './Poem.astro';
-import { bilbil, bir, cizir, delalim, dil, dilber, dut, gulfiros, hawar, kevan, leyla, mehdi, nar, qeyd, segadors, selah, serdem, sir, uzun, welat } from '../art/plates.js';
+import { bilbil, bir, bostan, cizir, delalim, dil, dilber, dut, gulfiros, hawar, kevan, leyla, mehdi, nar, qeyd, segadors, selah, serdem, sir, uzun, welat } from '../art/plates.js';
 import { hasPage, href, months, type Entry } from '../lib/entries';
 import { hats, home, langs, t, type Lang } from '../lib/i18n';
 interface Props { entry: Entry; lang: Lang }
@@ -32,9 +32,11 @@ const plates: Record<string, { ground: string; svg: string; lang?: string }> = {
   gulfiros: { ground: 'paper', svg: gulfiros() },
   bilbil: { ground: 'blue', svg: bilbil() },
   segadors: { ground: 'pink', svg: segadors() },
+  bostan: { ground: 'green', svg: bostan() },
   serdem: { ground: 'blue', svg: serdem() },
 };
 const hero = d.art ? plates[d.art] : undefined;
+const translated = (await getCollection('originals')).some((o) => o.id === `${entry.slug}/fa`); // every language has its own page, so the others are linked
 const label = d.closed ? s.done : s.open;
 ---
 <Page lang={lang} title={`${d.title} · Mehdi Osmanoğlu`} description={d.summary ?? d.title} versions={Object.fromEntries(written.map((l) => [l, href(entry.slug, l)]))}>
@@ -60,7 +62,7 @@ const label = d.closed ? s.done : s.open;
         {d.notes.length > 0 && <dl class="notes">{d.notes.map((n) => <Fragment><dt lang={n.lang}>{n.term}</dt><dd>{n.text}</dd></Fragment>)}</dl>}
         {d.poem && <Poem entry={entry} lang={lang} />}
         {!d.poem && v.body?.trim() && <div class="prose"><Content /></div>}
-        {!d.poem && written.length > 1 && <p class="others">{written.filter((l) => l !== lang).map((l) => <a lang={l} hreflang={l} href={href(entry.slug, l)}>{t[l].read}</a>)}</p>}
+        {(!d.poem || translated) && written.length > 1 && <p class="others">{written.filter((l) => l !== lang).map((l) => <a lang={l} hreflang={l} href={href(entry.slug, l)}>{t[l].read}</a>)}</p>}
       </div>
       {d.last && <div class:list={['last', `on-${hero?.ground ?? 'blue'}`, hero?.ground ?? 'blue', d.art === 'selah' && 'wall']}>{d.last.map((p) => <p>{p}</p>)}</div>}
     </article>
