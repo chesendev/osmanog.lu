@@ -1,5 +1,7 @@
 # Project Handoff
 
+- 2027-01-01 · A separate Turkish dedication follows the Roboskî source on all three pages. The final sentence about unsolved killings is distinct from the ten names.
+
 - 2027-01-01 · Kız Çocuğu uses the owner-supplied Turkish texts and door drawing from the approved preview. The poem has Kurmancî and English translations. The dedication, Uzun excerpt and Kışanak speech excerpt stay in Turkish throughout. The memorial follows bianet’s list for ages 18 and under, including 18. Other reports differ on ages.
 
 2026-12-22 · Claude Code · `osmanog.lu` is live, published from `main` by `.github/workflows/publish.yml`.

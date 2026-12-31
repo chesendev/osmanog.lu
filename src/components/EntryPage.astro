@@ -89,6 +89,10 @@ const label = d.closed ? s.done : s.open;
               <li>Özcan Uysal <span>(18)</span></li>
             </ul>
             <a href="https://bianet.org/haber/roboski-de-13-uncu-yil-anmasi-artik-yeter-adalet-istiyoruz-303146">Roboskî, 28 Aralık 2011 · bianet ↗</a>
+            <div class="in-memory">
+              <p>Berkin Elvan’ın, Enes Ata’nın, Enver Turan’ın, Uğur Kaymaz’ın, Mehmet Uytun’un, Canan Saldık’ın, Mehmet Nuri Tamçoban’ın, Ceylan Önkol’un, Oğuzcan Akyürek’in ve Diren Basan’ın anısına.</p>
+              <p>Ve faili meçhul cinayetlerde yaşamını yitiren nice çocuğun anısına.</p>
+            </div>
           </section>
         )}
         {(!d.poem || translated) && written.length > 1 && <p class="others">{written.filter((l) => l !== lang).map((l) => <a lang={l} hreflang={l} href={href(entry.slug, l)}>{t[l].read}</a>)}</p>}
