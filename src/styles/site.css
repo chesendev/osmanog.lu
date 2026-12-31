@@ -128,6 +128,11 @@ footer .name :is(.dot, .lu, .up) { transition-duration: .42s, .16s; }
 .notes dt { font-weight: 600; }
 .notes dd { color: var(--soft); }
 .prose { grid-column: 2; max-width: 30em; }
+.memorial { grid-column: 2; max-width: 30em; }
+.memorial h2 { font: 600 1.25em/1.3 var(--sans); }
+.memorial ul { list-style: none; columns: 12em 2; column-gap: 2em; margin: 1.2em 0; padding: 0; }
+.memorial li { break-inside: avoid; line-height: 1.9; }
+.memorial span, .memorial a { color: var(--soft); font: 400 1rem/1.5 var(--sans); }
 .dedication { margin: 0 0 3em; max-width: 23em; font-style: italic; text-wrap: balance; }
 .reading { margin: 0 0 clamp(64px, 8vw, 120px); }
 .reading figcaption { font: 400 1rem/1.6 var(--sans); color: var(--soft); }
