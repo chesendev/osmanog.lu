@@ -1,5 +1,7 @@
 # Project Handoff
 
+- 2027-01-01 · Kız Çocuğu uses the owner-supplied Turkish texts and door drawing from the approved preview. The poem has Kurmancî and English translations. The dedication, Uzun excerpt and Kışanak speech excerpt stay in Turkish throughout. The memorial follows bianet’s list for ages 18 and under, including 18. Other reports differ on ages.
+
 2026-12-22 · Claude Code · `osmanog.lu` is live, published from `main` by `.github/workflows/publish.yml`.
 
 - **Done:** The Kurdish-first site (ADR-003) was merged in #2 and published. HTTPS works for the domain and `www`. The text of all three languages is approved. The Pages source is GitHub Actions.
