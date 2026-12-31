@@ -1,6 +1,6 @@
 # osmanog.lu · working agreement
 
-Read only relevant files. Start with the working directory, Git root, branch, status and recent commits. Read HANDOFF.md first, then the current work and relevant decisions in AGENTS.md, CLAUDE.md, GEMINI.md, HANDOFF.md, DECISIONS.md, ROADMAP.md, README.md. Check applicable parent instructions, available skills and authorized PRs. Reconcile notes with the code. State gaps in access.
+Start with the branch, status and recent commits, then read `HANDOFF.md`. Open the others only when the task needs them: `DECISIONS.md` before changing design, languages or scope; `ROADMAP.md` when choosing what to do next; `README.md` for setup and commands. Reconcile notes with the code. State gaps in access.
 
 ## Brand strategy and scope
 - **Identity:** `osmanog.lu` is Mehdi Osmanoğlu's permanent personal and professional home (independent site; supersedes the older 301 redirect note in the `chesen.dev` brand guide). `chesen.dev` remains the developer brand.
