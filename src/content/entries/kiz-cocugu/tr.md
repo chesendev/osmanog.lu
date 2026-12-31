@@ -14,15 +14,15 @@ summary: Mehmed Uzun’un Nar Çiçekleri’nden bir paragraf ve Nâzım Hikmet�
 <p>Saçlarım tutuştu önce,<br>gözlerim yandı kavruldu.<br>Bir avuç kül oluverdim,<br>külüm havaya savruldu.</p>
 <p>Benim sizden kendim için<br>hiçbir şey istediğim yok.<br>Şeker bile yiyemez ki<br><strong>kâat gibi yanan çocuk.</strong></p>
 <p>Çalıyorum kapınızı,<br>teyze, amca, bir imza ver.<br><strong>Çocuklar öldürülmesin</strong><br><strong>şeker de yiyebilsinler.</strong></p>
-<p class="year">(1956)</p></blockquote>
-<figcaption><b>Nâzım Hikmet</b>, <cite>Kız Çocuğu</cite><br><a class="listen" href="https://www.youtube.com/watch?v=tYIWEseoplM">Zülfü Livaneli’den dinle ↗</a></figcaption></figure>
+</blockquote>
+<figcaption><b>Nâzım Hikmet</b>, <cite>Kız Çocuğu</cite>&nbsp;(1956)<br><a class="listen" href="https://www.youtube.com/watch?v=tYIWEseoplM">Zülfü Livaneli’den dinle ↗</a></figcaption></figure>
 
 <div class="dedication" lang="tr">Gazze'de, Roboskî'de ve dünyanın her yerindeki tüm çocuk olamayan çocuklara.</div>
 
 <figure class="reading" lang="tr">
 <blockquote class="essay">
 <p>Savaş uçakları 13-14-15 yaşındaki çocukları bombaladığında çocuklar katırların karınlarının altına saklandılar. Çocuk aklıyla, kendilerini böylece bombalardan koruyabileceklerini zannettiler. Ve o çocukların bedenleriyle, parçalanmış katırların bedenleri, kanları birbirine karıştı. Bu tablo karşısında tüyleri ürpermeyenin insanlığından şüphe ederim ben!</p>
-<p>O çocuklar tir tir titrediler savaş uçaklarının gürültüsü, bombalarının altında. Korkudan saklanacak kayalıklar aradılar kendilerine. El ele tutuştular. Parçalanmış cesetlerini kayalıkların altından çıkarttığımızda, korucu çocuğu ile diğer ailenin çocuğu el ele tutuşmuştu. Belki el ele tutuşursak ölümden kurtuluruz zannettiler. Bu kadar çocuklardı onlar. Bunu anlamayan, bu tablo karşısında tüyleri ürpermeyen, bu tablo karşısında özür dilemeyi aklından geçirmeyen, bu tablo karşısında vicdan muhasebesi yapmayanın insanlığından şüphe ediyorum ben.</p>
+<p>O çocuklar tir tir titrediler savaş uçaklarının gürültüsü, bombalarının altında. Korkudan saklanacak kayalıklar aradılar kendilerine. El ele tutuştular. Parçalanmış cesetlerini kayalıkların altından çıkarttığımızda, korucu çocuğu ile diğer ailenin çocuğu el ele tutuşmuştu. Belki el ele tutuşursak ölümden kurtuluruz zannettiler. <strong>Bu kadar çocuklardı onlar.</strong> Bunu anlamayan, bu tablo karşısında tüyleri ürpermeyen, bu tablo karşısında özür dilemeyi aklından geçirmeyen, bu tablo karşısında vicdan muhasebesi yapmayanın insanlığından şüphe ediyorum ben.</p>
 <p>Yine o çocuklardan birisi kelime-i şehadet getirerek kendisini belki ölümlerden, belki bombalardan koruyabileceğini zannetmiş. Cesedini bulduğumuzda işaret parmağı havadaydı. Kelime-i şehadet getirerek, oradan kurtulanların ifadesiyle o bombaların altında can vermişti.</p>
 </blockquote>
 <figcaption><b>Gültan Kışanak</b>, <a href="https://www.youtube.com/watch?v=N4gc6jjLNnU">Roboskî konuşmasını izle ↗</a></figcaption>
