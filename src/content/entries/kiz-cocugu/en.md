@@ -5,8 +5,8 @@ closed: 2027-01-01
 art: kapi
 ---
 
-<figure class="reading" lang="tr"><blockquote class="essay">Evet, yüzyılımız, ırkçı, milliyetçi, şovenist dalgalar ve savaş rüzgârlarıyla tüm insanlığı kasıp kavuran cani ve çılgın bir yüzyıl, canilerin ve çılgınların cenneti bir yüzyıl oldu. Şu yüzyılın bize, insanlığa armağan ettiği şeylere bakın; iki dünya savaşı, sayılamayacak kadar çok bölgesel savaş ve katliam, sayılamayacak kadar çok -diğer halk, kültür ve gruplara karşı savaşların neden olduğu- açlık, kıtlık, sürgün, göç, pogrom, Auschwitz, Hiroşima, Nagazaki, Sibirya, Lubyinka, Halepçe ve daha neler neler... Sanki dünya, dünya değil bir ölüm tarlası, ölüm üreten, ölüm saçan bir makina...</blockquote>
-<figcaption><a href="/en/mehmed-uzun/">Mehmed Uzun</a>, <cite>Nar Çiçekleri</cite></figcaption></figure>
+<figure class="reading"><blockquote class="essay">Yes, ours was a murderous, mad century, a century in which waves of racism, nationalism and chauvinism and the winds of war laid waste to all humanity, a paradise for murderers and madmen. Look at the gifts this century has bestowed on us, on humanity. Two world wars, countless regional wars and massacres, untold hunger, famine, exile, migration and pogroms brought on by wars against other peoples, cultures and groups, Auschwitz, Hiroshima, Nagasaki, Siberia, Lubyanka, Halabja and so much more… As though the world were no longer a world but a field of death, a machine that produces death and spreads it…</blockquote>
+<figcaption><a href="/en/mehmed-uzun/">Mehmed Uzun</a>, <cite lang="tr">Nar Çiçekleri</cite><br>Translated from Turkish</figcaption></figure>
 <figure class="reading"><blockquote class="verses">
 <p>It’s me knocking on the doors,<br>on the doors, one by one.<br>You can’t see me.<br>No one can see the dead.</p>
 <p>It’s been about ten years<br>since I died in Hiroshima.<br>I’m a girl of seven.<br>Dead children don’t grow up.</p>
@@ -16,13 +16,13 @@ art: kapi
 <p class="year">(1956)</p></blockquote>
 <figcaption>Nâzım Hikmet, <cite lang="tr">Kız Çocuğu</cite><br>Translated from Turkish<br><a class="listen" href="https://www.youtube.com/watch?v=tYIWEseoplM">Listen to Zülfü Livaneli ↗</a></figcaption></figure>
 
-<div class="dedication" lang="tr">Gazze'de, Roboskî'de ve dünyanın her yerindeki tüm çocuk olamayan çocuklara.</div>
+<div class="dedication">To all the children in Gaza, in Roboskî and everywhere in the world who never got to be children.</div>
 
-<figure class="reading" lang="tr">
+<figure class="reading">
 <blockquote class="essay">
-<p>Savaş uçakları 13-14-15 yaşındaki çocukları bombaladığında çocuklar katırların karınlarının altına saklandılar. Çocuk aklıyla, kendilerini böylece bombalardan koruyabileceklerini zannettiler. Ve o çocukların bedenleriyle, parçalanmış katırların bedenleri, kanları birbirine karıştı. Bu tablo karşısında tüyleri ürpermeyenin insanlığından şüphe ederim ben!</p>
-<p>O çocuklar tir tir titrediler savaş uçaklarının gürültüsü, bombalarının altında. Korkudan saklanacak kayalıklar aradılar kendilerine. El ele tutuştular. Parçalanmış cesetlerini kayalıkların altından çıkarttığımızda, korucu çocuğu ile diğer ailenin çocuğu el ele tutuşmuştu. Belki el ele tutuşursak ölümden kurtuluruz zannettiler. Bu kadar çocuklardı onlar. Bunu anlamayan, bu tablo karşısında tüyleri ürpermeyen, bu tablo karşısında özür dilemeyi aklından geçirmeyen, bu tablo karşısında vicdan muhasebesi yapmayanın insanlığından şüphe ediyorum ben.</p>
-<p>Yine o çocuklardan birisi kelime-i şehadet getirerek kendisini belki ölümlerden, belki bombalardan koruyabileceğini zannetmiş. Cesedini bulduğumuzda işaret parmağı havadaydı. Kelime-i şehadet getirerek, oradan kurtulanların ifadesiyle o bombaların altında can vermişti.</p>
+<p>When the warplanes bombed those thirteen-, fourteen- and fifteen-year-olds, the children hid under the bellies of the mules. In their young minds, they thought they could protect themselves from the bombs that way. And the bodies of those children and the torn bodies of the mules became entangled, their blood mingled. I question the humanity of anyone who can face that sight without shuddering!</p>
+<p>Those children trembled under the roar of the warplanes, under the bombs. Terrified, they looked for rocks to hide among. They held hands. When we pulled their torn bodies out from under the rocks, the village guard’s child and the child from the other family were holding hands. They thought, maybe if we hold hands we can escape death. That’s how young they were. I question the humanity of anyone who doesn’t understand that, who can face that sight without shuddering, without once thinking of apologising, without searching their conscience.</p>
+<p>Another of those children thought that perhaps by reciting the shahada, the Muslim profession of faith, he could save himself from death, perhaps from the bombs. When we found his body, his index finger was raised. Those who made it out told us he died under those bombs reciting the shahada.</p>
 </blockquote>
-<figcaption>Gültan Kışanak, <a href="https://www.youtube.com/watch?v=N4gc6jjLNnU">Roboskî konuşmasını izle ↗</a></figcaption>
+<figcaption>Gültan Kışanak · Translated from Turkish<br><a href="https://www.youtube.com/watch?v=N4gc6jjLNnU">Watch the speech on Roboskî ↗</a></figcaption>
 </figure>
