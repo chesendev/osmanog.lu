@@ -255,3 +255,11 @@ export const bostan = () => {
     + path(L, 'M470 905C400 905 340 860 325 780C415 780 465 825 470 905ZM470 830C540 825 590 785 605 715C520 720 472 755 470 830Z')
     + `<g fill="${D}" stroke="var(--g)" stroke-width="8">${petals}</g>` + row(1250, 370, 8, -90, L));
 };
+
+// Seven height marks on a door frame.
+export const kapi = () => `<svg viewBox="0 0 440 440" role="img" aria-label="Kapı pervazında yedi boy çizgisi. Sonuncusu mavi.">
+<path d="M109 394V46H318V394M88 394H344" fill="none" stroke="#14171a" stroke-width="3"/>
+<circle cx="280" cy="234" r="6" fill="#14171a"/>
+<path d="M91 295h29m-24-31 25-2m-31-24 28 1m-23-22 25-1m-32-18 32 1m-24-18 24 1" stroke="#14171a" stroke-width="3" fill="none"/>
+<path d="M82 166l46-2" stroke="#1f3fd0" stroke-width="5"/>
+<text x="66" y="171" fill="#1f3fd0" font-family="Literata,serif" font-size="24">7</text></svg>`;

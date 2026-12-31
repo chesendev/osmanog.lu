@@ -4,7 +4,7 @@ import Page from '../layouts/Page.astro';
 import Mark from './Mark.astro';
 import Address from './Address.astro';
 import Poem from './Poem.astro';
-import { bilbil, bir, bostan, cizir, delalim, dil, dilber, dut, gulfiros, hawar, kevan, leyla, mehdi, nar, qeyd, segadors, selah, serdem, sir, uzun, welat } from '../art/plates.js';
+import { kapi, bilbil, bir, bostan, cizir, delalim, dil, dilber, dut, gulfiros, hawar, kevan, leyla, mehdi, nar, qeyd, segadors, selah, serdem, sir, uzun, welat } from '../art/plates.js';
 import { hasPage, href, months, type Entry } from '../lib/entries';
 import { hats, home, langs, t, type Lang } from '../lib/i18n';
 interface Props { entry: Entry; lang: Lang }
@@ -20,6 +20,7 @@ const plates: Record<string, { ground: string; svg: string; lang?: string }> = {
   hawar: { ground: 'blue', svg: hawar(), lang: 'ku' },
   bir: { ground: 'paper', svg: bir(), lang: 'ku' },
   uzun: { ground: 'green', svg: uzun(href('bira-qedere', lang)), lang: 'ku' },
+  kapi: { ground: 'pink', svg: kapi(), lang: 'tr' },
   nar: { ground: 'green', svg: nar() },
   selah: { ground: 'green', svg: selah(), lang: 'ku' },
   mehdi: { ground: 'pink', svg: mehdi() },
