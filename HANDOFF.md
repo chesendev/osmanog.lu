@@ -1,5 +1,7 @@
 # Project Handoff
 
+- Kız Çocuğu · Five lines carry emphasis in each edition. The paper-burning line is the third line of stanza four in English and Kurmancî, the fourth in Turkish. Both prose excerpts use the blue quotation marks.
+
 - 2027-01-01 · Kız Çocuğu has Kurmancî and English translations of the poem, Uzun passage, Kışanak speech and dedications. Memorial.astro shares the names and ages. The Roboskî list follows bianet (18 and under). For Mehmet Uytun use 18 months per AYM 2013/9461 §8, for Diren Basan 10 per T24’s contemporary report. Reports differ on ages.
 
 2026-12-22 · Claude Code · `osmanog.lu` is live, published from `main` by `.github/workflows/publish.yml`.
