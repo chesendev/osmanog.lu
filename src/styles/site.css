@@ -156,7 +156,6 @@ footer .name :is(.dot, .lu, .up) { transition-duration: .42s, .16s; }
 }
 .reading .verses { width: fit-content; max-width: 100%; line-height: 1.52; }
 .reading .verses p { break-inside: avoid; }
-.reading .year { text-align: right; font-size: .8em; }
 .prose h2 { font-size: 1.3em; margin: 1.6em 0 .5em; }
 .prose blockquote { font-size: 1.25em; line-height: 1.4; margin: 0 0 1.4em; }
 .prose blockquote p + p { margin-top: 1em; }
