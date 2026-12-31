@@ -1,0 +1,70 @@
+---
+import type { Lang } from '../lib/i18n';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const copy = {
+  tr: {
+    title: 'Anılarına', date: '28 Aralık 2011', months: '18 aylık',
+    start: '', and: ' ve ', end: ' anısına.',
+    closing: 'Ve faili meçhul cinayetlerde yaşamını yitiren nice çocuğun anısına.',
+  },
+  ku: {
+    title: 'Ji bo bîranîna wan', date: '28ê Kanûna Pêşîn a 2011an', months: '18 mehî',
+    start: 'Ji bo bîranîna ', and: ' û ', end: '.',
+    closing: 'Û ji bo bîranîna gelek zarokên din ên ku hatin kuştin û kujerên wan hê jî nayên zanîn.',
+  },
+  en: {
+    title: 'In their memory', date: '28 December 2011', months: '18 months',
+    start: 'In memory of ', and: ' and ', end: '.',
+    closing: 'And in memory of so many other children whose killers remain unknown.',
+  },
+}[lang];
+
+// Ages at death. Mehmet Uytun’s age is in months (AYM 2013/9461, §8).
+const children = [
+  ['Berkin Elvan', 'ın', 15],
+  ['Enes Ata', 'nın', 8],
+  ['Enver Turan', 'ın', 15],
+  ['Uğur Kaymaz', 'ın', 12],
+  ['Mehmet Uytun', 'un', copy.months],
+  ['Canan Saldık', 'ın', 16],
+  ['Mehmet Nuri Tamçoban', 'ın', 14],
+  ['Ceylan Önkol', 'un', 12],
+  ['Oğuzcan Akyürek', 'in', 13],
+  ['Diren Basan', 'ın', 10],
+] as const;
+const names = children.map(([name, suffix, age], i) => {
+  const separator = i === 0 ? '' : i === children.length - 1 ? copy.and : ', ';
+  return separator + name + (lang === 'tr' ? '’' + suffix : '') + '\u00a0(' + age + ')';
+}).join('');
+---
+<section class="memorial" aria-labelledby="memory">
+  <h2 id="memory">{copy.title}</h2>
+  <ul role="list">
+    <li>Bedran Encü <span>(12)</span></li>
+    <li>Erkan Encü <span>(13)</span></li>
+    <li>Şivan Encü <span>(14)</span></li>
+    <li>Muhammet Encü <span>(15)</span></li>
+    <li>Bilal Encü <span>(15)</span></li>
+    <li>Aslan Encü <span>(15)</span></li>
+    <li>Adem Ant <span>(15)</span></li>
+    <li>Savaş Encü <span>(15)</span></li>
+    <li>Orhan Encü <span>(15)</span></li>
+    <li>Celal Encü <span>(15)</span></li>
+    <li>Fadıl Encü <span>(16)</span></li>
+    <li>Mahsum Encü <span>(16)</span></li>
+    <li>Şervan Encü <span>(16)</span></li>
+    <li>Cemal Encü <span>(16)</span></li>
+    <li>Cihan Encü <span>(16)</span></li>
+    <li>Vedat Encü <span>(16)</span></li>
+    <li>Karker Encü <span>(16)</span></li>
+    <li>Serhat Encü <span>(17)</span></li>
+    <li>Salih Encü <span>(17)</span></li>
+    <li>Özcan Uysal <span>(18)</span></li>
+  </ul>
+  <a href="https://bianet.org/haber/roboski-de-13-uncu-yil-anmasi-artik-yeter-adalet-istiyoruz-303146">Roboskî, {copy.date} · bianet ↗</a>
+  <div class="in-memory">
+    <p>{copy.start}{names}{copy.end}</p>
+    <p>{copy.closing}</p>
+  </div>
+</section>

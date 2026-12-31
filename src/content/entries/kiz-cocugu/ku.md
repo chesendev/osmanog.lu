@@ -5,8 +5,8 @@ closed: 2027-01-01
 art: kapi
 ---
 
-<figure class="reading" lang="tr"><blockquote class="essay">Evet, yüzyılımız, ırkçı, milliyetçi, şovenist dalgalar ve savaş rüzgârlarıyla tüm insanlığı kasıp kavuran cani ve çılgın bir yüzyıl, canilerin ve çılgınların cenneti bir yüzyıl oldu. Şu yüzyılın bize, insanlığa armağan ettiği şeylere bakın; iki dünya savaşı, sayılamayacak kadar çok bölgesel savaş ve katliam, sayılamayacak kadar çok -diğer halk, kültür ve gruplara karşı savaşların neden olduğu- açlık, kıtlık, sürgün, göç, pogrom, Auschwitz, Hiroşima, Nagazaki, Sibirya, Lubyinka, Halepçe ve daha neler neler... Sanki dünya, dünya değil bir ölüm tarlası, ölüm üreten, ölüm saçan bir makina...</blockquote>
-<figcaption><a href="/mehmed-uzun/">Mehmed Uzun</a>, <cite>Nar Çiçekleri</cite></figcaption></figure>
+<figure class="reading"><blockquote class="essay">Erê, sedsala me bû sedsaleke xwînrij û dîn ku pêlên nijadperestî, neteweperestî û şovenîzmê û bayên şer hemû mirovahî şewitandin û wêran kirin, bû sedsaleke ku ji bo kujer û dînan bihuşt bû. Binêrin ka vê sedsalê çi diyarî daye me, daye mirovahiyê. Du şerên cîhanê, bêhejmar şerên herêmî û komkujî, bêhejmar birçîbûn, xela, sirgûn, koç û pogromên ku ji ber şerên li dijî gel, çand û komên din çêbûn, Auschwitz, Hîroşîma, Nagazakî, Sîbîrya, Lubyanka, Helebçe û hê çi û çi… Mîna ku dinya êdî ne dinya be, lê zeviyeke mirinê be, makîneyeke ku mirinê hilberîne û mirinê li her derê belav bike…</blockquote>
+<figcaption><a href="/mehmed-uzun/">Mehmed Uzun</a>, <cite lang="tr">Nar Çiçekleri</cite><br>Ji tirkî hat wergerandin</figcaption></figure>
 <figure class="reading"><blockquote class="verses">
 <p>Ez im ku li deriyan didim,<br>li deriyan yek bi yek.<br>Hûn nikarin min bibînin,<br>mirî nayên dîtin.</p>
 <p>Ji mirina min li Hîroşîmayê ve<br>nêzî deh sal derbas bûne.<br>Ez keçikeke heft salî me,<br>zarokên mirî mezin nabin.</p>
@@ -16,13 +16,13 @@ art: kapi
 <p class="year">(1956)</p></blockquote>
 <figcaption>Nâzım Hikmet, <cite lang="tr">Kız Çocuğu</cite><br>Ji tirkî hat wergerandin<br><a class="listen" href="https://www.youtube.com/watch?v=tYIWEseoplM">Bi dengê Zülfü Livanelî guhdarî bike ↗</a></figcaption></figure>
 
-<div class="dedication" lang="tr">Gazze'de, Roboskî'de ve dünyanın her yerindeki tüm çocuk olamayan çocuklara.</div>
+<div class="dedication">Ji bo hemû zarokên li Xezeyê, li Roboskî û li her derê dinyayê ku nikarîn zaroktiya xwe bijîn.</div>
 
-<figure class="reading" lang="tr">
+<figure class="reading">
 <blockquote class="essay">
-<p>Savaş uçakları 13-14-15 yaşındaki çocukları bombaladığında çocuklar katırların karınlarının altına saklandılar. Çocuk aklıyla, kendilerini böylece bombalardan koruyabileceklerini zannettiler. Ve o çocukların bedenleriyle, parçalanmış katırların bedenleri, kanları birbirine karıştı. Bu tablo karşısında tüyleri ürpermeyenin insanlığından şüphe ederim ben!</p>
-<p>O çocuklar tir tir titrediler savaş uçaklarının gürültüsü, bombalarının altında. Korkudan saklanacak kayalıklar aradılar kendilerine. El ele tutuştular. Parçalanmış cesetlerini kayalıkların altından çıkarttığımızda, korucu çocuğu ile diğer ailenin çocuğu el ele tutuşmuştu. Belki el ele tutuşursak ölümden kurtuluruz zannettiler. Bu kadar çocuklardı onlar. Bunu anlamayan, bu tablo karşısında tüyleri ürpermeyen, bu tablo karşısında özür dilemeyi aklından geçirmeyen, bu tablo karşısında vicdan muhasebesi yapmayanın insanlığından şüphe ediyorum ben.</p>
-<p>Yine o çocuklardan birisi kelime-i şehadet getirerek kendisini belki ölümlerden, belki bombalardan koruyabileceğini zannetmiş. Cesedini bulduğumuzda işaret parmağı havadaydı. Kelime-i şehadet getirerek, oradan kurtulanların ifadesiyle o bombaların altında can vermişti.</p>
+<p>Dema ku balafirên şer zarokên sêzdeh, çardeh û panzdeh salî bombe kirin, zarokan xwe li bin zikê hêstiran veşart. Bi hişê xwe yê zaroktiyê ew fikirîn ku ew ê bi vî awayî karibin xwe ji bombeyan biparêzin. Û laşên wan zarokan û laşên perçe perçe yên hêstiran tev li hev bûn, xwîna wan tev li hev bû. Ez ji mirovahiya kesê ku li ber vî dîmenî nalerize bi guman im!</p>
+<p>Di bin gurîna balafirên şer de, di bin bombeyan de, ew zarok ji serî heta lingan dilerizîn. Ji tirsê li zinaran digeriyan da ku xwe veşêrin. Wan destên hev girtin. Dema ku me cenazeyên wan ên perçe perçe ji bin zinaran derxistin, zarokê cerdevan û zarokê malbata din destên hev girtibûn. Ew fikirîn ku heke em destên hev bigirin, belkî em ê ji mirinê xelas bibin. Ew heta wê radeyê zarok bûn. Ez ji mirovahiya kesê ku vê yekê fam nake, ku li ber vî dîmenî nalerize, ku li ber vî dîmenî lêborîn xwestin bi hişê wî de jî derbas nabe, ku li ber vî dîmenî ji wijdanê xwe hesab napirse, bi guman im.</p>
+<p>Yek ji wan zarokan jî fikirîbû ku heke ew kelîmeya şehdetê bîne, belkî bikaribe xwe ji mirinê, belkî jî ji bombeyan biparêze. Dema ku me cenazeyê wî dît, tiliya wî ya şahidiyê li hewayê bû. Li gorî gotina kesên ku ji wir xelas bûbûn, wî di bin wan bombeyan de, dema ku kelîmeya şehdetê dianî, can dabû.</p>
 </blockquote>
-<figcaption>Gültan Kışanak, <a href="https://www.youtube.com/watch?v=N4gc6jjLNnU">Roboskî konuşmasını izle ↗</a></figcaption>
+<figcaption>Gültan Kışanak · Ji tirkî hat wergerandin<br><a href="https://www.youtube.com/watch?v=N4gc6jjLNnU">Li axaftina li ser Roboskî temaşe bike ↗</a></figcaption>
 </figure>
