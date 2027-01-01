@@ -225,6 +225,15 @@ export const bilbil = () => {
     + `<path fill="none" stroke="${D}" stroke-width="11" d="M584 506C548 578 486 626 404 648"/>` + dot(654, 300, 14, K) + '</g>');
 };
 
+/** Dîlber: a moon in profile. A lock of hair curls back towards the mole on her neck. */
+export const demqemer = () => plate('Rûyekî wek heyvê, biskeke reş û xaleke şîn li ser gerdenê.',
+  dot(500, 500, 390, K)
+  + path(K, 'M110 500C110 762 263 928 55 1085C240 1063 335 946 307 796C396 984 258 1130 105 1160C309 1184 417 1076 447 973C531 1150 719 1202 905 1152C700 1107 630 935 658 795L306 678Z')
+  + path(P, 'M500 110C616 157 710 267 709 414L781 531Q789 544 778 548L716 565L720 597L686 616L716 628L693 652Q700 683 693 698C675 741 610 718 552 702C571 771 563 831 500 890C354 822 283 713 302 566C323 401 527 343 500 110Z')
+  + path(K, 'M512 396Q610 306 686 372Q620 354 512 396ZM549 433Q612 471 682 417Q635 494 549 433Z')
+  + path(K, 'M491 232C489 428 259 532 383 715C438 796 481 833 411 953C530 875 494 789 430 708C297 537 559 420 491 232Z')
+  + dot(509, 758, 22, D));
+
 /** Els Segadors: ears of wheat on stalks of chain, and one sickle for both. */
 export const segadors = () => {
   const grain = (q, y) => path(K, `M${q * 5} ${y}C${q * 8} ${y - 38} ${q * 30} ${y - 60} ${q * 60} ${y - 68}C${q * 62} ${y - 28} ${q * 42} ${y - 2} ${q * 5} ${y}Z`);
