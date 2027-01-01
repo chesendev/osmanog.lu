@@ -16,5 +16,5 @@ const author = entry.versions[own]!.body!.split('</blockquote>')[1].trim();
 <div class="poem">
   {translation.length > 0 && <label class="switch"><input type="checkbox" role="switch" checked={lang === to} autocomplete="off" /><span lang={to}>{names[to]}</span></label>}
   {poem.map((p, i) => <Fragment><p lang={from} dir={persian ? 'rtl' : undefined} style={`grid-row: ${i + 2}`} set:html={p} />{translation[i] && <p class="tr" lang={to} style={`grid-row: ${i + 2}`} set:html={translation[i]} />}</Fragment>)}
-  <p class="by" lang={own}>{author}</p>
+  <p class="by" lang={own} style={`grid-row: ${poem.length + 2}`}>{author}</p>
 </div>
