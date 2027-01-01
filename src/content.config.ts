@@ -19,7 +19,7 @@ export const collections = {
       opened: day,
       closed: day.optional(),
       summary: z.string().max(160).optional(),
-      art: z.enum(['dil', 'sir', 'welat', 'kevan', 'hawar', 'bir', 'uzun', 'nar', 'selah', 'mehdi', 'dut', 'leyla', 'delalim', 'dilber', 'qeyd', 'cizir', 'gulfiros', 'bilbil', 'segadors', 'serdem', 'bostan', 'kapi']).optional(),
+      art: z.enum(['dil', 'sir', 'welat', 'kevan', 'hawar', 'bir', 'uzun', 'nar', 'selah', 'mehdi', 'dut', 'leyla', 'delalim', 'dilber', 'qeyd', 'cizir', 'demqemer', 'gulfiros', 'bilbil', 'segadors', 'serdem', 'bostan', 'kapi']).optional(),
       notes: z.array(z.object({ term: z.string(), lang: z.string(), text: z.string() })).default([]),
       poem: z.boolean().default(false), // the translation opens beside the text
       last: z.array(z.string()).optional(), // closing sentences, set large on a ground of their own

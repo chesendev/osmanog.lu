@@ -3,24 +3,25 @@ title: Dîlber
 opened: 2027-01-01
 closed: 2027-01-01
 poem: true
+art: demqemer
 ---
 
 <blockquote lang="ku">
-<p>ey dîlberê, ey dîlberê<br>wey nazika dêmqemerê,<br>qamet ji mûma fenerê,<br>wêran ez im, malim xirab.</p>
-<p>ey dîlbera gerden letîf,<br>wey nazika qamet elîf,<br>qamet ji reyhana zerîf,<br>wêran ez im, malim xirab.</p>
-<p>ey dîlbera bejin zirav<br>dêm şûşeya tijî gulav<br>wey esmera tilî zirav<br>wêran ez im, malim xirab</p>
-<p>ey dîlbera gerden ji `ac,<br>wey nazika mislê zucac,<br>qamet ji rey`hana qirac,<br>wêran ez im, malim xirab.</p>
-<p>ey dîlbera qamet mîsal,<br>wey nazika dêmî şepal,<br>`işq û me`hebet min li bal<br>wêran ez im, malim xirab.</p>
-<p>ey dîlberê, way dîlberê,<br>feryad ji destê kederê,<br>cur`ek ji ava kewserê,<br>wêran ez im, malim xirab.</p>
-<p>subhan ji şahê zulcelal<br>wey nazika sahibcemal<br>ji xwendinê kirim betal<br>weran ez im, malim xirab</p>
-<p>çavan hiltînî bi mest e,<br>cindiya misrî bi dest e,<br>l` kuştina min te bi qest e,<br>wêran ez im, malim xirab.</p>
-<p>tu bi qesta min dikujî,<br>tu kafira, dil nasujî,<br>gelek sotim kirim rijî,<br>wêran ez im, malim xirab.</p>
-<p>gelek sotim, kirim kibab,<br>kirye bi min, sed reng xirab,<br>ya "leytenî kuntû turab",<br>wêran ez im, malim xirab.</p>
-<p>ya "leytenî kuntû fexûr",<br>wey nazika min te ji dûr,<br>bê hiş kirim xalê di hûr,<br>wêran ez im, malim xirab.</p>
-<p>bê hiş kirim xalê di qer,<br>biskê siyah, zulfêd qemer,<br>`işq û muhbeta min li ser<br>wêran ez im, malim xirab.</p>
-<p>sotim, birajtim bê `hisab,<br>lê pirsî bo kirme kebab,<br>kirye bi min sed reng `ezab,<br>wêran ez im, malim xirab.</p>
-<p>sub`han ji şahê bi tinê,<br>xalek ji xala gerdenê,<br>ez dîn kirim berdam dinê,<br>wêran ez im, malim xirab.</p>
-<p>`işqa mecaz peyda bûye,<br>îro li min dijwar bûye,<br>hîvî dikim `heqîqî ye,<br>wêran ez im, malim xirab.</p>
+<p>Ey dîlberê, ey dîlberê,<br>Wey nazika dêmqemerê,<br>Qamet ji mûma fenerê,<br>Wêran ez im, malim xirab.</p>
+<p>Ey dîlbera gerden letîf,<br>Wey nazika qamet elîf,<br>Qamet ji reyhana zerîf,<br>Wêran ez im, malim xirab.</p>
+<p>Ey dîlbera bejin zirav,<br>Dêm şûşeya tijî gulav,<br>Wey esmera tilî zirav,<br>Wêran ez im, malim xirab.</p>
+<p>Ey dîlbera gerden ji ‘ac,<br>Wey nazika mislê zucac,<br>Qamet ji reyhana qirac,<br>Wêran ez im, malim xirab.</p>
+<p>Ey dîlbera qamet mîsal,<br>Wey nazika dêmî şepal,<br>Işq û mehebet min li bal,<br>Wêran ez im, malim xirab.</p>
+<p>Ey dîlberê, way dîlberê,<br>Feryad ji destê kederê,<br>Cur‘ek ji ava Kewserê,<br>Wêran ez im, malim xirab.</p>
+<p>Subhan ji Şahê Zulcelal,<br>Wey nazika sahibcemal,<br>Ji xwendinê kirim betal,<br>Wêran ez im, malim xirab.</p>
+<p>Çavan hiltînî bi mest e,<br>Cindiya Misrî bi dest e,<br>Li kuştina min te bi qest e,<br>Wêran ez im, malim xirab.</p>
+<p>Tu bi qesta min dikujî,<br>Tu kafira, dil nasujî?<br>Gelek sotim, kirim rijî,<br>Wêran ez im, malim xirab.</p>
+<p>Gelek sotim, kirim kibab,<br>Kirye bi min sed reng xirab,<br><span lang="ar-Latn">“Ya leytenî kuntû turab!”</span><br>Wêran ez im, malim xirab.</p>
+<p><span lang="ar-Latn">“Ya leytenî kuntû fexûr!”</span><br>Wey nazika min te ji dûr,<br>Bê hiş kirim xalê di hûr,<br>Wêran ez im, malim xirab.</p>
+<p>Bê hiş kirim xalê di qer,<br>Biskê siyah, zulfêd qemer,<br>Işq û muhbeta min li ser,<br>Wêran ez im, malim xirab.</p>
+<p>Sotim, birajtim bê hisab,<br>Lê pirsî bo kirme kebab,<br>Kirye bi min sed reng ezab,<br>Wêran ez im, malim xirab.</p>
+<p>Subhan ji Şahê bi tinê,<br>Xalek ji xalên gerdenê,<br>Ez dîn kirim, berdam dinê,<br>Wêran ez im, malim xirab.</p>
+<p>Işqa mecaz peyda bûye,<br>Îro li min dijwar bûye,<br>Hîvî dikim heqîqî ye,<br>Wêran ez im, malim xirab.</p>
 </blockquote>
 
 Feqiyê Teyran
