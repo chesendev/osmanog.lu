@@ -1,6 +1,6 @@
 # Project Handoff
 
-- Dîlber · The illustration combines the moon face, black lock and mole on the neck. The Kurmancî reading and the Turkish rendering are editorial drafts awaiting review. Compare the text from Asoya Helbesta Kurdî in #51, especially the elisions, «cindiya Misrî» and «reyhana qirac». The source credits Seîd Dêreşî’s Dîwana Feqiyê Teyran.
+- Dîlber · The illustration combines the moon face, black lock and mole on the neck. The owner approved the illustrated Kurmancî reading and Turkish translation for publication. Neither has been checked against a print edition. Compare the text from Asoya Helbesta Kurdî in #51, especially the elisions, «cindiya Misrî» and «reyhana qirac». The source credits Seîd Dêreşî’s Dîwana Feqiyê Teyran.
 
 - Kız Çocuğu · Five lines carry emphasis in each edition. The paper-burning line is the third line of stanza four in English and Kurmancî, the fourth in Turkish. Both prose excerpts use the blue quotation marks. Each edition emphasizes Kışanak’s sentence about the children’s youth and keeps (1956) with the poem title in the credit.
 
